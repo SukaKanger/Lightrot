@@ -1,0 +1,1862 @@
+{
+  "manuscript": "C:\\Users\\Administrator\\Doubao\\chats\\2026-11-21\\new-chat\\VN3_文稿收口_20261122\\光蚀之处_交付_2026-11-22\\00_主稿_manuscript_full.md",
+  "generated_at": "2026-11-26T03:20:34.833Z",
+  "nodes": [
+    {
+      "id": "CH1",
+      "alias": "ch1",
+      "title": "转学第一天",
+      "bodyLines": 123,
+      "blocks": 125,
+      "mainOptions": 3,
+      "relOptions": 4,
+      "grants": [
+        "know_guard_outline",
+        "know_abstract_lines",
+        "know_scarf_worn"
+      ],
+      "metaLines": [
+        "地点：长途车站、校门口、报到棚、食堂、教务处、活动室、宿舍 / 时间：9月4日，周一，上午到夜里 / 在场人：林默、周叙、陈朗、宋辞、方远、牛主任、食堂阿姨、教务处大妈、驼背保安（远景）、狼爸爸（路人）"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "狼爸爸：宿舍那暖气，顶不住。被子给孩子压三层。",
+        "牛主任：压三层还叠什么豆腐块。",
+        "狼爸爸：叠！",
+        "牛主任：父亲呢？",
+        "牛主任：噢，留守。住校，A栋三〇二。被子自己带了吗？",
+        "牛主任：发。床板挺。睡得硬，长得高。",
+        "左边：先来的！",
+        "右边：书包先来的！",
+        "阿姨：新来的都瘦。吃。",
+        "大妈：少一个章都给你退回来，别嫌烦。"
+      ],
+      "followups": 4
+    },
+    {
+      "id": "CH2",
+      "alias": "ch2",
+      "title": "失踪案",
+      "bodyLines": 119,
+      "blocks": 120,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "know_xuwen_file",
+        "know_chen_access",
+        "item_timeline",
+        "know_fang_usb"
+      ],
+      "metaLines": [
+        "地点：教室、活动室、档案室、校门口 / 时间：9月8日—9月15日 / 在场人：五人、许闻母亲（远景）、档案管理员、班主任"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "大爷：跑什么跑，地刚拖。",
+        "大爷：脸都一个样，记手。",
+        "大爷：手不会说谎。体育生手上有茧在指根，读书娃茧在中指。你们俩，一个指根，一个中指。齐了。",
+        "管理员：会长办事，放心。",
+        "板子上是马克笔写的字：许闻。12月21日生日。妈妈等你吃饭。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH3",
+      "alias": "ch3",
+      "title": "宋辞的预言",
+      "bodyLines": 112,
+      "blocks": 113,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "know_song_pills",
+        "item_prediction_note",
+        "know_menu_watch",
+        "flag_song_shielded"
+      ],
+      "metaLines": [
+        "地点：图书馆、体育馆、医务室外 / 时间：9月15日—9月18日 / 在场人：宋辞、林默、陈朗、周叙、方远、晨训学生、校医、护士、计老师"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "教导主任：晨训加练，谁批的？登记表呢？没登记就是没批——出了事谁担？",
+        "计老师：临时加的。孩子想冲赛。",
+        "教导主任：想冲赛就能不加登记？把孩子给我领过来，我要问问。",
+        "阿姨：会长，牛腩合口不？你妈以前也爱吃我这一口，就是她不吃香菜——跟你一个毛病。",
+        "阿姨：会长你要添饭自己添，别老让陈朗替你跑——他跑三趟腿，我看着都累。",
+        "护士：又来了？这个月第四回。",
+        "护士：你这孩子，病没病，先学会挂号了。",
+        "低年级：辞哥！我们投稿被毙了！编辑说“太满”！什么叫太满？",
+        "低年级：那怎么办？"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH4",
+      "alias": "ch4",
+      "title": "夜探旧校舍",
+      "bodyLines": 97,
+      "blocks": 99,
+      "mainOptions": 4,
+      "relOptions": 4,
+      "grants": [
+        "know_chen_hand",
+        "item_photo_eye_pic",
+        "know_song_breath",
+        "know_old_route"
+      ],
+      "metaLines": [
+        "地点：活动室、旧校舍 / 时间：9月22日，周五，深夜 / 在场人：五人"
+      ],
+      "conditional": [],
+      "minorSpeakers": [],
+      "followups": 4
+    },
+    {
+      "id": "CH5",
+      "alias": "ch5",
+      "title": "周叙的“完美”",
+      "bodyLines": 99,
+      "blocks": 100,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "know_keyhole",
+        "know_zhou_polite",
+        "know_chen_strong",
+        "know_cam_blind",
+        "item_song_draft"
+      ],
+      "metaLines": [
+        "地点：礼堂、活动室、行政楼外 / 时间：9月25日—9月29日 / 在场人：五人、贺明远（远景）、音响师、电工老赵、说唱社长、合唱队长"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "说唱社长：鼓是我先报的！单子上写着！",
+        "说唱社长：你们提前填的！",
+        "合唱队长：单子不会撒谎。",
+        "合唱队长：键盘版我们排一晚。行。",
+        "说唱社长：……词别改烂了。",
+        "说唱社长：……这句行。这句真的行。",
+        "老赵：会长，你听得懂电？",
+        "老赵：那你比一半老师强。",
+        "老赵：明天要是出岔子，先切总闸，闸在配电房左手第三块板。记住了？",
+        "事后方远问过周叙一句：备用话筒呢？",
+        "阿姨：会长客气。",
+        "店员：防水。你这尺寸得裁。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH6",
+      "alias": "ch6",
+      "title": "陈朗的鼻炎",
+      "bodyLines": 90,
+      "blocks": 91,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "know_chen_sneeze",
+        "know_chen_tissue",
+        "flag_suspect_chen",
+        "know_chen_sister"
+      ],
+      "metaLines": [
+        "地点：教室、操场、食堂、医务室走廊 / 时间：10月13日，周五 / 在场人：五人、英语老师、数学老师、陈父（电话）"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "老教练：你小子，跑姿是我带过的里最省的。别人用力十成出七成，你出九成半不喘。",
+        "老教练：好。省下来的力气，得知道自己往哪儿使。别让人当傻子使。",
+        "还有一件小事：陈朗的补考排在周五放学，和搬箱子同一个时段。课代表说，是老师排的，哪位老师，没说。肉干下面压着一张缴费单的复印件，八万，抬头是个名字：陈小满，先心病，瓣膜。日期是上个月的，纸角卷了，像被人反复捏过。",
+        "大妈：他要复印两张，我说一张够了吧？他说万一丢了呢。我就给他多印了一张——留个底，孩子丢了单子可就抓瞎了。",
+        "大妈：喏，我替他留着。这孩子，跑来跑去的，总得有人替他留个底。",
+        "老教练：今天不加。回去睡觉。",
+        "老教练：睡觉！补考的孩子脑子不好使，睡足了脑子才好使！"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH7",
+      "alias": "ch7",
+      "title": "第二个名字",
+      "bodyLines": 86,
+      "blocks": 87,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "know_li_sketch",
+        "know_zhou_cover",
+        "flag_lin_silent",
+        "flag_fang_watched",
+        "know_chen_trust"
+      ],
+      "metaLines": [
+        "地点：美术社、活动室、走廊 / 时间：10月20日，周五，深夜 / 在场人：五人、美术社社长、李砚（缺席）"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "社长：画袋给他留着。他回来就得用。方远接过袋子，没有接他那个词。",
+        "社长：他是我带过最静的学生。静得……我以为他没在听。结果他全画下来了。",
+        "社长：画到一半的东西，动了就不是他的了。",
+        "社长：我说他，画点别的吧，考学要交静物。他说，管道还没画完。",
+        "社长：我也这么问他。他说，图没拼全。",
+        "社长：我坐了一下午。走的时候他爸送我，说了一句话——“我儿子画的管道，你们要是知道是什么，麻烦告诉我。”",
+        "社长：我到现在也不知道。所以我让他那个画架，谁都不许碰。",
+        "社长：裱画店的娃，要牛皮纸干什么？包书？包书用不着整卷。",
+        "断档方式：同为“记录停、卡停、床位退”。备案：同为查无此件。门禁：许闻最后一次进门，李砚最后一次进门，都无出门记录。宿舍：同为床位退。社团：一个竞赛班，一个美术社。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH8",
+      "alias": "ch8",
+      "title": "监控里的人",
+      "bodyLines": 99,
+      "blocks": 100,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "know_xuwen_classmate",
+        "flag_fang_active",
+        "flag_fang_paused",
+        "know_zhou_excuse",
+        "know_chen_threepm"
+      ],
+      "metaLines": [
+        "地点：机房、走廊 / 时间：10月27日，周五，晚 / 在场人：方远、林默、电工老赵（路过）"
+      ],
+      "conditional": [
+        {
+          "cond": "flag_suspect_chen",
+          "text": "屏幕角落，陈朗的路线图外多了一个红框——名字是你给的。"
+        }
+      ],
+      "minorSpeakers": [
+        "老赵：小方，你这屋的灯又要坏了，闪。",
+        "老赵：报修单我见过。压在总务处最底下——报修的多了，排队的也多了。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH9",
+      "alias": "ch9",
+      "title": "三点钟的奶茶",
+      "bodyLines": 82,
+      "blocks": 84,
+      "mainOptions": 4,
+      "relOptions": 4,
+      "grants": [
+        "item_milk_tea",
+        "know_chen_envelope",
+        "know_chen_training",
+        "know_zhou_still"
+      ],
+      "metaLines": [
+        "地点：操场、行政楼后门、宿舍 / 时间：10月31日，周二 / 在场人：陈朗、林默、门卫室老头、小卖部阿姨"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "老教练：省着点！你的力气是分期付款的，别一次付清！",
+        "阿姨：又去搬东西啊？",
+        "阿姨：勤工俭学，好。你爸妈知道吗？",
+        "阿姨：那你图的什么？",
+        "店员：陈朗！你朋友上回那杯还没付！",
+        "店员：你上月还欠一包吸管！",
+        "老教练：你今天，心不在跑道上。",
+        "老教练：圈数在，魂不在。第三圈的第八步，你回头看了行政楼两次。",
+        "老教练：风向朝东，你看西。",
+        "老教练：孩子，跑道上躲不了事。跑道上只有你自己。"
+      ],
+      "followups": 4
+    },
+    {
+      "id": "CH10",
+      "alias": "ch10",
+      "title": "被偷的本子",
+      "bodyLines": 91,
+      "blocks": 92,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "flag_song_backed",
+        "know_ip_office",
+        "flag_fang_hides_ip",
+        "know_zhou_defend"
+      ],
+      "metaLines": [
+        "地点：教室、宿舍窗下、楼梯间、教导处外 / 时间：11月4日—11月6日 / 在场人：五人、班主任、教导主任、值日生"
+      ],
+      "conditional": [],
+      "minorSpeakers": [],
+      "followups": 0
+    },
+    {
+      "id": "CH11",
+      "alias": "ch11",
+      "title": "保安的纸条",
+      "bodyLines": 79,
+      "blocks": 80,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "item_note_back",
+        "know_guard_name_li",
+        "know_brother_signal",
+        "flag_fang_guard_note"
+      ],
+      "metaLines": [
+        "地点：教学楼、保安亭 / 时间：11月8日，周三，晚 / 在场人：林默、驼背保安"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "哥哥教的第二招：走在前面的人可以说话，说给空气听，后面的尾巴听不听得懂是他的事。他在心里过了一遍排除法：三种人跟人——老师，步子匀，不躲反光；保安，贴墙根，会主动现身；外人，鞋跟重，落地散。背后这位步子匀，贴柱子，不现身，三个条件拼出一个不像三种人的人。",
+        "纸条上一行字：小心身边人。左手写的字，横画上挑，笔画很硬，像刻上去的。",
+        "王师傅：你天天在门口转什么？",
+        "王师傅：排班有什么好看的。",
+        "王师傅：少了也不归你管。",
+        "王师傅：归填表的人管。",
+        "王师傅：拿着。别天天白站。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH12",
+      "alias": "ch12",
+      "title": "运动会",
+      "bodyLines": 80,
+      "blocks": 82,
+      "mainOptions": 4,
+      "relOptions": 4,
+      "grants": [
+        "know_scarf_reject",
+        "know_zhou_night",
+        "flag_group_calm",
+        "know_chen_guilty"
+      ],
+      "metaLines": [
+        "地点：操场 / 时间：11月10日，周五 / 在场人：五人、全校、广播员、老教练、许闻母亲（铁丝网外）"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "广播员：祝各班取得佳绩。",
+        "阿姨：拿了名次的都有。广播我听了，全校都在听广播。",
+        "阿姨：没拿名次的也加。你跑得辛苦。",
+        "老教练：接力第二，够吹一学期。别吹一年——吹一年，明年就该输了。",
+        "校医：写复杂了。就是补液盐，糖加盐。别多想。",
+        "校医：偏低。你这底子，长跑别硬撑。天冷也少吹风。"
+      ],
+      "followups": 4
+    },
+    {
+      "id": "CH13",
+      "alias": "ch13",
+      "title": "钥匙",
+      "bodyLines": 143,
+      "blocks": 144,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "flag_lin_guarantee",
+        "flag_chen_backed",
+        "flag_evidence_public",
+        "know_chen_key"
+      ],
+      "metaLines": [
+        "地点：活动室、机房外、器材室 / 时间：11月13日，周一 / 在场人：五人、器材室大爷"
+      ],
+      "conditional": [
+        {
+          "cond": "flag_lin_silent",
+          "text": "走廊那段你咽了回去。方远的第三张截图，比记忆里更沉。"
+        },
+        {
+          "cond": "flag_group_calm",
+          "text": "群里的风向被稳住了——有人替会长说了话：他也为这个班熬过通宵。"
+        },
+        {
+          "cond": "flag_chen_backed",
+          "text": "你那句是“我信陈朗”。方远合电脑的动作，慢了半拍。"
+        }
+      ],
+      "minorSpeakers": [
+        "第一张：走廊监控，陈朗和贺明远擦肩，手递手，金属物反光。",
+        "大爷：哦，那就再放回去吧。",
+        "大爷：那要看谁批。有批条的，光明正大；没批条的，跟我打声招呼也行。上个月有人拿走一把K头的，说是会长批的。批条贴墙上，我瞅了一眼——纸是好纸，章是红的。就是那字，不像学生写的。",
+        "大爷：三枚。公章、财务章、校长私章。私章最大，一盖半个格。",
+        "大爷：私章。半个格都占满了。",
+        "大爷：齐。齐得跟打印的一样。学生写字谁有那么齐？",
+        "大爷：撕了。第二天就撕了。",
+        "大爷：来了个戴眼镜的，撕完还问我“这章是真的吧”。",
+        "大爷：我说真的。他脸就白了。",
+        "大爷：真章的白，假章的也白。我这双眼睛分得出来，他那张脸分不出来。",
+        "一张照片：小满趴在窗口，手里举着一张手绘的感谢卡，卡上画着五个小人手拉手，其中一个戴着围巾。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH14",
+      "alias": "ch14",
+      "title": "焊死的门",
+      "bodyLines": 122,
+      "blocks": 123,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "know_song_dream",
+        "flag_song_home",
+        "know_entrance_locked",
+        "flag_fang_venue"
+      ],
+      "metaLines": [
+        "地点：旧校舍、器材室、校医室门口 / 时间：11月16日，周四，傍晚 / 在场人：林默、宋辞、器材室大爷、护士"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "大爷：借什么？",
+        "大爷：撬棍不外借。上次借的人还回来，少了一截漆。",
+        "大爷：三年前那次。左手拿的，走的时候还把门给我带上了。讲礼貌的贼，最难防。",
+        "大爷：记手，不记脸。脸会换，手不会。你这只手虎口有茧——写字写的，不是干活写的。",
+        "护士翻着登记本嘀咕：你上次开的药还没吃完，又来。这个月第五回了，跑得比复查都勤。",
+        "护士：你这账记得比我们科室的账都清。",
+        "护士：第五回。我也记一笔。",
+        "阿姨：凉的别吃。你胃。",
+        "阿姨：我也没问你要不要。",
+        "宿管：帽子摘了。耳朵得看见。",
+        "宿管：登记要看见耳朵，规定。你耳朵又不咬人。",
+        "宿管：不知道。你问这个干什么？"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH15",
+      "alias": "ch15",
+      "title": "看台上的坦白",
+      "bodyLines": 122,
+      "blocks": 124,
+      "mainOptions": 4,
+      "relOptions": 4,
+      "grants": [
+        "flag_chen_confession",
+        "flag_chen_secret",
+        "flag_chen_told_zhou",
+        "flag_chen_told_fang",
+        "know_chen_trapped"
+      ],
+      "metaLines": [
+        "地点：操场看台、器材室门口 / 时间：11月21日，周二，晚 / 在场人：陈朗、林默、老教练"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "老教练：平地摔跤的人，心里有事。",
+        "老教练：贴上。跑吧。心里的事，跑完再说。",
+        "老教练：这么晚。",
+        "老教练：陈朗？",
+        "老教练：那孩子跑得快。快的人有个毛病——觉得慢下来就是错。",
+        "老教练：慢下来才知道自己跑的是什么。他不敢。",
+        "老教练：他学费分三期。第一期是我垫的。他每个月还我五十，还到第三个月，我让他停了。",
+        "老教练：他还的时候手抖。我要一个手不抖的学生，不要一个手抖着还钱的学生。"
+      ],
+      "followups": 4
+    },
+    {
+      "id": "CH16",
+      "alias": "ch16",
+      "title": "巡逻路线",
+      "bodyLines": 111,
+      "blocks": 112,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "know_zhou_route_live",
+        "know_patrol_gap",
+        "item_patrol_map",
+        "know_chen_payday",
+        "know_fang_crow"
+      ],
+      "metaLines": [
+        "地点：宣传栏、校园 / 时间：11月24日，周五 / 在场人：五人"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "宣传栏贴出新通知：校园安全巡逻队，学生会主办，五人编组，落款周叙。巡逻日记，林默记了三条。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH17",
+      "alias": "ch17",
+      "title": "餐巾纸",
+      "bodyLines": 125,
+      "blocks": 126,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "item_napkin_map",
+        "know_song_sees",
+        "know_guard_scent",
+        "know_handwriting_seed",
+        "know_zhou_odd",
+        "know_back_gate"
+      ],
+      "metaLines": [
+        "地点：校长办公室、配餐间、校医室、食堂 / 时间：11月28日，周二 / 在场人：贺明远、林默、驼背保安、宋辞、周叙、护士"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "阿姨：找谁？",
+        "阿姨：不找就快走。这层楼不让停。",
+        "阿姨：刚才那人，天天来。",
+        "阿姨：拿餐巾。一天三张，不多拿。他说他手脏。",
+        "“校长面：红章三枚，私章占半格。”",
+        "“保安面：手指敲两下，节奏是信号。”",
+        "“宋辞面：看不见的手，看见的纸。”",
+        "护士翻着本子嘀咕：又来了。胃疼不等人，药也不等人。",
+        "护士：单子压好，下次胃疼别硬扛。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH18",
+      "alias": "ch18",
+      "title": "灯下黑",
+      "bodyLines": 95,
+      "blocks": 96,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "flag_fang_backup",
+        "know_usb",
+        "flag_zhou_takes_pc",
+        "flag_group_search",
+        "flag_fang_hidden"
+      ],
+      "metaLines": [
+        "地点：机房、走廊、学生会 / 时间：12月1日，周五，深夜 / 在场人：周叙、陈朗、宋辞、方远、林默、保洁阿姨"
+      ],
+      "conditional": [
+        {
+          "cond": "flag_fang_hides_ip",
+          "text": "方远把013号的截图又存了一份。“IP的事，还在。”"
+        },
+        {
+          "cond": "flag_fang_guard_note",
+          "text": "方远调过11月8日晚的监控——那一段，恰好是坏的。"
+        },
+        {
+          "cond": "flag_fang_venue",
+          "text": "方远报出了焊锁的型号：“市面最普通的一种。买得起的人很多。”"
+        }
+      ],
+      "minorSpeakers": [
+        "阿姨：又是你们几个。喝水，别喝自来水，机房的龙头是凉的。",
+        "阿姨：我扫了八年地。哪个屋晚上亮灯，我比校长清楚。",
+        "阿姨：走的时候把门给我带上。这门一开一夜，我早上五点来，里面跟冰窖一样。",
+        "创建日期：2021年9月1日。开学第一天。一个在开学第一天就建好的文件夹，名字叫“灯下黑”，计划比失踪早两年——早两年的人，在想什么？方远没有看这个日期，林默把它抄进右栏，后面画了个问号。问号旁边，他想给宋辞留个位置——宋辞的问号画得比他圆。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH19",
+      "alias": "ch19",
+      "title": "白页",
+      "bodyLines": 141,
+      "blocks": 143,
+      "mainOptions": 4,
+      "relOptions": 4,
+      "grants": [
+        "item_novel",
+        "item_novel_kept",
+        "know_novel",
+        "know_song_ulcer",
+        "item_novel_fang"
+      ],
+      "metaLines": [
+        "地点：宋辞宿舍楼下、走廊 / 时间：12月5日，周二，晚 / 在场人：宋辞、林默、周叙（交错）、宿管阿姨、室友"
+      ],
+      "conditional": [
+        {
+          "cond": "flag_song_home",
+          "text": "他把稿子递过来时补了一句：“上次你送我回去。这次换我托付你。”"
+        }
+      ],
+      "minorSpeakers": [
+        "宿管：402的？他不出门，饭是我给端上去的。你劝劝。",
+        "宿管：吃饭。三天，就吃了一个苹果。苹果还是我给的。",
+        "宿管：吃。一天三回，我看着表吃的。这孩子把药当饭。",
+        "室友：他今天没出来。泡面我给他留了一碗，他没动。",
+        "室友：没睡。两点我起来喝水，他还在写。台灯罩了张纸，怕光漏出去。",
+        "宿管：402，水房的盆是你的吧？泡了两天了。",
+        "宿管：泡着不洗，招虫子。",
+        "宿管：你上回也说今天。",
+        "宿管：写完再说。盆我给你端回去了。",
+        "宿管：别谢。你妈上回打电话，问你是不是又瘦了。我说瘦了。她在那头半天没说话。",
+        "宿管：她说，让他写。写完再睡。",
+        "宿管：登记。",
+        "宿管：夜里上楼都要登记。",
+        "宿管：辣的呢？",
+        "宿管：胃不好还吃辣？",
+        "宿管：把楼号也写上。",
+        "宿管：他昨晚吃了半碗面。",
+        "宿管：不辣的。辣的留着，说等写完那章再吃。"
+      ],
+      "followups": 4
+    },
+    {
+      "id": "CH20",
+      "alias": "ch20",
+      "title": "菜单与箱子",
+      "bodyLines": 115,
+      "blocks": 116,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "item_friday_note",
+        "item_detonator_box",
+        "flag_chen_busted",
+        "know_lab_box",
+        "item_box_photo",
+        "know_lab_box",
+        "flag_told_zhou_friday",
+        "flag_fang_friday"
+      ],
+      "metaLines": [
+        "地点：食堂、活动室、旧校舍 / 时间：12月5日—12月8日 / 在场人：五人、陈朗、食堂阿姨"
+      ],
+      "conditional": [
+        {
+          "cond": "flag_evidence_public",
+          "text": "仓库门口的挂锁是新的——箱子的事传开后，那边早有警觉。"
+        }
+      ],
+      "minorSpeakers": [
+        "连坐姿他也记：周叙吃饭永远靠墙坐，面向门。面对门的人，随时准备走。牛主任端着盘子从旁边过，盘子里两块豆腐，切得方方正正。",
+        "牛主任：习惯了。被子叠豆腐块，豆腐也切豆腐块。",
+        "牛主任：吃饭也按块吃。一块一口，不许多。",
+        "牛主任：你们那桌，谁把米粒剩在盘子里了？",
+        "牛主任：下回吃完。粮食不记账，可惜。",
+        "阿姨：你妈上回带的那罐辣酱，还有吗？",
+        "阿姨：她上次来，站在门口没进来。我说进来坐，她说怕耽误你。",
+        "阿姨：你妈那人，站门口也要把鞋上的土蹭干净。你随她。",
+        "阿姨：周五的鱼我给你留一块。别看别人吃什么，看自己碗里。",
+        "阿姨：谢什么。你妈给过钱的。",
+        "大爷：又是你。第几趟了？",
+        "大爷：胶带一卷够缠八个箱子。你上回领了两卷。",
+        "大爷：箱子多，东西也多。",
+        "大爷：你右手抖。",
+        "大爷：跑累了抖左手。右手抖，是心里有事。",
+        "老板：陈朗，这个月第四次赊了。",
+        "老板：你上次也这么说。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH21",
+      "alias": "ch21",
+      "title": "十四秒录音",
+      "bodyLines": 174,
+      "blocks": 175,
+      "mainOptions": 2,
+      "relOptions": 0,
+      "grants": [
+        "flag_believe_fang",
+        "flag_believe_zhou"
+      ],
+      "metaLines": [
+        "地点：机房天台、行政楼外、机房 / 时间：12月12日，周二，白天到晚 / 在场人：方远、林默、陈朗、后勤大叔"
+      ],
+      "conditional": [
+        {
+          "cond": "flag_zhou_takes_pc",
+          "text": "方远盯着屏幕：“上周这台电脑在他手里抱了三天。文件夹还在，是运气。”"
+        },
+        {
+          "cond": "flag_group_search",
+          "text": "文件夹从那天起缺了两个子目录。方远这周查到的，比上周少。"
+        },
+        {
+          "cond": "flag_fang_hidden",
+          "text": "这两晚方远睡在你宿舍，录完音，他一直盯着门口。"
+        },
+        {
+          "cond": "flag_fang_paused",
+          "text": "方远把手机翻过来扣在桌上：“我停过两周手。痒。”"
+        }
+      ],
+      "minorSpeakers": [
+        "第一条：今晚有事。第二条：他今天进办公室两次。晚自习要收手机，林默的手机在讲台的袋子里躺了一晚上。",
+        "值日生在后面喊：陈朗，你的手机在二十号！",
+        "大叔：你怎么又在这儿？",
+        "大叔：等人蹲鸽子笼？下去等。",
+        "大叔：鸽子认窝不认人。你蹲这儿，它们当你是一块石头。",
+        "大叔：孵了三天了。你别看。",
+        "大叔：看了它就不孵了。它怕人惦记。",
+        "大叔：喂它们。喂了就不认生了。",
+        "阿姨：今天怎么慢慢吃？",
+        "阿姨：等时间也得嚼。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH21-A",
+      "alias": "ch21_a",
+      "title": "一周之约",
+      "bodyLines": 34,
+      "blocks": 34,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [
+        "flag_believe_fang"
+      ],
+      "metaLines": [
+        "地点：活动室 / 时间：当晚 / 在场人：林默、周叙、方远"
+      ],
+      "conditional": [],
+      "minorSpeakers": [],
+      "followups": 0
+    },
+    {
+      "id": "CH21-B",
+      "alias": "ch21_b",
+      "title": "坠落",
+      "bodyLines": 33,
+      "blocks": 33,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [
+        "flag_believe_zhou",
+        "flag_fang_icu",
+        "item_recording"
+      ],
+      "metaLines": [
+        "地点：活动室、医院走廊 / 时间：当晚至次日 / 在场人：林默、周叙、陈朗（电话）"
+      ],
+      "conditional": [],
+      "minorSpeakers": [],
+      "followups": 0
+    },
+    {
+      "id": "CH22",
+      "alias": "ch22",
+      "title": "怀表与帽檐",
+      "bodyLines": 263,
+      "blocks": 265,
+      "mainOptions": 4,
+      "relOptions": 4,
+      "grants": [
+        "know_watch",
+        "know_note",
+        "know_yuan_reason",
+        "item_diary",
+        "know_yuan_undercover",
+        "flag_told_zhou_brother",
+        "flag_fang_knows_brother",
+        "flag_vigil_fang"
+      ],
+      "metaLines": [
+        "地点：活动室、保安亭、围墙外、校门口面馆 / 时间：12月16日，周六，傍晚 / 在场人：林默、林渊"
+      ],
+      "conditional": [
+        {
+          "cond": "flag_fang_icu",
+          "text": "学校发了一张通知。白纸，黑字，只有两行：关于我校学生方远意外受伤的情况说明。下面没有盖章，只有班主任的签字。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "事故后第三天，林默决定整理活动室。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "医院那边每小时报一次，报告的人只说三个字：还那样。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "那天夜里医院来了电话，说方远的手指动了一下。林默在黑暗里坐起来，把日记抱到胸前，又放下。"
+        }
+      ],
+      "minorSpeakers": [
+        "册子的字迹：左手，横画上挑。",
+        "第一页：李成。警校。线人编号。往下的字越写越急：周叙＝贺明远的儿子，随母姓。但他递出来的全是假情报，孩子们安全。学生会里另有眼线。别信学生会。周叙可以争取。",
+        "第二页：转学手续。档案调到这所学校，是他办的。理由写的是“监护人工作调动”。",
+        "第三页：一张手绘的巡逻图——保安亭到地下入口的每条路，都标了“走不了”三个字。图角一行小字：",
+        "第四页：保安排班表，手抄。换班时间用铅笔写，改过三次。最后一次改在旁边画了个圈，圈里写着“七分钟”。",
+        "第五页：校长的车牌号，仓库的位置，地下入口的第二把锁。每一条后面都标了日期，日期后面标了“未证实”。",
+        "第八页只有两行：宋辞胃病，别让他跑。他跑不了长的。",
+        "下面一行小字：陈朗家欠债，校长用钱。别让他一个人扛。",
+        "第九页：方远的U盘，别收走。那孩子把命放在里面。",
+        "最后一条：弟弟每天17:20路过保安亭。走得很快。睡不够。",
+        "交接班的动作做得很熟：钥匙串从一只手交到另一只手，两个人各说一句“后门锁卡”。",
+        "老保安：后门的锁卡，别硬拧。",
+        "老保安：这孩子找你三回了。",
+        "老保安：你们认识？",
+        "老保安：老林，你那口音，不像我们那儿的。",
+        "老保安：改得了口音，改不了走路。",
+        "老保安：你走路左脚轻。以前受过伤？",
+        "老保安：摔的不会一直轻。",
+        "老保安：你这人，问三句答一句。行，我也不问了。夜班我替你，你回去睡。",
+        "老保安：替。你眼睛底下的青，比我孙女的黑眼圈还重。",
+        "老保安：老林，那孩子看你的眼神，不像老乡。",
+        "老保安：像看家里人。",
+        "老板：老林，还是素面？",
+        "老板：加给谁？",
+        "老板：老林每回都坐角落。今天带人来，稀客。",
+        "老板：弟弟就多吃点。这碗我请。",
+        "老板：不用就当我欠你的。你上回帮我赶走那两个醉汉。",
+        "老板：下回不用数，我认得你。"
+      ],
+      "followups": 4
+    },
+    {
+      "id": "CH23",
+      "alias": "ch23",
+      "title": "拆围巾",
+      "bodyLines": 187,
+      "blocks": 188,
+      "mainOptions": 4,
+      "relOptions": 0,
+      "grants": [
+        "know_scarf",
+        "know_pen",
+        "know_nose",
+        "flag_chen_list",
+        "know_zhou_mother",
+        "know_chen_shiver",
+        "item_usb_zhou",
+        "flag_fang_backup",
+        "know_usb"
+      ],
+      "metaLines": [
+        "地点：天台 / 时间：12月19日，周二，午 / 在场人：周叙、陈朗、林默、保洁阿姨"
+      ],
+      "conditional": [
+        {
+          "cond": "flag_told_zhou_brother",
+          "text": "他把U盘递得更稳：“你哥早知道我在攒。他日记里写着“周叙可以争取”。”"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "林默：方远摔下去那天——"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "周叙：不是我推的。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "林默：那是谁？"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "周叙：我不知道。我到的时候，平台边的鞋已经在那儿了。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "林默：你为什么去平台？"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "周叙：因为他给我发了一条消息。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "林默：什么消息？"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "周叙：“我在平台上，你敢不敢来。”"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "林默：他为什么叫你？"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "周叙：因为我在他眼里，一直是那个“内鬼”。"
+        },
+        {
+          "cond": "flag_chen_told_zhou",
+          "text": "周叙把U盘往前推了半寸：“作弊名单的事，他跟你说过。我知道。”"
+        },
+        {
+          "cond": "flag_chen_told_fang",
+          "text": "陈朗的手机震了一下，方远发来的，四个字：“名单，我要。”"
+        },
+        {
+          "cond": "flag_chen_secret",
+          "text": "只有你和陈朗知道看台那晚的话。他接过名单复印件时，手是稳的。"
+        },
+        {
+          "cond": "flag_believe_zhou",
+          "text": "改去方远宿舍找备份，机箱搁在哪儿，他记得比谁都清楚。"
+        }
+      ],
+      "minorSpeakers": [
+        "他回：“老大，你是不是要干傻事？”",
+        "阿姨：这围巾谁的？",
+        "阿姨：洗的时候别用热水。羊毛的，热水一烫就缩。",
+        "阿姨：我织过。以前在纺织厂。",
+        "阿姨：这线细。织的人手不重。",
+        "阿姨：你妈手稳。",
+        "阿姨：小伙子，东西藏身上，别藏太久。藏久了，人就直不起腰。",
+        "第三十七个文件夹：转账，名单，监控，还有一个文件夹的名字就叫“围巾”。",
+        "提交人一栏：C.L.",
+        "阿姨：天台上的！别站栏杆上！掉下来我扫不干净！",
+        "阿姨：蹲着也算！退后一步！",
+        "三个人各自收东西：周叙把U盘擦了一遍装回布套；陈朗把袜筒又提了提；林默把记事本翻开，在今天的页码上画了一道横线。",
+        "横线下面，他写：今天没有秘密了。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH24",
+      "alias": "ch24",
+      "title": "手腕上的疤",
+      "bodyLines": 277,
+      "blocks": 279,
+      "mainOptions": 4,
+      "relOptions": 4,
+      "grants": [
+        "know_abstract",
+        "know_menu",
+        "know_wrist",
+        "flag_plan_on",
+        "flag_yuan_lead",
+        "flag_song_hospital",
+        "flag_fang_hands",
+        "commit_zhou",
+        "commit_chen",
+        "commit_song",
+        "commit_fang"
+      ],
+      "metaLines": [
+        "地点：活动室、食堂、器材室 / 时间：12月22日，周五，晚 / 在场人：周叙、陈朗、宋辞、林默、林渊、器材室大爷"
+      ],
+      "conditional": [
+        {
+          "cond": "know_entrance_locked",
+          "text": "周叙在图上的旧入口画了个叉：“焊死的那扇，别指望。走通风井。”"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "方远的位置空着。他的参与落在一张纸上：019，22:00，别提前，别延后。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "机箱已经在病房里，屏幕的光映着输液管。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "陈朗和林默把方远的机箱搬进病房，方远在病床上报线序，机箱一路开着远程备份。"
+        }
+      ],
+      "minorSpeakers": [
+        "路线图画得很细：保安亭、行政楼、旧校舍、地下入口，每条路旁边标了时间，时间的单位是分钟，不是“一会儿”。",
+        "牛主任：今天怎么都不说话？",
+        "牛主任：好。吃饭就吃饭。",
+        "牛主任：明天食堂做红烧肉。你们几个，来早点。",
+        "牛主任：食堂请。我只管切。",
+        "大爷：撬棍不外借。",
+        "大爷：第三根了。前两根都没还。",
+        "大爷：命不值钱。押个日期。",
+        "大爷：十块不够。赔二十。",
+        "大爷：记手。你们这几双手，我认得。",
+        "大爷：你这双手最像。",
+        "大爷：像当过兵的。也像当过贼的。",
+        "大爷：井里用。别用学校的，学校的绳子挂过横幅，晒脆了。",
+        "大爷：我在这屋里待了二十年。二十年，什么都得有一点。",
+        "大爷：没有。别问。",
+        "大爷：你脸上写着。",
+        "大爷：没断。我搓的。",
+        "大爷：我以前在船上干活。",
+        "大爷：以前是以前。",
+        "最后一行：如果19号没上线，去第三块地板。"
+      ],
+      "followups": 4
+    },
+    {
+      "id": "CH25",
+      "alias": "ch25",
+      "title": "行动夜",
+      "bodyLines": 290,
+      "blocks": 291,
+      "mainOptions": 2,
+      "relOptions": 0,
+      "grants": [
+        "know_wrist",
+        "flag_song_saved",
+        "flag_song_injured"
+      ],
+      "metaLines": [
+        "地点：活动室、水房走廊、通风竖井 / 时间：12月26日，周二，白天到晚 / 在场人：周叙、陈朗、宋辞、林默、林渊"
+      ],
+      "conditional": [
+        {
+          "cond": "flag_fang_icu",
+          "text": "队伍里空一个位置。体育老师没点名，点名册上那一行被划了一道。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "方远理的是病房那台机箱的线。"
+        },
+        {
+          "cond": "not flag_fang_icu",
+          "text": "方远：019原盘在22:00自动跑。别提前，别延后。另外——我的显示器，谁帮我还给许闻。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "字条改由病房窗台压着的那张补上——一样的字，他早写好了。"
+        },
+        {
+          "cond": "flag_song_hospital",
+          "text": "宋辞是下午从医院拔了针回来的。手背贴着棉球，袖子拉下来盖住，谁碰跟谁急。"
+        },
+        {
+          "cond": "know_song_dream",
+          "text": "出门前他停了一下，说“我梦到的那块地，今天要用上了”。"
+        },
+        {
+          "cond": "flag_told_zhou_friday",
+          "text": "水房外的走廊比计划里多了一个岗——校长那边，提前有了防备。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "路过住院部，林默把一张字条压在方远窗台的信封底下——我们去了。回来给你讲。"
+        },
+        {
+          "cond": "item_novel_kept",
+          "text": "稿子从贴身兜里抽出，封皮还带着体温。"
+        },
+        {
+          "cond": "know_novel",
+          "text": "这张纸的折法和小说里夹的那张一样——左上折，压边。"
+        },
+        {
+          "cond": "flag_song_saved",
+          "text": "活页纸翻过来，背面是空白的，只有一道压痕——写字用力留下的印。对着手电照，压痕是三个字：别回头。"
+        }
+      ],
+      "minorSpeakers": [
+        "数学老师：陈朗，你站起来说说，公差为什么是两秒？",
+        "阿姨：今天怎么吃这个？",
+        "阿姨：想吃就多吃。汤管够。",
+        "牛主任：吃这么多，晚上跑得动？",
+        "牛主任：那就好。晚上别在楼道里跑，地滑。",
+        "阿姨：拿着。晚上饿。",
+        "阿姨：记账上。",
+        "阿姨：记你妈的。她上回来，说你瘦。",
+        "大爷的话他记着：第三根，别丢。",
+        "一个粗嗓子：你是哪个班的？",
+        "粗嗓子：走不动就坐地上。",
+        "粗嗓子：这学生不对劲，脸白得跟纸一样。",
+        "另一个：先拖进去，等校长来。",
+        "另一个：校长在几楼？",
+        "粗嗓子：三楼。先把这学生关起来。",
+        "另一个：他口袋里是什么？",
+        "粗嗓子：药。苦的。",
+        "粗嗓子：药一会儿吃。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH25-A",
+      "alias": "ch25_a",
+      "title": "十分钟",
+      "bodyLines": 39,
+      "blocks": 39,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [
+        "flag_song_saved"
+      ],
+      "metaLines": [
+        "地点：水房走廊、竖井口 / 时间：当晚 / 在场人：陈朗、宋辞、林默、林渊"
+      ],
+      "conditional": [
+        {
+          "cond": "flag_yuan_lead",
+          "text": "他改过的路线绕开了玻璃房，伤口只蹭到前臂外侧，绷带缠了三圈就够。"
+        }
+      ],
+      "minorSpeakers": [],
+      "followups": 0
+    },
+    {
+      "id": "CH25-B",
+      "alias": "ch25_b",
+      "title": "竖井",
+      "bodyLines": 36,
+      "blocks": 36,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [
+        "flag_song_injured"
+      ],
+      "metaLines": [
+        "地点：通风竖井 / 时间：当晚 / 在场人：林默、陈朗"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "井里的声音很清楚：自己的呼吸，陈朗的呼吸，还有一滴水，从很高的地方落下来，砸在铁上，隔四秒一滴。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH26",
+      "alias": "ch26",
+      "title": "玻璃隔间",
+      "bodyLines": 277,
+      "blocks": 279,
+      "mainOptions": 4,
+      "relOptions": 4,
+      "grants": [
+        "flag_zhou_front",
+        "flag_victims_first",
+        "flag_police_called",
+        "know_edu_bureau",
+        "flag_lin_guarantee",
+        "flag_chen_backed",
+        "flag_chen_secret",
+        "item_novel_kept",
+        "flag_fang_hands"
+      ],
+      "metaLines": [
+        "地点：地下实验室 / 时间：12月26日，深夜 / 在场人：林默、陈朗、林渊、贺明远、周叙、韩队"
+      ],
+      "conditional": [
+        {
+          "cond": "item_usb_zhou or know_usb",
+          "text": "U盘在林默兜里，他递了出去——周叙在正门引人的路上，把原件拷了一份给他。方远核过校验码。"
+        },
+        {
+          "cond": "flag_song_saved",
+          "text": "右小臂的绷带从袖口露出来，他抬手时把它又按回去了。韩队看了一眼，没问。"
+        },
+        {
+          "cond": "flag_fang_backup",
+          "text": "同一时刻，机房的自动备份跑完了——019号，全量。"
+        },
+        {
+          "cond": "flag_fang_hands and flag_fang_icu",
+          "text": "病房的机箱在22:00自动录下了走廊对峙的全程，声音进了证据目录。"
+        },
+        {
+          "cond": "flag_fang_hands and not flag_fang_icu",
+          "text": "机房的机箱在22:00自动录下了走廊对峙的全程，声音进了证据目录。"
+        },
+        {
+          "cond": "flag_fang_friday",
+          "text": "箱内设备的照片也并进了证据目录，编号排在监控后面。"
+        },
+        {
+          "cond": "flag_song_injured",
+          "text": "陈朗从储物间把宋辞背出来——他昏迷着，手里攥着铅笔，指节掰不开。陈朗用温水泡了半天，才把手指一根一根掰开。"
+        },
+        {
+          "cond": "flag_song_saved",
+          "text": "宋辞伏在警车后座输液——那支铅笔在林默兜里，他没还。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "林渊看向病房的方向：人还没醒，病房那台机箱连着远端备份，一夜没断。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "林默：病房那边怎么样？"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "林渊：备份。病房那台机箱连着远端备份，一夜没断。"
+        },
+        {
+          "cond": "flag_fang_icu",
+          "text": "把方远的设备连夜送去韩队的技术科，由那边先恢复镜像。"
+        }
+      ],
+      "minorSpeakers": [
+        "牌子上只有数字：07，11。",
+        "女孩：……几号了？",
+        "女孩：我进来的时候是八号。",
+        "女孩：没有。他们抽血。",
+        "女孩：四次。第四次我不肯，他们按住我。",
+        "女孩：我也不是怕。",
+        "女孩：我是在想我妈会不会来找我。",
+        "护工：我是护工。",
+        "护工：钥匙。",
+        "韩队：地下？——林渊，你在下面？",
+        "韩队：报位置。",
+        "韩队：几个人？",
+        "韩队：成年人是谁？",
+        "韩队：知道了。",
+        "韩队：二楼还有没有人？",
+        "韩队：有人拿家伙吗？",
+        "韩队：那就不是家伙。",
+        "韩队：……知道了。",
+        "韩队：都不许动！——周叙，你没事吧。",
+        "韩队：老林，你手上那层灰。",
+        "韩队：回去洗了再说话。",
+        "韩队：你是记事的那个？",
+        "韩队：记到哪儿了？",
+        "韩队：今晚归我。你从明天记。",
+        "韩队：从你没看见的那部分开始。我这边有一份东西，明天给你。",
+        "韩队：备案编号。你自己看不出来的那一段。",
+        "韩队：铅笔也算？",
+        "女孩：我妈在广东。",
+        "女孩：我不信。我叫了一声。没人应。",
+        "女孩：叫我妈的名字。",
+        "女孩：我还以为我的腿不行了。",
+        "女孩：你怎么知道？",
+        "女孩：我很沉。",
+        "何：那个玻璃房子，我进去的时候有两间。",
+        "何：另一间锁着。我听见里面有声音。"
+      ],
+      "followups": 4
+    },
+    {
+      "id": "CH27-TRUE",
+      "alias": "ch27_true",
+      "title": "灯下不黑",
+      "bodyLines": 73,
+      "blocks": 73,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [
+        "flag_believe_fang",
+        "flag_fang_backup",
+        "flag_song_injured"
+      ],
+      "metaLines": [
+        "地点：监控室、公证处、机房、校门口 / 时间：1月17日 / 在场人：六人、韩队、督查组、许闻母亲（远景）"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "监控室里坐了三拨人：韩队的警员，教育局督查组，还有六个学生。",
+        "十一秒里，贺明远说：“名单收齐了就处理掉。一个不留。”",
+        "韩队：笔交出来。你儿子攒的东西，比你这三年签的所有字都值钱。",
+        "文件上写得明白：签了这个，他妈的信托就归基金会。",
+        "韩队：备案编号那件事，是我经手的失职。",
+        "韩队：……对。查无此件。",
+        "韩队：许母那块板子，让她再挂一周。等公告贴出来，她自己摘。程序走完，得让她亲手摘——不然她那口气，咽不顺。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH27-BAD",
+      "alias": "ch27_bad",
+      "title": "信任的代价",
+      "bodyLines": 70,
+      "blocks": 70,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [
+        "flag_believe_zhou",
+        "flag_suspect_chen"
+      ],
+      "metaLines": [
+        "地点：校长办公室、旧校舍、医院、活动室 / 时间：1月上旬 / 在场人：五人、贺明远"
+      ],
+      "conditional": [
+        {
+          "cond": "not flag_fang_backup",
+          "text": "三天后，医院下了第二次病危。再三天，走廊的灯白了一夜。U盘还串在他颈绳上，编号018，里面什么都没来得及存。"
+        },
+        {
+          "cond": "flag_fang_backup",
+          "text": "他活了下来。右手落了毛病，握不稳鼠标。备份在机房019号。可那一夜之后，再没有人能把它放进任何一间法庭。"
+        }
+      ],
+      "minorSpeakers": [
+        "最后发出去的是：阿默，没事，真的。",
+        "他认了全部：设备、钥匙、名单。校长当众夸他“迷途知返”，给了他“将功赎罪”的机会。",
+        "再见到他，是在通报里：学生会原会长周叙，涉嫌组织、参与，已被刑拘。他认了主谋。一个字没辩。",
+        "陈小满：哥哥什么时候回来呀？"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH27-HIDDEN",
+      "alias": "ch27_hidden",
+      "title": "更深一层",
+      "bodyLines": 77,
+      "blocks": 77,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [],
+      "metaLines": [
+        "地点：机房、督查组驻地、活动室 / 时间：1月下旬 / 在场人：六人、沈仲文"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "韩队：这页，我先不签。",
+        "韩队：签了就得往上递。往上递，就得看是谁的手接。",
+        "沈仲文：孩子们受委屈了。学校会善后，你们还小，往前看。",
+        "沈仲文：林默。令兄的事，局里会……跟进。",
+        "沈仲文：该到的那一步。",
+        "沈仲文：你还小。长大了就懂了。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH27-ZHOU",
+      "alias": "ch27_zhou",
+      "title": "共犯",
+      "bodyLines": 70,
+      "blocks": 70,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [
+        "flag_lin_guarantee",
+        "flag_zhou_takes_pc",
+        "flag_zhou_front"
+      ],
+      "metaLines": [
+        "地点：天台、活动室、机场 / 时间：2月 / 在场人：林默、周叙"
+      ],
+      "conditional": [
+        {
+          "cond": "not flag_fang_backup",
+          "text": "证据差一口气，校长取保候审。"
+        },
+        {
+          "cond": "flag_fang_backup",
+          "text": "校长判了。可判词里没有“教育专项”那六个字——那层卷宗，锁在教育局。判了他爸，只是把他爸挪进了一间更硬的屋子。"
+        }
+      ],
+      "minorSpeakers": [
+        "韩队私下告诉林默：再有一次机会，就收网。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH27-CHEN",
+      "alias": "ch27_chen",
+      "title": "傻子联盟",
+      "bodyLines": 85,
+      "blocks": 85,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [
+        "flag_chen_backed",
+        "flag_chen_secret",
+        "flag_victims_first"
+      ],
+      "metaLines": [
+        "地点：韩队办公室、城中村面馆 / 时间：2月 / 在场人：陈朗、韩队、陈小满、林默"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "韩队：你知道这是伪证？",
+        "韩队：知道还拿来？",
+        "韩队：下次伪造，把打印份额的编号也编对。",
+        "韩队：每台打印机有份额。你这个号，是小学部的。",
+        "韩队：……滚。",
+        "处分下来：退学。通报里用了“迷途知返”，转头把“实验器材损坏”的账也记在他头上。",
+        "韩队：我知道。",
+        "韩队：改不了。通报是给别人看的。",
+        "韩队：给我看的。",
+        "陈小满：默哥！狼哥哥！你的尾巴呢？",
+        "陈小满：那我什么时候算“人”？",
+        "陈小满：你作证不算。你老说真的。",
+        "陈小满：那你上次说带我去看海呢？",
+        "父亲：你少跟那些人来往，咱家经不起。",
+        "老教练：一碗宽的。少放辣。",
+        "老教练：这是什么？",
+        "老教练：我说过，停了。",
+        "老教练：面钱。五块是下次的。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH27-SONG",
+      "alias": "ch27_song",
+      "title": "小说家",
+      "bodyLines": 69,
+      "blocks": 69,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [
+        "item_novel_kept",
+        "know_novel"
+      ],
+      "metaLines": [
+        "地点：医院407病房、签售会 / 时间：1月—夏 / 在场人：宋辞、林默、编辑（电话）"
+      ],
+      "conditional": [],
+      "minorSpeakers": [
+        "护士：醒了先喝水。",
+        "护士：笔尖没断。",
+        "有个读者追问：扉页那六个傻逼，第六个是谁？",
+        "读者：他为什么不进来？",
+        "编辑：最后一个条件是什么意思？",
+        "编辑：……那我不催。但我等着。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH27-FANG",
+      "alias": "ch27_fang",
+      "title": "黑客帝国",
+      "bodyLines": 63,
+      "blocks": 63,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [
+        "flag_fang_backup",
+        "flag_fang_hands"
+      ],
+      "metaLines": [
+        "地点：机房、医院、打印店 / 时间：3月 / 在场人：方远、林默、许闻、林渊"
+      ],
+      "conditional": [
+        {
+          "cond": "not flag_fang_backup",
+          "text": "他顿了顿。“本来该是六份。差的那份，就是案子定不干净的原因。”"
+        },
+        {
+          "cond": "flag_fang_knows_brother",
+          "text": "方远补了一句：“哥那边也有一份清单。两边的编号，现在对得上。”"
+        },
+        {
+          "cond": "flag_fang_backup",
+          "text": "校长判了十年。从犯的线往上够不着——卷宗在教育局那一层，锁着。"
+        },
+        {
+          "cond": "not flag_fang_backup",
+          "text": "校长判了三年。判得轻，因为链条在最后一环断了。"
+        }
+      ],
+      "minorSpeakers": [
+        "许闻：显示器……还给你。螺丝我也都收着。",
+        "许闻：那算我请假。",
+        "许闻：我补。",
+        "许闻：我没教过你。",
+        "许闻：那算教？",
+        "许闻：……你这人，真闷。",
+        "许闻：我当初说的是“你这人真怪”。",
+        "挂钩旁边贴着一张标签：勿动·许闻位。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH28-TRUE",
+      "alias": "ch28_true",
+      "title": "火锅",
+      "bodyLines": 49,
+      "blocks": 49,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [],
+      "metaLines": [],
+      "conditional": [],
+      "minorSpeakers": [],
+      "followups": 0
+    },
+    {
+      "id": "CH28-BAD",
+      "alias": "ch28_bad",
+      "title": "空活动室",
+      "bodyLines": 26,
+      "blocks": 26,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [],
+      "metaLines": [],
+      "conditional": [],
+      "minorSpeakers": [
+        "保安：自己不能找自己。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH28-ZHOU",
+      "alias": "ch28_zhou",
+      "title": "空围巾",
+      "bodyLines": 42,
+      "blocks": 42,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [],
+      "metaLines": [],
+      "conditional": [],
+      "minorSpeakers": [
+        "老规矩的第一条：纸上的事，才作数。周叙从讲义里抽出一张打印的座位表，递过来。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH28-CHEN",
+      "alias": "ch28_chen",
+      "title": "面馆",
+      "bodyLines": 49,
+      "blocks": 49,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [],
+      "metaLines": [],
+      "conditional": [],
+      "minorSpeakers": [
+        "陈小满：默哥，狼真的冬眠吗？",
+        "陈小满：那你冬天最忙？",
+        "陈小满：为什么？",
+        "陈小满：那我以后当警察。",
+        "陈小满：我写的就是作业！",
+        "陈小满：他高啊。",
+        "陈小满：你矮，但你力气大。",
+        "陈小满：不说了。说多了就不值钱了。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH28-SONG",
+      "alias": "ch28_song",
+      "title": "样张",
+      "bodyLines": 39,
+      "blocks": 39,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [],
+      "metaLines": [],
+      "conditional": [],
+      "minorSpeakers": [
+        "医生：你那五个兄弟。",
+        "医生：……行，六个。",
+        "医生：我认真听的是你的胃。",
+        "医生：胃比嘴老实。"
+      ],
+      "followups": 0
+    },
+    {
+      "id": "CH28-FANG",
+      "alias": "ch28_fang",
+      "title": "挂牌",
+      "bodyLines": 36,
+      "blocks": 36,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [],
+      "metaLines": [],
+      "conditional": [],
+      "minorSpeakers": [],
+      "followups": 0
+    },
+    {
+      "id": "CH28-HIDDEN",
+      "alias": "ch28_hidden",
+      "title": "第一案",
+      "bodyLines": 49,
+      "blocks": 49,
+      "mainOptions": 0,
+      "relOptions": 0,
+      "grants": [],
+      "metaLines": [],
+      "conditional": [],
+      "minorSpeakers": [
+        "“第一案，立案人：我们。”"
+      ],
+      "followups": 0
+    }
+  ],
+  "totals": {
+    "readableLines": 4538,
+    "blocks": 4573,
+    "mainOptions": 99,
+    "relOptions": 36,
+    "metaLines": 37,
+    "markerLines": 34,
+    "conditional": 68,
+    "minorSpeaker": 347,
+    "tailMetaLines": 119,
+    "bodyNonBlank": 4744
+  },
+  "variables": [
+    "commit_chen",
+    "commit_fang",
+    "commit_song",
+    "commit_zhou",
+    "flag_believe_fang",
+    "flag_believe_zhou",
+    "flag_chen_backed",
+    "flag_chen_busted",
+    "flag_chen_confession",
+    "flag_chen_list",
+    "flag_chen_secret",
+    "flag_chen_told_fang",
+    "flag_chen_told_zhou",
+    "flag_evidence_public",
+    "flag_fang_active",
+    "flag_fang_backup",
+    "flag_fang_friday",
+    "flag_fang_guard_note",
+    "flag_fang_hands",
+    "flag_fang_hidden",
+    "flag_fang_hides_ip",
+    "flag_fang_icu",
+    "flag_fang_knows_brother",
+    "flag_fang_paused",
+    "flag_fang_venue",
+    "flag_fang_watched",
+    "flag_group_calm",
+    "flag_group_search",
+    "flag_lin_guarantee",
+    "flag_lin_silent",
+    "flag_plan_on",
+    "flag_police_called",
+    "flag_song_backed",
+    "flag_song_home",
+    "flag_song_hospital",
+    "flag_song_injured",
+    "flag_song_saved",
+    "flag_song_shielded",
+    "flag_suspect_chen",
+    "flag_told_zhou_brother",
+    "flag_told_zhou_friday",
+    "flag_victims_first",
+    "flag_vigil_fang",
+    "flag_yuan_lead",
+    "flag_zhou_front",
+    "flag_zhou_takes_pc",
+    "item_box_photo",
+    "item_detonator_box",
+    "item_diary",
+    "item_friday_note",
+    "item_milk_tea",
+    "item_napkin_map",
+    "item_note_back",
+    "item_novel",
+    "item_novel_fang",
+    "item_novel_kept",
+    "item_patrol_map",
+    "item_photo_eye_pic",
+    "item_prediction_note",
+    "item_recording",
+    "item_song_draft",
+    "item_timeline",
+    "item_usb_zhou",
+    "know_abstract",
+    "know_abstract_lines",
+    "know_back_gate",
+    "know_brother_signal",
+    "know_cam_blind",
+    "know_chen_access",
+    "know_chen_envelope",
+    "know_chen_guilty",
+    "know_chen_hand",
+    "know_chen_key",
+    "know_chen_payday",
+    "know_chen_shiver",
+    "know_chen_sister",
+    "know_chen_sneeze",
+    "know_chen_strong",
+    "know_chen_threepm",
+    "know_chen_tissue",
+    "know_chen_training",
+    "know_chen_trapped",
+    "know_chen_trust",
+    "know_edu_bureau",
+    "know_entrance_locked",
+    "know_fang_crow",
+    "know_fang_usb",
+    "know_guard_name_li",
+    "know_guard_outline",
+    "know_guard_scent",
+    "know_handwriting_seed",
+    "know_ip_office",
+    "know_keyhole",
+    "know_lab_box",
+    "know_li_sketch",
+    "know_menu",
+    "know_menu_watch",
+    "know_nose",
+    "know_note",
+    "know_novel",
+    "know_old_route",
+    "know_patrol_gap",
+    "know_pen",
+    "know_scarf",
+    "know_scarf_reject",
+    "know_scarf_worn",
+    "know_song_breath",
+    "know_song_dream",
+    "know_song_pills",
+    "know_song_sees",
+    "know_song_ulcer",
+    "know_usb",
+    "know_watch",
+    "know_wrist",
+    "know_xuwen_classmate",
+    "know_xuwen_file",
+    "know_yuan_reason",
+    "know_yuan_undercover",
+    "know_zhou_cover",
+    "know_zhou_defend",
+    "know_zhou_excuse",
+    "know_zhou_mother",
+    "know_zhou_night",
+    "know_zhou_odd",
+    "know_zhou_polite",
+    "know_zhou_route_live",
+    "know_zhou_still",
+    "rel_chen",
+    "rel_fang",
+    "rel_song",
+    "rel_zhou"
+  ],
+  "characterChanges": [
+    {
+      "id": "ch-linmo",
+      "before": {
+        "name": "林默",
+        "file_tag": "linmo",
+        "tags": [
+          "灰狼",
+          "主角",
+          "转学生",
+          "代码已定义"
+        ]
+      },
+      "after": {
+        "name": "林默",
+        "tags": [
+          "灰狼",
+          "主角",
+          "玩家视角",
+          "预编译"
+        ],
+        "file_tag": "vn3_linmo"
+      }
+    },
+    {
+      "id": "ch-ziyu",
+      "before": {
+        "name": "周叙",
+        "file_tag": "ziyu",
+        "tags": [
+          "白狐",
+          "学生会会长",
+          "设定稿待接入"
+        ]
+      },
+      "after": {
+        "name": "周叙",
+        "tags": [
+          "雪豹",
+          "学生会会长",
+          "预编译"
+        ],
+        "file_tag": "ziyu"
+      }
+    },
+    {
+      "id": "ch-chenlang",
+      "before": {
+        "name": "陈朗",
+        "file_tag": "chenlang",
+        "tags": [
+          "犬",
+          "体育生",
+          "设定稿待接入"
+        ]
+      },
+      "after": {
+        "name": "陈朗",
+        "tags": [
+          "虎",
+          "体育生",
+          "预编译"
+        ],
+        "file_tag": "chenlang"
+      }
+    },
+    {
+      "id": "ch-songci",
+      "before": {
+        "name": "宋辞",
+        "file_tag": "songci",
+        "tags": [
+          "灰兔",
+          "文学社",
+          "设定稿待接入"
+        ]
+      },
+      "after": {
+        "name": "宋辞",
+        "tags": [
+          "黑猫",
+          "文学社",
+          "预编译"
+        ],
+        "file_tag": "songci"
+      }
+    },
+    {
+      "id": "ch-fangyuan",
+      "before": {
+        "name": "方远",
+        "file_tag": "fangyuan",
+        "tags": [
+          "乌鸦",
+          "技术宅",
+          "设定稿待接入"
+        ]
+      },
+      "after": {
+        "name": "方远",
+        "tags": [
+          "浣熊",
+          "技术宅",
+          "预编译"
+        ],
+        "file_tag": "fangyuan"
+      }
+    },
+    {
+      "id": "ch-principal",
+      "before": {
+        "name": "衡校长",
+        "file_tag": "principal",
+        "tags": [
+          "狮",
+          "校长",
+          "反派",
+          "设定稿待接入"
+        ]
+      },
+      "after": {
+        "name": "贺明远",
+        "tags": [
+          "鹰",
+          "校长",
+          "反派",
+          "设定稿待接入"
+        ],
+        "file_tag": "principal"
+      }
+    }
+  ],
+  "degraded": [
+    {
+      "node": "CH22",
+      "kind": "差分降级",
+      "note": "D 线 A/B 双标记 flag_fang_knows_brother 与 flag_vigil_fang 同时授予，未按线情境区分"
+    },
+    {
+      "node": "CH23",
+      "kind": "差分降级",
+      "note": "D 线 B 线替换情境（去方远宿舍找备份）未单独标记，按主标记 flag_fang_backup + know_usb 落地"
+    },
+    {
+      "node": "CH24",
+      "kind": "差分降级",
+      "note": "D 线 B 线搬机箱情境未单独标记，按 flag_fang_hands 主标记落地"
+    },
+    {
+      "node": "CH26",
+      "kind": "差分降级",
+      "note": "D 线 B 线韩队技术科恢复情境未单独标记，按 know_edu_bureau 主标记落地"
+    },
+    {
+      "node": "CH27/CH28 四条个人线",
+      "kind": "文本缺口",
+      "note": "个人线以 commit_* 承诺＋物证组合为门槛；无承诺且七支门控均不满足时落中性兜底尾声 ch27_neutral，不进 CH28 个人后日谈"
+    }
+  ]
+}

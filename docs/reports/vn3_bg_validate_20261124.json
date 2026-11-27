@@ -1,0 +1,497 @@
+{
+  "count_root": 40,
+  "manifest_count": 40,
+  "sizes": [
+    [
+      1920,
+      1080
+    ]
+  ],
+  "duplicates": {},
+  "issues": [],
+  "contact_sheet": "L:\\AI\\FurryVN\\VN3_光蚀之处\\docs\\reports\\vn3_bg_contact_20261124.jpg",
+  "min_std": 27.6,
+  "max_std": 75.6,
+  "rows": [
+    {
+      "slot": "station_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\station_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2967835,
+      "mean": 94.1,
+      "std": 58.7,
+      "sha256": "ba31d60b698748f2c8f95f17500953debaff0d889b1ba2f2ca45e7713df225c3"
+    },
+    {
+      "slot": "gate_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\gate_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 3076065,
+      "mean": 99.7,
+      "std": 75.6,
+      "sha256": "280a03b43b1d4d94a1ee906e8ca0c2e3257c87bfe8d1328f4fa0832b06f92574"
+    },
+    {
+      "slot": "classroom_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\classroom_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2788434,
+      "mean": 79.4,
+      "std": 67.4,
+      "sha256": "f629bf84b1ba5fbdcbde2eace15024a4df430fdbeb7b40adab1103c5a7643cc1"
+    },
+    {
+      "slot": "corridor_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\corridor_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2526611,
+      "mean": 112.5,
+      "std": 60.1,
+      "sha256": "a6d16709c47d723bd74b307526d94e1948c63f330e773e0ce9acbf21ab985216"
+    },
+    {
+      "slot": "cafeteria_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\cafeteria_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2652627,
+      "mean": 116.6,
+      "std": 60.4,
+      "sha256": "4a6f1f5be3e85db0dd527fc726ede72f0cb56f69fa32fed3f72e65a74238a803"
+    },
+    {
+      "slot": "dorm_room_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\dorm_room_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2807837,
+      "mean": 82.3,
+      "std": 54.4,
+      "sha256": "3a4f27ca6a2e22d9b5cb10649af415f1e2bfb87f81ca9cd38bfc6c333a60a1a0"
+    },
+    {
+      "slot": "dorm_corridor_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\dorm_corridor_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2657445,
+      "mean": 114.9,
+      "std": 48.2,
+      "sha256": "55a7826ada78539193634767d1148a27d7fa58b4e4dc5a153197ab9ee1649027"
+    },
+    {
+      "slot": "activity_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\activity_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2596806,
+      "mean": 93.8,
+      "std": 67.2,
+      "sha256": "13d8abac3963ebec965344d23f5ed28c1cec3a56c2102416bf21c6b0fc438f1e"
+    },
+    {
+      "slot": "old_school_ext_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\old_school_ext_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2790017,
+      "mean": 54.5,
+      "std": 34.4,
+      "sha256": "05a975a7f91e55f5c6411247bfcec8d301aa36d99873dcf9ebec7bb8a86f02d0"
+    },
+    {
+      "slot": "old_school_int_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\old_school_int_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2688082,
+      "mean": 86.1,
+      "std": 64.6,
+      "sha256": "177ae2ff05d0bfb2a41599d8085eb2771e25c4a0c6e8efe47947d93abfa9123c"
+    },
+    {
+      "slot": "guard_booth_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\guard_booth_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2741176,
+      "mean": 58.9,
+      "std": 43.9,
+      "sha256": "d10cef2df2e1ac3ecc679458d7794b17145681375f2b663569c4783f039811f3"
+    },
+    {
+      "slot": "playground_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\playground_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2626134,
+      "mean": 129.8,
+      "std": 52.3,
+      "sha256": "5f7c92770ef280e307bce8a4419cbc370de728ff20472a817e579072f2adad7c"
+    },
+    {
+      "slot": "admin_corridor_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\admin_corridor_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2542924,
+      "mean": 90.2,
+      "std": 56.6,
+      "sha256": "8c8e1e687e1ab916f4d7c11def15571ba66da9d17aa5aec1c0eace69fe2ddcf8"
+    },
+    {
+      "slot": "principal_office_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\principal_office_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2551506,
+      "mean": 69.4,
+      "std": 57.0,
+      "sha256": "19f1074b6ce72fd8c1b6b1fc9ac7ea106b2072709484f35d7fe053f145d9fb6c"
+    },
+    {
+      "slot": "archive_room_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\archive_room_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2741643,
+      "mean": 95.7,
+      "std": 74.0,
+      "sha256": "d8118c780e1f17c8bde017a65ab51143c51389c8fb08341c631cbd24306be4c5"
+    },
+    {
+      "slot": "wall_gap_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\wall_gap_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2628330,
+      "mean": 54.7,
+      "std": 45.0,
+      "sha256": "8d51ff0432c99624872dde1de0dc66e318c7f7bcc5fecd634ebb1c8ff23246e6"
+    },
+    {
+      "slot": "power_room_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\power_room_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2267682,
+      "mean": 69.0,
+      "std": 29.4,
+      "sha256": "acca439bb760d4168528186ac1b96a2d9352228609acf8c8ec82611b22f88cca"
+    },
+    {
+      "slot": "lab_room_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\lab_room_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2318694,
+      "mean": 64.9,
+      "std": 73.3,
+      "sha256": "873b17ab48182ff8489b73beef736efb9d92b40c57b552bf28ff01207e3f3506"
+    },
+    {
+      "slot": "glass_room_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\glass_room_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2513470,
+      "mean": 68.2,
+      "std": 37.1,
+      "sha256": "ee4a0e30dc9edc637c9729bc3d3d2a211d488650736ad62a92277696dc586b85"
+    },
+    {
+      "slot": "shaft_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\shaft_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 3004116,
+      "mean": 55.8,
+      "std": 34.7,
+      "sha256": "8292d22e6e77ce996a427cbd294b9cc722333ce57e2612c8422c684ce11f5fc4"
+    },
+    {
+      "slot": "rooftop_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\rooftop_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2685454,
+      "mean": 51.0,
+      "std": 27.6,
+      "sha256": "690cbf71b6250949cf49f143feab7f0e50b813213f4c26a993fc8553879dcd5e"
+    },
+    {
+      "slot": "hospital_ward_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\hospital_ward_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2260896,
+      "mean": 85.3,
+      "std": 50.1,
+      "sha256": "b6d247533307de651e2cf7150c95dd4b3cd779fb69ead33257f74d173e9b33b3"
+    },
+    {
+      "slot": "noodle_shop_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\noodle_shop_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2538618,
+      "mean": 89.8,
+      "std": 58.2,
+      "sha256": "9e07c02f99b62626c5955861da91c09a5711003a71ec0a59a2231ffbcedddf5d"
+    },
+    {
+      "slot": "print_shop_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\print_shop_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2851853,
+      "mean": 78.6,
+      "std": 60.3,
+      "sha256": "2ae9f3abfac15a34a562d4956f4a0f4716ebee4543138fc7d6f93bd0e6b78887"
+    },
+    {
+      "slot": "cafeteria_back_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\cafeteria_back_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2047856,
+      "mean": 69.2,
+      "std": 44.2,
+      "sha256": "37c8175036f11eec319d7726ae4c2b5668aee46c6a669183aafecefa4365d209"
+    },
+    {
+      "slot": "library_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\library_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2479638,
+      "mean": 80.3,
+      "std": 74.5,
+      "sha256": "e1e292af24d0a1aab26e99056328ba171a07a3d4d54d15679efd59bd02210df8"
+    },
+    {
+      "slot": "gym_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\gym_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2152680,
+      "mean": 116.6,
+      "std": 55.3,
+      "sha256": "dc493def252bd1e1800f864cdfae2e3388bb4748e15c34bca041125b4a99aa48"
+    },
+    {
+      "slot": "infirmary_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\infirmary_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2483120,
+      "mean": 72.8,
+      "std": 48.0,
+      "sha256": "e0e4149d047d8a829c9a933a0a73d293844526c762672ab00b3b4b4fcbee61fd"
+    },
+    {
+      "slot": "auditorium_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\auditorium_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2479168,
+      "mean": 80.5,
+      "std": 51.1,
+      "sha256": "2f04d56bac9a66fe095f4fdbd93d3340951e676d0bd1c18aa41725cb09c7954e"
+    },
+    {
+      "slot": "equipment_room_day",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\equipment_room_day.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 3059493,
+      "mean": 71.0,
+      "std": 58.3,
+      "sha256": "90b3c7ab7bd06bbaba51312dede675f3066ddc792ee36f4a5b8844470e12f961"
+    },
+    {
+      "slot": "gate_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\gate_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2729969,
+      "mean": 97.2,
+      "std": 67.9,
+      "sha256": "5452645d87bb5c0fe6ebd5a1e63c2ac81f3adf91caf3f90eac2c03ca843ce730"
+    },
+    {
+      "slot": "classroom_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\classroom_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2331325,
+      "mean": 84.3,
+      "std": 69.4,
+      "sha256": "2d0557fe18da685685ef51aa558c0c14bc9771a9bda07f304aa8512b8ba3afd0"
+    },
+    {
+      "slot": "corridor_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\corridor_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2180128,
+      "mean": 89.7,
+      "std": 48.6,
+      "sha256": "ae14b96f35a46aa8bee2b4729b614ebf210095f84f4d9f17a4336c54ce2b83e3"
+    },
+    {
+      "slot": "cafeteria_dusk",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\cafeteria_dusk.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2455972,
+      "mean": 92.4,
+      "std": 73.1,
+      "sha256": "45e9b12c384ff13d3dcc418d60033a864330d6ed81c7d9ea620ab8d5d93d3a03"
+    },
+    {
+      "slot": "activity_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\activity_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2155785,
+      "mean": 66.0,
+      "std": 59.4,
+      "sha256": "c27baa68cb30be0c360c06a4834aabad0e21045919a59c4eaeeecb475244f20e"
+    },
+    {
+      "slot": "activity_empty",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\activity_empty.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2534301,
+      "mean": 51.9,
+      "std": 60.6,
+      "sha256": "e2544ab15d89af87a2956cd3960c6e2244d80f7aabebe437bb3b3f4a81c1f9ee"
+    },
+    {
+      "slot": "old_school_rain",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\old_school_rain.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 3228977,
+      "mean": 97.6,
+      "std": 52.9,
+      "sha256": "e5b61e0c33fa6e6160ebaf503225903f2568db232976b7df59f83add67034b24"
+    },
+    {
+      "slot": "playground_dusk",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\playground_dusk.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 3099173,
+      "mean": 122.2,
+      "std": 60.4,
+      "sha256": "03b891e3884ed26a6d2cb684b2e001df3a0a0b3726fdc9be1c02d3961ccdb819"
+    },
+    {
+      "slot": "hospital_night",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\hospital_night.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2293734,
+      "mean": 81.3,
+      "std": 57.9,
+      "sha256": "724fe3a77afcce3eb061dfebc8741ff940589b19acbe6f0bfef3296dd74c7693"
+    },
+    {
+      "slot": "rooftop_dusk",
+      "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\assets\\bg_gen_20261124\\rooftop_dusk.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bytes": 2607013,
+      "mean": 78.1,
+      "std": 46.7,
+      "sha256": "238d3fd8320649a21013c08b9b7a5271051e1247bb6eaed70f290179c24b529f"
+    }
+  ]
+}

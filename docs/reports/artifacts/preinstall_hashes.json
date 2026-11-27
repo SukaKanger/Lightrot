@@ -1,0 +1,132 @@
+[
+  {
+    "rel": "screens.rpy",
+    "bytes": 42783,
+    "sha256": "a0bd5e40cbb3c8e6ea09e685ba82dc9737952e265736881c382f970733388a0a"
+  },
+  {
+    "rel": "ui\\20_ambience.rpy",
+    "bytes": 2629,
+    "sha256": "2ece617372fd909e31d276d484d5d9d54df4a706cb3d16c05dad7c7fc8b34074"
+  },
+  {
+    "rel": "ui\\30_logo_gold.rpy",
+    "bytes": 1706,
+    "sha256": "2b5c9ea8da6294cba416ed8600a05a76b4a277b8206178f2f1880ccace789964"
+  },
+  {
+    "rel": "ui\\vn3_about.rpy",
+    "bytes": 11147,
+    "sha256": "fea083ff6105cc35fcdb36f089e298edf631b3041254f6d491e5963fbd3481fd"
+  },
+  {
+    "rel": "ui\\vn3_chapters.rpy",
+    "bytes": 2223,
+    "sha256": "0b118c5968aa167bc720360c1f2d075cbdde6259f5778f7dd91a3641e090a40f"
+  },
+  {
+    "rel": "ui\\vn3_disclaimer.rpy",
+    "bytes": 6787,
+    "sha256": "1b59f8a17aabf99f3ffe62a80d39ef1e0e362da8799e9bc9d54927079563a588"
+  },
+  {
+    "rel": "ui\\vn3_gallery.rpy",
+    "bytes": 2988,
+    "sha256": "6241a6f497cec90ffb8c547d3058e64553ff96265e34af8fbd2a892f406aae16"
+  },
+  {
+    "rel": "ui\\vn3_help.rpy",
+    "bytes": 1851,
+    "sha256": "4dbd0fe7c83d1ab6735cd7bba5fa04b0510feca5769529f81c96ce333d68b871"
+  },
+  {
+    "rel": "ui\\vn3_history.rpy",
+    "bytes": 2110,
+    "sha256": "c507ed6d5b31424c0f9d47bceef273f1119e9aa2efe92d7edb28b78739d9976d"
+  },
+  {
+    "rel": "ui\\vn3_hud.rpy",
+    "bytes": 5666,
+    "sha256": "6f1c07fe2d6f0ec2aa2c44c03ba04484a0b510b61dbdc2d629fa4a725c8c6fd7"
+  },
+  {
+    "rel": "ui\\vn3_loading.rpy",
+    "bytes": 2156,
+    "sha256": "3e656a520238cb86b5782fe61b3a7fc8943f8b8d1082faf4411ee4e5b86d08c9"
+  },
+  {
+    "rel": "ui\\vn3_mainmenu.rpy",
+    "bytes": 10612,
+    "sha256": "b7506748362d1cb7a67ae15f55bff12e4a7568c6a7611db835305fffac28bfff"
+  },
+  {
+    "rel": "ui\\vn3_motion.rpy",
+    "bytes": 3275,
+    "sha256": "0e9ff5800550fd30f6c6e2fd63ed64dc58e062fd22a9f73343162756faf91193"
+  },
+  {
+    "rel": "ui\\vn3_name.rpy",
+    "bytes": 2703,
+    "sha256": "fefa4cfdc116c507409feb0dbfc3a2e35150f1a4305ea5526b538fbad665ad75"
+  },
+  {
+    "rel": "ui\\vn3_notice.rpy",
+    "bytes": 11808,
+    "sha256": "c825810a4d328bffad13b2c029c2d43d8b52ac6010d39224ef945ede6b9be441"
+  },
+  {
+    "rel": "ui\\vn3_preferences.rpy",
+    "bytes": 12250,
+    "sha256": "0444afc07ca71db1df6a0a729335f7bfdb830566b6cb20deede9468a910bfe9f"
+  },
+  {
+    "rel": "ui\\vn3_radius.rpy",
+    "bytes": 1651,
+    "sha256": "1f82ace00fc023a2ecdd5bee7b5a7d5f977f2bc9381871bf9eda73fe5dc9408d"
+  },
+  {
+    "rel": "ui\\vn3_saveload.rpy",
+    "bytes": 5483,
+    "sha256": "0f9f470a5d2445e2c77e5dd64cf82305ed79134ffcb37891cde4ff785acd9a9b"
+  },
+  {
+    "rel": "ui\\vn3_settings_skin.rpy",
+    "bytes": 2230,
+    "sha256": "2c6f22ae0fcfb55dabe749f95e3e9ebb6b82a9089ab414499f21cbd0528d8e82"
+  },
+  {
+    "rel": "ui\\vn3_shell.rpy",
+    "bytes": 7429,
+    "sha256": "d9e4e570c523a9c1df003798362cc608addb867f9520714f5fc634770bdf14ce"
+  },
+  {
+    "rel": "ui\\vn3_state.rpy",
+    "bytes": 5491,
+    "sha256": "c83e3605fc0c3d7507fc7fefaba460bb8a4f453af6c4435714870b72ecc316cb"
+  },
+  {
+    "rel": "ui\\vn3_theme.rpy",
+    "bytes": 6867,
+    "sha256": "f6b73f7ad699ad0ec7ed590ebf1634ac7f01f03c24388b50fc4eb8f4043c2137"
+  },
+  {
+    "rel": "ui\\vn3_typing.rpy",
+    "bytes": 3323,
+    "sha256": "76e9c1041e4e3e752048c52dfce04675aefb9c0cab4daa35e427eead78cd2105"
+  },
+  {
+    "rel": "script.rpy",
+    "bytes": 1668,
+    "sha256": "c9cb08826e1a4c3a250b61986dc81b2f95a20f9182727d323a5c0de95a0cdf03"
+  },
+  {
+    "rel": "zz_accept_cap.rpy",
+    "bytes": 2516,
+    "sha256": "9b5060bab247933052db3ec2b77e4312a00465a21d820cb9a180832152917b14"
+  },
+  {
+    "rel": "core\\05_version.rpy",
+    "bytes": 2303,
+    "sha256": "2e3546ce74d9280ae918ffe1b872b4a52b181e9d11d0b9abe4997dac1b990278"
+  }
+]

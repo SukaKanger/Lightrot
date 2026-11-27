@@ -1,0 +1,23 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": null,
+    "icon_name": "\u5149\u8680\u4e4b\u5904",
+    "include_pil": false,
+    "include_sqlite": false,
+    "layout": null,
+    "name": "\u5149\u8680\u4e4b\u5904",
+    "numeric_version": 12816,
+    "orientation": "sensorLandscape",
+    "package": "com.sukakanger.lightrot",
+    "permissions": [
+        "VIBRATE"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": true,
+    "version": "1.28.16-Beta"
+}

@@ -1,0 +1,392 @@
+{
+  "target_size": [
+    1920,
+    1080
+  ],
+  "images": [
+    {
+      "id": "cg01",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG01.png",
+      "source_sha256": "6fa27681ed62cacf54c0904ef3aacae4c03d9f7d25b027e35b57ecd768062648",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg01.png",
+      "dest_sha256": "6fa27681ed62cacf54c0904ef3aacae4c03d9f7d25b027e35b57ecd768062648",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg02",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG02.png",
+      "source_sha256": "5686ec21f1a4ca1670df99e7371a5e07207f467e91816e6fe6996007426f5738",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg02.png",
+      "dest_sha256": "5686ec21f1a4ca1670df99e7371a5e07207f467e91816e6fe6996007426f5738",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg03",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG03.png",
+      "source_sha256": "2ab68b91985637fa0bfff07ae809373ade2ab854557d70d39bd77fc0e8be88bf",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg03.png",
+      "dest_sha256": "2ab68b91985637fa0bfff07ae809373ade2ab854557d70d39bd77fc0e8be88bf",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg04",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG04.png",
+      "source_sha256": "b422f3b241c15923cd9fe0c321c6ddd39323d39ec078778f511b106f60a61c35",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg04.png",
+      "dest_sha256": "b422f3b241c15923cd9fe0c321c6ddd39323d39ec078778f511b106f60a61c35",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg05",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG05.png",
+      "source_sha256": "1c0cf244357ea86ad740e3fdbff70aa87d47852d3c3f1fbaa4172dc85889e574",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg05.png",
+      "dest_sha256": "1c0cf244357ea86ad740e3fdbff70aa87d47852d3c3f1fbaa4172dc85889e574",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg06",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG06.png",
+      "source_sha256": "816b88d576fb1324ae8f75f078485665e4dd45d3c4756bd3d08890f20c19c1fc",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg06.png",
+      "dest_sha256": "816b88d576fb1324ae8f75f078485665e4dd45d3c4756bd3d08890f20c19c1fc",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg07",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG07.png",
+      "source_sha256": "1f04979bc1e38a7babbadc744c56a65a7dc43d8d7988ab877131261cdcf2fa29",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg07.png",
+      "dest_sha256": "1f04979bc1e38a7babbadc744c56a65a7dc43d8d7988ab877131261cdcf2fa29",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg08",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG08.png",
+      "source_sha256": "305ad546b3febec6a41ec44ba16b6094ea47b54091e8456e595f96dc2b1e4e04",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg08.png",
+      "dest_sha256": "305ad546b3febec6a41ec44ba16b6094ea47b54091e8456e595f96dc2b1e4e04",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg09",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\fix\\CG-09.png",
+      "source_sha256": "c5fa6f8ed6e154affc47b776d5a0047f92f05ed6f7d05df725cee0099de96196",
+      "source_size": [
+        2048,
+        1152
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg09.png",
+      "dest_sha256": "f37be88a5e573c8f5ffb7f0dc1da9820b2e033ddba17e3701ec95e1cf4f2411a",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": true
+    },
+    {
+      "id": "cg10",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG10.png",
+      "source_sha256": "7a6ccf6d3078942487d52fa51d8ed580abf9a3b8f98d64d8a796087c6ec19272",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg10.png",
+      "dest_sha256": "7a6ccf6d3078942487d52fa51d8ed580abf9a3b8f98d64d8a796087c6ec19272",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg11",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG11.png",
+      "source_sha256": "49137c3d5a587fb45dc62fa28aeaad03a13bb7461f706cc927dc8049ee6edd5b",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg11.png",
+      "dest_sha256": "49137c3d5a587fb45dc62fa28aeaad03a13bb7461f706cc927dc8049ee6edd5b",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg12",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG12.png",
+      "source_sha256": "09f94b3ee3dba73e699690cf0581860e480332f9eabdf427483f536e373785be",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg12.png",
+      "dest_sha256": "09f94b3ee3dba73e699690cf0581860e480332f9eabdf427483f536e373785be",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg13",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG13.png",
+      "source_sha256": "6e2b5849b2246b7a41c24ab9fc15df58b043ab8881d5d5f9cbd32c77c63e9c55",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg13.png",
+      "dest_sha256": "6e2b5849b2246b7a41c24ab9fc15df58b043ab8881d5d5f9cbd32c77c63e9c55",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg14",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG14.png",
+      "source_sha256": "4e449decdb3a45e0a510fe576304e3a1000a3e90f11ea296f71d454d3cb4e70d",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg14.png",
+      "dest_sha256": "4e449decdb3a45e0a510fe576304e3a1000a3e90f11ea296f71d454d3cb4e70d",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg15",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG15.png",
+      "source_sha256": "6e71735b4c5ac8d8b122b2f2601a5cd28a724e0e0d2b9a9ac0e8dde986299fe6",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg15.png",
+      "dest_sha256": "6e71735b4c5ac8d8b122b2f2601a5cd28a724e0e0d2b9a9ac0e8dde986299fe6",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg16",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG16.png",
+      "source_sha256": "9ac3b9e6bd018b074021ae3726352179f2a5cecb82454a7063feaf837f7f2cc7",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg16.png",
+      "dest_sha256": "9ac3b9e6bd018b074021ae3726352179f2a5cecb82454a7063feaf837f7f2cc7",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg17",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG17.png",
+      "source_sha256": "ee12e65557e25768d7352aa8695adf19d86919a9ca515ef3dca4c8f280188265",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg17.png",
+      "dest_sha256": "ee12e65557e25768d7352aa8695adf19d86919a9ca515ef3dca4c8f280188265",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg18",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG18.png",
+      "source_sha256": "0cf9676028b6456de800d3bb9251c423625a9a9e851cb2c04855d4ea808760fc",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg18.png",
+      "dest_sha256": "0cf9676028b6456de800d3bb9251c423625a9a9e851cb2c04855d4ea808760fc",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg19",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG19.png",
+      "source_sha256": "78f955da149d167a6859fa94a04399361d8c1d15ff187d4327932935aa07a822",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg19.png",
+      "dest_sha256": "78f955da149d167a6859fa94a04399361d8c1d15ff187d4327932935aa07a822",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg20",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG20.png",
+      "source_sha256": "33758beaa50b4dcc93ad3811a6b08f709c8631fc1b6931e8f2200f661b4f42a5",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg20.png",
+      "dest_sha256": "33758beaa50b4dcc93ad3811a6b08f709c8631fc1b6931e8f2200f661b4f42a5",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg21",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\fix\\CG-21b.png",
+      "source_sha256": "0ff7ab39c77e9dcaf2e7ec26530a9e2c69ac1aeae18af2d206c5908e9f4fa2d0",
+      "source_size": [
+        2048,
+        1152
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg21.png",
+      "dest_sha256": "1fc9c0757b951b157d07651f56c5488bb22c9a3b51738c2995cddd52d2a13510",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": true
+    },
+    {
+      "id": "cg22",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG22.png",
+      "source_sha256": "f22245149f6bfd86e37d65d9d407065b563fadf09694df3e2fc9a4ef95cabbe7",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg22.png",
+      "dest_sha256": "f22245149f6bfd86e37d65d9d407065b563fadf09694df3e2fc9a4ef95cabbe7",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg23",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG23.png",
+      "source_sha256": "1a0af1fc509bf495fbf04af8a714acff341520d9e169d22c1c9452a5931957e9",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg23.png",
+      "dest_sha256": "1a0af1fc509bf495fbf04af8a714acff341520d9e169d22c1c9452a5931957e9",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    },
+    {
+      "id": "cg24",
+      "source": "D:\\Desktop\\VN3_成品_临时\\NEW_IN\\final\\CG24.png",
+      "source_sha256": "3cb8a7bf0c3c2f5bfeb42e69c8770daaf201fc5dd3da23e90ca8d50e28b2867f",
+      "source_size": [
+        1920,
+        1080
+      ],
+      "dest": "L:\\AI\\FurryVN\\VN3_光蚀之处\\game\\images\\cg\\cg24.png",
+      "dest_sha256": "3cb8a7bf0c3c2f5bfeb42e69c8770daaf201fc5dd3da23e90ca8d50e28b2867f",
+      "dest_size": [
+        1920,
+        1080
+      ],
+      "resampled": false
+    }
+  ]
+}

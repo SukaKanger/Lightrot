@@ -1,0 +1,150 @@
+{
+  "mark": "[vn3-cg]",
+  "black_labels": ["ch22", "ch24", "ch27_true", "ch27_bad", "ch27_hidden", "ch27_zhou", "ch27_chen", "ch27_song", "ch27_fang"],
+  "cg": [
+    {
+      "id": "cg01", "label": "ch1",
+      "anchor": "没有先看校门", "hide": "校门是铁艺的",
+      "transform": "cg_push_slow", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg02", "label": "ch1",
+      "anchor": "旁边一只手先伸过来", "hide": "炸鸡进了陈朗嘴里",
+      "transform": "cg_push_slow", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg03", "label": "ch3",
+      "anchor": "宋辞站在窗边", "hide": "第二节课后，林默在医务室外",
+      "transform": "cg_push_deep", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg04", "label": "ch4",
+      "anchor": "门后一间密室", "hide": "屋子当中一张桌子",
+      "transform": "cg_pan_h", "anchor2": "钉子还留在墙上", "transform2": "cg_push_deep",
+      "unlock": true
+    },
+    {
+      "id": "cg05", "label": "ch9",
+      "anchor": "正好碰到你，给你带的", "hide": "奶茶是热的",
+      "transform": "cg_push_slow", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg06", "label": "ch11",
+      "anchor": "保安递来一张纸条", "hide": "纸条上一行字",
+      "transform": "cg_push_slow", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg07", "label": "ch12",
+      "anchor": "他伸手去扯围巾", "hide": "陈朗的手停在半空",
+      "transform": "cg_pan_h", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg08", "label": "ch14",
+      "anchor": "他蹲在门框边", "hide": "梦里看不清脸",
+      "transform": "cg_pan_diag", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg09", "label": "ch15",
+      "anchor": "他把一叠名单递过来", "hide": "他的右手一直在抖",
+      "transform": "cg_push_slow", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg10", "label": "ch17",
+      "anchor": "餐巾纸。配餐间的餐巾", "hide": "折法是三折内翻",
+      "transform": "cg_push_deep", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg11", "label": "ch19",
+      "anchor": "桌上摊着一摞稿纸", "hide": "林默接过来，先掂了掂分量",
+      "transform": "cg_push_slow", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg12", "label": "ch21_b",
+      "anchor": "那只鞋我捡回来了", "hide": "鞋带是系的",
+      "transform": "cg_push_deep", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg13", "label": "ch22",
+      "anchor": "表盖背面那个凸起", "hide": "夹层里是一本用日历纸装订的册子",
+      "transform": "cg_pan_h_l", "anchor2": "在空屋子里却像有人开了门", "transform2": "cg_push_deep",
+      "unlock": true
+    },
+    {
+      "id": "cg14", "label": "ch22",
+      "anchor": "先摸了一下帽檐", "hide": "那只眼睛——墙上画像里的那只",
+      "transform": "cg_push_slow", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg15", "label": "ch23",
+      "anchor": "把围巾一圈一圈拆下来", "hide": "一枚U盘，缠着绝缘胶布",
+      "transform": "cg_push_slow", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg16", "label": "ch26",
+      "anchor": "周叙从贺明远背后慢慢走了出来", "hide": "贺明远的眼睛动了一下",
+      "transform": "cg_pan_h", "anchor2": "爸。你输了", "transform2": "cg_push_deep",
+      "unlock": true
+    },
+    {
+      "id": "cg17", "label": "ch27_true",
+      "anchor": "周叙签放弃继承的那支笔", "hide": "签完字，他从兜里掏出那支转了三年的笔",
+      "transform": "cg_push_slow", "anchor2": "桌上只摆着一份文件和一支笔", "transform2": "cg_push_deep",
+      "unlock": true
+    },
+    {
+      "id": "cg18", "label": "ch28_true",
+      "anchor": "陈朗抢肉，筷子快得看不清", "hide": "合照是定时拍的",
+      "transform": "cg_push_slow", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg19", "label": "ch27_bad",
+      "anchor": "办公室里，贺明远没开顶灯", "hide": "手搭在把手上",
+      "transform": "cg_push_slow", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg20", "label": "ch27_zhou",
+      "anchor": "周叙把林默约到了教学楼天台见面", "hide": "计算器留下了",
+      "transform": "cg_push_slow", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg21", "label": "ch27_chen",
+      "anchor": "陈朗围着围裙出来", "hide": "陈朗把一碗牛肉面推过来",
+      "transform": "cg_pan_h", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg22", "label": "ch27_song",
+      "anchor": "住院的日子，林默每天去念小说", "hide": "翻到第四章，把手里的铅笔削尖",
+      "transform": "cg_push_slow", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg23", "label": "ch27_fang",
+      "anchor": "他把020插进机器", "hide": "关店前，方远把编号003",
+      "transform": "cg_push_deep", "anchor2": null, "transform2": null,
+      "unlock": true
+    },
+    {
+      "id": "cg24", "label": "ch28_hidden",
+      "anchor": "六个人围着桌子", "hide": "写完他退后一步，看了看",
+      "transform": "cg_push_slow", "anchor2": "窗外天还亮着", "transform2": "cg_push_deep",
+      "unlock": true
+    }
+  ]
+}

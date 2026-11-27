@@ -1,0 +1,291 @@
+{
+  "generated_at": "2026-11-22T12:04:43+08:00",
+  "baseline_dir": "L:\\AI\\FurryVN\\VN3_光蚀之处\\docs\\screens\\accept_20261122",
+  "candidate_dir": "L:\\AI\\FurryVN\\VN3_光蚀之处\\docs\\screens\\accept_fluff_20261122",
+  "threshold": 8,
+  "art_dir": "L:\\AI\\FurryVN\\VN3_光蚀之处\\docs\\screens\\accept_fluff_20261122\\_diff_art",
+  "overall": {
+    "paired": 13,
+    "baseline_only": [],
+    "candidate_only": [],
+    "mean_abs": 1.5746,
+    "max_diff": 252,
+    "diff_pixel_ratio": 0.031957,
+    "consistency_pct": 96.804
+  },
+  "screens": [
+    {
+      "baseline_size": [
+        2378,
+        1337
+      ],
+      "candidate_size": [
+        1920,
+        1080
+      ],
+      "resized": true,
+      "mean_abs": 1.3722,
+      "max_diff": 252,
+      "diff_pixel_ratio": 0.021243,
+      "consistency_pct": 97.876,
+      "pair_art": "01_主菜单_夜景_pair.png",
+      "heat_art": "01_主菜单_夜景_heat.png",
+      "status": "ok",
+      "name": "01_主菜单_夜景.png",
+      "baseline_file": "01_主菜单_夜景.png",
+      "candidate_file": "01_主菜单_夜景.png"
+    },
+    {
+      "baseline_size": [
+        2378,
+        1337
+      ],
+      "candidate_size": [
+        1920,
+        1080
+      ],
+      "resized": true,
+      "mean_abs": 1.3711,
+      "max_diff": 252,
+      "diff_pixel_ratio": 0.021613,
+      "consistency_pct": 97.839,
+      "pair_art": "02_主菜单_悬停_pair.png",
+      "heat_art": "02_主菜单_悬停_heat.png",
+      "status": "ok",
+      "name": "02_主菜单_悬停.png",
+      "baseline_file": "02_主菜单_悬停.png",
+      "candidate_file": "02_主菜单_悬停.png"
+    },
+    {
+      "baseline_size": [
+        2378,
+        1337
+      ],
+      "candidate_size": [
+        1920,
+        1080
+      ],
+      "resized": true,
+      "mean_abs": 2.0928,
+      "max_diff": 226,
+      "diff_pixel_ratio": 0.051536,
+      "consistency_pct": 94.846,
+      "pair_art": "03_设置页_pair.png",
+      "heat_art": "03_设置页_heat.png",
+      "status": "ok",
+      "name": "03_设置页.png",
+      "baseline_file": "03_设置页.png",
+      "candidate_file": "03_设置页.png"
+    },
+    {
+      "baseline_size": [
+        2378,
+        1337
+      ],
+      "candidate_size": [
+        1920,
+        1080
+      ],
+      "resized": true,
+      "mean_abs": 1.3985,
+      "max_diff": 252,
+      "diff_pixel_ratio": 0.01995,
+      "consistency_pct": 98.005,
+      "pair_art": "04_主菜单_白天_pair.png",
+      "heat_art": "04_主菜单_白天_heat.png",
+      "status": "ok",
+      "name": "04_主菜单_白天.png",
+      "baseline_file": "04_主菜单_白天.png",
+      "candidate_file": "04_主菜单_白天.png"
+    },
+    {
+      "baseline_size": [
+        2378,
+        1337
+      ],
+      "candidate_size": [
+        1920,
+        1080
+      ],
+      "resized": true,
+      "mean_abs": 1.028,
+      "max_diff": 209,
+      "diff_pixel_ratio": 0.030473,
+      "consistency_pct": 96.953,
+      "pair_art": "05_章节选择_pair.png",
+      "heat_art": "05_章节选择_heat.png",
+      "status": "ok",
+      "name": "05_章节选择.png",
+      "baseline_file": "05_章节选择.png",
+      "candidate_file": "05_章节选择.png"
+    },
+    {
+      "baseline_size": [
+        2378,
+        1337
+      ],
+      "candidate_size": [
+        1920,
+        1080
+      ],
+      "resized": true,
+      "mean_abs": 1.0653,
+      "max_diff": 230,
+      "diff_pixel_ratio": 0.022544,
+      "consistency_pct": 97.746,
+      "pair_art": "05b_帮助_pair.png",
+      "heat_art": "05b_帮助_heat.png",
+      "status": "ok",
+      "name": "05b_帮助.png",
+      "baseline_file": "05b_帮助.png",
+      "candidate_file": "05b_帮助.png"
+    },
+    {
+      "baseline_size": [
+        2378,
+        1337
+      ],
+      "candidate_size": [
+        1920,
+        1080
+      ],
+      "resized": true,
+      "mean_abs": 0.9425,
+      "max_diff": 209,
+      "diff_pixel_ratio": 0.025373,
+      "consistency_pct": 97.463,
+      "pair_art": "06_CG画廊_pair.png",
+      "heat_art": "06_CG画廊_heat.png",
+      "status": "ok",
+      "name": "06_CG画廊.png",
+      "baseline_file": "06_CG画廊.png",
+      "candidate_file": "06_CG画廊.png"
+    },
+    {
+      "baseline_size": [
+        2378,
+        1337
+      ],
+      "candidate_size": [
+        1920,
+        1080
+      ],
+      "resized": true,
+      "mean_abs": 3.0758,
+      "max_diff": 215,
+      "diff_pixel_ratio": 0.061976,
+      "consistency_pct": 93.802,
+      "pair_art": "07_关于页_pair.png",
+      "heat_art": "07_关于页_heat.png",
+      "status": "ok",
+      "name": "07_关于页.png",
+      "baseline_file": "07_关于页.png",
+      "candidate_file": "07_关于页.png"
+    },
+    {
+      "baseline_size": [
+        2378,
+        1337
+      ],
+      "candidate_size": [
+        1920,
+        1080
+      ],
+      "resized": true,
+      "mean_abs": 2.8781,
+      "max_diff": 215,
+      "diff_pixel_ratio": 0.058092,
+      "consistency_pct": 94.191,
+      "pair_art": "07b_关于页_底部_pair.png",
+      "heat_art": "07b_关于页_底部_heat.png",
+      "status": "ok",
+      "name": "07b_关于页_底部.png",
+      "baseline_file": "07b_关于页_底部.png",
+      "candidate_file": "07b_关于页_底部.png"
+    },
+    {
+      "baseline_size": [
+        2378,
+        1337
+      ],
+      "candidate_size": [
+        1920,
+        1080
+      ],
+      "resized": true,
+      "mean_abs": 0.877,
+      "max_diff": 252,
+      "diff_pixel_ratio": 0.019671,
+      "consistency_pct": 98.033,
+      "pair_art": "08_命名窗口_pair.png",
+      "heat_art": "08_命名窗口_heat.png",
+      "status": "ok",
+      "name": "08_命名窗口.png",
+      "baseline_file": "08_命名窗口.png",
+      "candidate_file": "08_命名窗口.png"
+    },
+    {
+      "baseline_size": [
+        2378,
+        1337
+      ],
+      "candidate_size": [
+        1920,
+        1080
+      ],
+      "resized": true,
+      "mean_abs": 3.3416,
+      "max_diff": 243,
+      "diff_pixel_ratio": 0.053144,
+      "consistency_pct": 94.686,
+      "pair_art": "09_玩家须知_pair.png",
+      "heat_art": "09_玩家须知_heat.png",
+      "status": "ok",
+      "name": "09_玩家须知.png",
+      "baseline_file": "09_玩家须知.png",
+      "candidate_file": "09_玩家须知.png"
+    },
+    {
+      "baseline_size": [
+        2378,
+        1337
+      ],
+      "candidate_size": [
+        1920,
+        1080
+      ],
+      "resized": true,
+      "mean_abs": 0.2081,
+      "max_diff": 238,
+      "diff_pixel_ratio": 0.006495,
+      "consistency_pct": 99.351,
+      "pair_art": "10_引擎白卡_pair.png",
+      "heat_art": "10_引擎白卡_heat.png",
+      "status": "ok",
+      "name": "10_引擎白卡.png",
+      "baseline_file": "10_引擎白卡.png",
+      "candidate_file": "10_引擎白卡.png"
+    },
+    {
+      "baseline_size": [
+        2378,
+        1337
+      ],
+      "candidate_size": [
+        1920,
+        1080
+      ],
+      "resized": true,
+      "mean_abs": 0.8187,
+      "max_diff": 245,
+      "diff_pixel_ratio": 0.023331,
+      "consistency_pct": 97.667,
+      "pair_art": "11_读档页_pair.png",
+      "heat_art": "11_读档页_heat.png",
+      "status": "ok",
+      "name": "11_读档页.png",
+      "baseline_file": "11_读档页.png",
+      "candidate_file": "11_读档页.png"
+    }
+  ]
+}

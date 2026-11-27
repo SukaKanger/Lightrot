@@ -1,0 +1,68 @@
+# =====================================================================
+# Lightrot《光蚀之处》Git 忽略规则
+# 仅纳入源码脚本、工程配置与运行时素材；构建产物、备份回滚、
+# 存档缓存、评审/试音中间产物与大体量原始母带一律不入库。
+# =====================================================================
+
+# --- 构建产物 / 出包 / QA 中间目录 ---
+release/
+qa/
+build/
+archive/
+saves/
+snapshots/
+
+# --- 备份 / 回滚 / 破损 / 安装备份目录 ---
+_backup_*/
+_rollback_*/
+_broken_ui*/
+_fluff_install_backup_*/
+
+# --- 游戏运行时缓存与玩家存档 ---
+game/cache/
+game/saves/
+**/*.rpyb
+
+# --- 编译字节码 / Python 缓存 ---
+**/*.rpyc
+**/*.pyc
+__pycache__/
+
+# --- 运行日志与云盘上传占位文件 ---
+log.txt
+traceback.txt
+errors.txt
+*.baiduyun.uploading.cfg
+
+# --- 各类工程/脚本备份文件 ---
+*.bak
+*.bak_*
+project.fluff.json.bak_*
+
+# --- 设计评审 / 试音中间产物 ---
+design/试音/
+docs/screens/
+docs/cg_export_20261126/
+
+# --- 大体量素材母带与生成暂存（成包压缩副本见 game/ 目录） ---
+assets/audio_src/
+assets/bg_gen_20261124/
+assets/bg_16x9_backup_20261126/
+assets/cg_h264_backup_20261126/
+
+# --- 工具生成的清单文件（可由工程再生成） ---
+game/_fluff_generated.json
+
+# --- 运行时素材目录内的原始母带副本（成包压缩副本同目录保留） ---
+game/audio/bgm_cc0/_orig/
+
+# --- 签名密钥（敏感信息，不入库） ---
+android.keystore
+
+# --- 调试抓图（出包配置中已明确排除） ---
+cap_dialogue.png
+
+# --- QA / 宣传抓帧临时探针脚本（不入库） ---
+game/zzqa_*.rpy
+game/zzqa_*.rpyc
+game/zzqa_*.rpy.bak

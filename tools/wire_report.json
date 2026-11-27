@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "file": "L:\\AI\\FurryVN\\VN3_光蚀之处\\build\\game\\script.rpy",
+  "labels": 45,
+  "scenes": 48,
+  "cues": 3,
+  "focus": 2437,
+  "voice": 1786,
+  "voice_miss": 0,
+  "voice_nofile": 0,
+  "dialog": 2437,
+  "no_portrait": 0,
+  "bgm": 45,
+  "bgm_stop": 8,
+  "bgm_missing": 0,
+  "voice_rows": 183,
+  "misses": []
+}

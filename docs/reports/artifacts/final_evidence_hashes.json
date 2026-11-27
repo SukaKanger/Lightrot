@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-11-22T12:10:20.8590747+08:00",
+  "report": {
+    "sha256": "d86cd9ff178cd50c040c4dfa78bae131cfee6de98e1beb35cc234bf4f146bdc0",
+    "path": "L:\\AI\\FurryVN\\VN3_光蚀之处\\docs\\reports\\验收_FluffVN编译通道_20261122.md"
+  },
+  "artifacts": [
+    {
+      "file": "lint_raw.txt",
+      "sha256": "41f2e2d2e14d100e8cf4844c3c6932d009f17a536ff36dd68a22255917edc4dc",
+      "bytes": 432
+    },
+    {
+      "file": "lint_stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "file": "diff_final.json",
+      "sha256": "292ad77da02569a3fb5faa58b2151ec864ac50526f339c76c2337661648d574c",
+      "bytes": 7606
+    },
+    {
+      "file": "compile_stdout.txt",
+      "sha256": "3a919311450bf2f6e3dad4f068f99cd512e19866395cd612a6b4c2c19325a121",
+      "bytes": 1862
+    },
+    {
+      "file": "compile_stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "file": "material_refs.json",
+      "sha256": "1eb6dae14ac786fafd2814b65b38d4ce46fac4c9de8717604b09efadf0a086c4",
+      "bytes": 6017
+    },
+    {
+      "file": "postinstall_hashes.json",
+      "sha256": "faadd5db4f2361d82fe5600be1c47b4889fe43a626329214cc0a8e527eb125cf",
+      "bytes": 8522
+    },
+    {
+      "file": "preinstall_hashes.json",
+      "sha256": "6e775120db276a55408ba924242d785af85feee9b2bd811feb3b35a296617872",
+      "bytes": 3835
+    },
+    {
+      "file": "shots_stdout.txt",
+      "sha256": "1c32bc0e7d3727ef661e1a87045dd8b293c1ecec79ad771b23eae1aa51d1286a",
+      "bytes": 952
+    },
+    {
+      "file": "shots_stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "file": "shots_load_stdout.txt",
+      "sha256": "5573e3629dd6aff4156917fac7f0b75d7b2bf2e26cfc3538d4a287ac9ba4b42d",
+      "bytes": 967
+    },
+    {
+      "file": "shots_load_stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "01_主菜单_夜景.png",
+      "bytes": 1524027,
+      "sha256": "dae9b96bac9543fb7c93032dd7758a9fe3f09f2f41c942def082beff67dc98f3"
+    },
+    {
+      "file": "02_主菜单_悬停.png",
+      "bytes": 1523706,
+      "sha256": "258fed8818222dab97449bcf5c79ef5f23a1c15dd554633b725ea2dc42c6c9cd"
+    },
+    {
+      "file": "03_设置页.png",
+      "bytes": 1883272,
+      "sha256": "fdb0b111724153f5477220f61bb96ee94280107b2616cb3221634856552624dd"
+    },
+    {
+      "file": "04_主菜单_白天.png",
+      "bytes": 1932480,
+      "sha256": "dc42d4cff6b3bcd654c034f0b1e4b75808541d15e244e2ae85b4ad6f5b249595"
+    },
+    {
+      "file": "05_章节选择.png",
+      "bytes": 1813740,
+      "sha256": "726827aa012ee43d978a0d862b05a2f0f1ba9371cb9c00eb82f4a647d186562c"
+    },
+    {
+      "file": "05b_帮助.png",
+      "bytes": 1920910,
+      "sha256": "c420773d213681f3992c5e31238b93d227d567d40c22bc6cd3ca3b74a25c2167"
+    },
+    {
+      "file": "06_CG画廊.png",
+      "bytes": 2068679,
+      "sha256": "23be55c93797f22818dc2f064f8c3dc736721f407355c20ecc6a52c51a3a44ee"
+    },
+    {
+      "file": "07_关于页.png",
+      "bytes": 1980950,
+      "sha256": "ced99cdcfb30ff081541a32a30c719238971aeff3440697ad64a04b3dc0af961"
+    },
+    {
+      "file": "07b_关于页_底部.png",
+      "bytes": 1978082,
+      "sha256": "a65571eeee2efdff6603c6f09beacc9216d5ad1b653feec7a389ab5301857d49"
+    },
+    {
+      "file": "08_命名窗口.png",
+      "bytes": 1071259,
+      "sha256": "f1b58c54259b86cd67211d11ea5958bd267c20d051493f84ca294326b6f197c3"
+    },
+    {
+      "file": "09_玩家须知.png",
+      "bytes": 1343552,
+      "sha256": "8296364a44eaf9ec8a1a89473e1d145869a9bd82926e11b5a4f3299a8e2e3768"
+    },
+    {
+      "file": "10_引擎白卡.png",
+      "bytes": 78845,
+      "sha256": "94856f1f876bc027bcefc7a5e6388fe60d4f670d129bfe9b6fb4c921b0a18adc"
+    },
+    {
+      "file": "11_读档页.png",
+      "bytes": 1179181,
+      "sha256": "d38baeb955a274e91d79b655af755fe0b1a7d568624d7912da82e37f50c8a9f8"
+    }
+  ]
+}

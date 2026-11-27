@@ -1,0 +1,215 @@
+{
+  "reference_occurrences": 109,
+  "unique_paths": 81,
+  "present_under_game": [
+    "gui/bar/bottom.png",
+    "gui/bar/left.png",
+    "gui/bar/right.png",
+    "gui/bar/top.png",
+    "gui/bubble.png",
+    "gui/button/hover_background.png",
+    "gui/button/idle_background.png",
+    "gui/button/pressed_background.png",
+    "gui/choice_hover_background.png",
+    "gui/choice_idle_background.png",
+    "gui/decor/divider_h.png",
+    "gui/frame.png",
+    "gui/icons/lock.png",
+    "gui/menu/row_idle.png",
+    "gui/namebox.png",
+    "gui/notify.png",
+    "gui/nvl.png",
+    "gui/overlay/confirm.png",
+    "gui/overlay/game_menu.png",
+    "gui/overlay/main_menu.png",
+    "gui/phone/nvl.png",
+    "gui/phone/overlay/game_menu.png",
+    "gui/phone/overlay/main_menu.png",
+    "gui/phone/textbox.png",
+    "gui/scrollbar/hover_thumb.png",
+    "gui/scrollbar/idle_bar.png",
+    "gui/skip.png",
+    "gui/slider/hover_bar.png",
+    "gui/slider/hover_thumb.png",
+    "gui/slider/idle_bar.png",
+    "gui/slider/idle_thumb.png",
+    "gui/textbox.png",
+    "gui/thoughtbubble.png",
+    "images/bg/day_classroom.jpg",
+    "images/bg/day_classroom_096.jpg",
+    "images/bg/night_classroom.jpg",
+    "images/bg/night_classroom_096.jpg",
+    "images/branding/logo_mask_762.png",
+    "images/ui/check_r4.png",
+    "images/ui/gold_flow_762.png",
+    "images/ui/gold_r16.png",
+    "images/ui/hairline.png",
+    "images/ui/hover_r8.png",
+    "images/ui/light_warm.png",
+    "images/ui/panel_r12.png",
+    "images/ui/paper_r12.png",
+    "images/ui/scrim_left.png",
+    "images/ui/skin096/btn_glass_hover.png",
+    "images/ui/skin096/card_glass.png",
+    "images/ui/skin096/card_glass_dark.png",
+    "images/ui/skin096/card_glass_dark_hover.png",
+    "images/ui/skin096/card_glass_dark_select.png",
+    "images/ui/skin096/menu_select.png",
+    "images/ui/skin096/nav_select.png",
+    "images/ui/skin096/panel_glass.png",
+    "images/ui/vignette.png"
+  ],
+  "placeholder_template_paths": [
+    "gui/button/check_[prefix_]foreground.png",
+    "gui/button/radio_[prefix_]foreground.png",
+    "gui/phone/button/check_[prefix_]foreground.png",
+    "gui/phone/button/radio_[prefix_]foreground.png",
+    "gui/phone/scrollbar/horizontal_[prefix_]bar.png",
+    "gui/phone/scrollbar/horizontal_[prefix_]thumb.png",
+    "gui/phone/scrollbar/vertical_[prefix_]bar.png",
+    "gui/phone/scrollbar/vertical_[prefix_]thumb.png",
+    "gui/phone/slider/horizontal_[prefix_]bar.png",
+    "gui/phone/slider/horizontal_[prefix_]thumb.png",
+    "gui/phone/slider/vertical_[prefix_]bar.png",
+    "gui/phone/slider/vertical_[prefix_]thumb.png",
+    "gui/scrollbar/horizontal_[prefix_]bar.png",
+    "gui/scrollbar/horizontal_[prefix_]thumb.png",
+    "gui/scrollbar/vertical_[prefix_]bar.png",
+    "gui/scrollbar/vertical_[prefix_]thumb.png",
+    "gui/slider/horizontal_[prefix_]bar.png",
+    "gui/slider/horizontal_[prefix_]thumb.png",
+    "gui/slider/vertical_[prefix_]bar.png",
+    "gui/slider/vertical_[prefix_]thumb.png"
+  ],
+  "literal_missing_under_game": [
+    "gui/confirm_frame.png",
+    "gui/phone/bar/bottom.png",
+    "gui/phone/bar/left.png",
+    "gui/phone/bar/right.png",
+    "gui/phone/bar/top.png"
+  ],
+  "by_dir": {
+    "game/gui": {
+      "files": 161,
+      "image_files": 161,
+      "bytes": 627452
+    },
+    "game/images": {
+      "files": 114,
+      "image_files": 114,
+      "bytes": 10013837
+    },
+    "game/audio": {
+      "files": 10,
+      "image_files": 0,
+      "bytes": 5543112
+    },
+    "game/fonts": {
+      "files": 1,
+      "image_files": 0,
+      "bytes": 2901056
+    }
+  },
+  "occurrences_sample": [
+    {
+      "file": "20_ambience.rpy",
+      "line": 13,
+      "path": "images/bg/night_classroom.jpg"
+    },
+    {
+      "file": "30_logo_gold.rpy",
+      "line": 15,
+      "path": "images/branding/logo_mask_762.png"
+    },
+    {
+      "file": "30_logo_gold.rpy",
+      "line": 16,
+      "path": "images/ui/gold_flow_762.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 45,
+      "path": "gui/bar/left.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 46,
+      "path": "gui/bar/right.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 50,
+      "path": "gui/bar/top.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 51,
+      "path": "gui/bar/bottom.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 55,
+      "path": "gui/scrollbar/horizontal_[prefix_]bar.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 56,
+      "path": "gui/scrollbar/horizontal_[prefix_]thumb.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 60,
+      "path": "gui/scrollbar/vertical_[prefix_]bar.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 61,
+      "path": "gui/scrollbar/vertical_[prefix_]thumb.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 65,
+      "path": "gui/slider/horizontal_[prefix_]bar.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 66,
+      "path": "gui/slider/horizontal_[prefix_]thumb.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 70,
+      "path": "gui/slider/vertical_[prefix_]bar.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 71,
+      "path": "gui/slider/vertical_[prefix_]thumb.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 76,
+      "path": "gui/frame.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 138,
+      "path": "gui/textbox.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 147,
+      "path": "gui/namebox.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 389,
+      "path": "gui/overlay/main_menu.png"
+    },
+    {
+      "file": "screens_base.rpy",
+      "line": 505,
+      "path": "gui/overlay/game_menu.png"
+    }
+  ]
+}

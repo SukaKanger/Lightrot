@@ -1,0 +1,29 @@
+﻿Ren'Py 8.5.2.26010301 lint report, generated at: Fri Nov 27 12:03:57 2026
+
+game/ui/vn3_history.rpy:13 define config.history_length already defined at game/gui.rpy:341
+
+
+Unreachable Statements:
+
+game/testcases.rpy:
+    * line     1 
+    * line     5 
+
+game/zz_p0_test.rpy:
+    * line    12 
+    * line    17 
+    * line    26 
+    * line    35 
+    * and 5 more.
+
+
+Statistics:
+
+The game contains 4,595 dialogue blocks, containing 4,629 words and 110,756
+characters, for an average of 1.0 words and 24 characters per block.
+
+The game contains 37 menus, 195 images, and 63 screens.
+
+
+Lint is not a substitute for thorough testing. Remember to update Ren'Py
+before releasing. New releases fix bugs and improve compatibility.

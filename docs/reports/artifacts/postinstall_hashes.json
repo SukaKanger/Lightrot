@@ -1,0 +1,186 @@
+[
+  {
+    "emit": "screens.rpy",
+    "src": "screens_base.rpy",
+    "sha_source": "a0bd5e40cbb3c8e6ea09e685ba82dc9737952e265736881c382f970733388a0a",
+    "sha_preinstall": "a0bd5e40cbb3c8e6ea09e685ba82dc9737952e265736881c382f970733388a0a",
+    "sha_postinstall": "a0bd5e40cbb3c8e6ea09e685ba82dc9737952e265736881c382f970733388a0a",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/20_ambience.rpy",
+    "src": "20_ambience.rpy",
+    "sha_source": "2ece617372fd909e31d276d484d5d9d54df4a706cb3d16c05dad7c7fc8b34074",
+    "sha_preinstall": "2ece617372fd909e31d276d484d5d9d54df4a706cb3d16c05dad7c7fc8b34074",
+    "sha_postinstall": "2ece617372fd909e31d276d484d5d9d54df4a706cb3d16c05dad7c7fc8b34074",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/30_logo_gold.rpy",
+    "src": "30_logo_gold.rpy",
+    "sha_source": "2b5c9ea8da6294cba416ed8600a05a76b4a277b8206178f2f1880ccace789964",
+    "sha_preinstall": "2b5c9ea8da6294cba416ed8600a05a76b4a277b8206178f2f1880ccace789964",
+    "sha_postinstall": "2b5c9ea8da6294cba416ed8600a05a76b4a277b8206178f2f1880ccace789964",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_about.rpy",
+    "src": "vn3_about.rpy",
+    "sha_source": "fea083ff6105cc35fcdb36f089e298edf631b3041254f6d491e5963fbd3481fd",
+    "sha_preinstall": "fea083ff6105cc35fcdb36f089e298edf631b3041254f6d491e5963fbd3481fd",
+    "sha_postinstall": "fea083ff6105cc35fcdb36f089e298edf631b3041254f6d491e5963fbd3481fd",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_chapters.rpy",
+    "src": "vn3_chapters.rpy",
+    "sha_source": "0b118c5968aa167bc720360c1f2d075cbdde6259f5778f7dd91a3641e090a40f",
+    "sha_preinstall": "0b118c5968aa167bc720360c1f2d075cbdde6259f5778f7dd91a3641e090a40f",
+    "sha_postinstall": "0b118c5968aa167bc720360c1f2d075cbdde6259f5778f7dd91a3641e090a40f",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_disclaimer.rpy",
+    "src": "vn3_disclaimer.rpy",
+    "sha_source": "1b59f8a17aabf99f3ffe62a80d39ef1e0e362da8799e9bc9d54927079563a588",
+    "sha_preinstall": "1b59f8a17aabf99f3ffe62a80d39ef1e0e362da8799e9bc9d54927079563a588",
+    "sha_postinstall": "1b59f8a17aabf99f3ffe62a80d39ef1e0e362da8799e9bc9d54927079563a588",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_gallery.rpy",
+    "src": "vn3_gallery.rpy",
+    "sha_source": "6241a6f497cec90ffb8c547d3058e64553ff96265e34af8fbd2a892f406aae16",
+    "sha_preinstall": "6241a6f497cec90ffb8c547d3058e64553ff96265e34af8fbd2a892f406aae16",
+    "sha_postinstall": "6241a6f497cec90ffb8c547d3058e64553ff96265e34af8fbd2a892f406aae16",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_help.rpy",
+    "src": "vn3_help.rpy",
+    "sha_source": "4dbd0fe7c83d1ab6735cd7bba5fa04b0510feca5769529f81c96ce333d68b871",
+    "sha_preinstall": "4dbd0fe7c83d1ab6735cd7bba5fa04b0510feca5769529f81c96ce333d68b871",
+    "sha_postinstall": "4dbd0fe7c83d1ab6735cd7bba5fa04b0510feca5769529f81c96ce333d68b871",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_history.rpy",
+    "src": "vn3_history.rpy",
+    "sha_source": "c507ed6d5b31424c0f9d47bceef273f1119e9aa2efe92d7edb28b78739d9976d",
+    "sha_preinstall": "c507ed6d5b31424c0f9d47bceef273f1119e9aa2efe92d7edb28b78739d9976d",
+    "sha_postinstall": "c507ed6d5b31424c0f9d47bceef273f1119e9aa2efe92d7edb28b78739d9976d",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_hud.rpy",
+    "src": "vn3_hud.rpy",
+    "sha_source": "6f1c07fe2d6f0ec2aa2c44c03ba04484a0b510b61dbdc2d629fa4a725c8c6fd7",
+    "sha_preinstall": "6f1c07fe2d6f0ec2aa2c44c03ba04484a0b510b61dbdc2d629fa4a725c8c6fd7",
+    "sha_postinstall": "6f1c07fe2d6f0ec2aa2c44c03ba04484a0b510b61dbdc2d629fa4a725c8c6fd7",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_loading.rpy",
+    "src": "vn3_loading.rpy",
+    "sha_source": "3e656a520238cb86b5782fe61b3a7fc8943f8b8d1082faf4411ee4e5b86d08c9",
+    "sha_preinstall": "3e656a520238cb86b5782fe61b3a7fc8943f8b8d1082faf4411ee4e5b86d08c9",
+    "sha_postinstall": "3e656a520238cb86b5782fe61b3a7fc8943f8b8d1082faf4411ee4e5b86d08c9",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_mainmenu.rpy",
+    "src": "vn3_mainmenu.rpy",
+    "sha_source": "b7506748362d1cb7a67ae15f55bff12e4a7568c6a7611db835305fffac28bfff",
+    "sha_preinstall": "b7506748362d1cb7a67ae15f55bff12e4a7568c6a7611db835305fffac28bfff",
+    "sha_postinstall": "b7506748362d1cb7a67ae15f55bff12e4a7568c6a7611db835305fffac28bfff",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_motion.rpy",
+    "src": "vn3_motion.rpy",
+    "sha_source": "0e9ff5800550fd30f6c6e2fd63ed64dc58e062fd22a9f73343162756faf91193",
+    "sha_preinstall": "0e9ff5800550fd30f6c6e2fd63ed64dc58e062fd22a9f73343162756faf91193",
+    "sha_postinstall": "0e9ff5800550fd30f6c6e2fd63ed64dc58e062fd22a9f73343162756faf91193",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_name.rpy",
+    "src": "vn3_name.rpy",
+    "sha_source": "fefa4cfdc116c507409feb0dbfc3a2e35150f1a4305ea5526b538fbad665ad75",
+    "sha_preinstall": "fefa4cfdc116c507409feb0dbfc3a2e35150f1a4305ea5526b538fbad665ad75",
+    "sha_postinstall": "fefa4cfdc116c507409feb0dbfc3a2e35150f1a4305ea5526b538fbad665ad75",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_notice.rpy",
+    "src": "vn3_notice.rpy",
+    "sha_source": "c825810a4d328bffad13b2c029c2d43d8b52ac6010d39224ef945ede6b9be441",
+    "sha_preinstall": "c825810a4d328bffad13b2c029c2d43d8b52ac6010d39224ef945ede6b9be441",
+    "sha_postinstall": "c825810a4d328bffad13b2c029c2d43d8b52ac6010d39224ef945ede6b9be441",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_preferences.rpy",
+    "src": "vn3_preferences.rpy",
+    "sha_source": "0444afc07ca71db1df6a0a729335f7bfdb830566b6cb20deede9468a910bfe9f",
+    "sha_preinstall": "0444afc07ca71db1df6a0a729335f7bfdb830566b6cb20deede9468a910bfe9f",
+    "sha_postinstall": "0444afc07ca71db1df6a0a729335f7bfdb830566b6cb20deede9468a910bfe9f",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_radius.rpy",
+    "src": "vn3_radius.rpy",
+    "sha_source": "1f82ace00fc023a2ecdd5bee7b5a7d5f977f2bc9381871bf9eda73fe5dc9408d",
+    "sha_preinstall": "1f82ace00fc023a2ecdd5bee7b5a7d5f977f2bc9381871bf9eda73fe5dc9408d",
+    "sha_postinstall": "1f82ace00fc023a2ecdd5bee7b5a7d5f977f2bc9381871bf9eda73fe5dc9408d",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_saveload.rpy",
+    "src": "vn3_saveload.rpy",
+    "sha_source": "0f9f470a5d2445e2c77e5dd64cf82305ed79134ffcb37891cde4ff785acd9a9b",
+    "sha_preinstall": "0f9f470a5d2445e2c77e5dd64cf82305ed79134ffcb37891cde4ff785acd9a9b",
+    "sha_postinstall": "0f9f470a5d2445e2c77e5dd64cf82305ed79134ffcb37891cde4ff785acd9a9b",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_settings_skin.rpy",
+    "src": "vn3_settings_skin.rpy",
+    "sha_source": "2c6f22ae0fcfb55dabe749f95e3e9ebb6b82a9089ab414499f21cbd0528d8e82",
+    "sha_preinstall": "2c6f22ae0fcfb55dabe749f95e3e9ebb6b82a9089ab414499f21cbd0528d8e82",
+    "sha_postinstall": "2c6f22ae0fcfb55dabe749f95e3e9ebb6b82a9089ab414499f21cbd0528d8e82",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_shell.rpy",
+    "src": "vn3_shell.rpy",
+    "sha_source": "d9e4e570c523a9c1df003798362cc608addb867f9520714f5fc634770bdf14ce",
+    "sha_preinstall": "d9e4e570c523a9c1df003798362cc608addb867f9520714f5fc634770bdf14ce",
+    "sha_postinstall": "d9e4e570c523a9c1df003798362cc608addb867f9520714f5fc634770bdf14ce",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_state.rpy",
+    "src": "vn3_state.rpy",
+    "sha_source": "c83e3605fc0c3d7507fc7fefaba460bb8a4f453af6c4435714870b72ecc316cb",
+    "sha_preinstall": "c83e3605fc0c3d7507fc7fefaba460bb8a4f453af6c4435714870b72ecc316cb",
+    "sha_postinstall": "c83e3605fc0c3d7507fc7fefaba460bb8a4f453af6c4435714870b72ecc316cb",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_theme.rpy",
+    "src": "vn3_theme.rpy",
+    "sha_source": "f6b73f7ad699ad0ec7ed590ebf1634ac7f01f03c24388b50fc4eb8f4043c2137",
+    "sha_preinstall": "f6b73f7ad699ad0ec7ed590ebf1634ac7f01f03c24388b50fc4eb8f4043c2137",
+    "sha_postinstall": "f6b73f7ad699ad0ec7ed590ebf1634ac7f01f03c24388b50fc4eb8f4043c2137",
+    "byte_equal": true
+  },
+  {
+    "emit": "ui/vn3_typing.rpy",
+    "src": "vn3_typing.rpy",
+    "sha_source": "76e9c1041e4e3e752048c52dfce04675aefb9c0cab4daa35e427eead78cd2105",
+    "sha_preinstall": "76e9c1041e4e3e752048c52dfce04675aefb9c0cab4daa35e427eead78cd2105",
+    "sha_postinstall": "76e9c1041e4e3e752048c52dfce04675aefb9c0cab4daa35e427eead78cd2105",
+    "byte_equal": true
+  }
+]
