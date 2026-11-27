@@ -92,6 +92,11 @@ init python:
     VN3_ALL_TAGS = list(VN3_SPRITE_NORM.keys()) + ["vn3_" + k for k in VN3_SPRITE_NORM.keys()]
 
     VN3_SLOT = {"left": vn3_slot_left, "center": vn3_slot_center, "right": vn3_slot_right}
+    # 显式层序：左槽在后、右槽在前，避免同 zorder 下按 show 调用顺序随机叠人。
+    VN3_SLOT_Z = {"left": 0, "center": 1, "right": 2}
+
+    def _vn3_z(tag):
+        return VN3_SLOT_Z.get(store.vn3_stage_slots.get(tag, "center"), 1)
     # 空位挑选顺序：左 → 中 → 右。
     VN3_SLOT_ORDER = ["left", "center", "right"]
     # 主角 tag：任何局面下固定占最左槽位。
@@ -309,7 +314,7 @@ init python:
         for t in list(store.vn3_stage_slots.keys()):
             e = store.vn3_stage_expr.get(t, "neutral")
             vn3_hide_family(t)
-            renpy.show("%s %s" % (t, e), at_list=_vn3_at(t, t == store.vn3_speaker), zorder=0)
+            renpy.show("%s %s" % (t, e), at_list=_vn3_at(t, t == store.vn3_speaker), zorder=_vn3_z(t))
 
     def vn3_focus(tag, expr=None):
         raw = tag
@@ -326,7 +331,7 @@ init python:
             for t in list(store.vn3_stage_slots.keys()):
                 e = store.vn3_stage_expr.get(t, "neutral")
                 vn3_hide_family(t)
-                renpy.show("%s %s" % (t, e), at_list=_vn3_at(t, False), zorder=0)
+                renpy.show("%s %s" % (t, e), at_list=_vn3_at(t, False), zorder=_vn3_z(t))
             return
         if expr is None:
             expr = vn3_infer_face(_vn3_next_what())
@@ -348,7 +353,7 @@ init python:
                 lst = _vn3_at(t, True) + ([vn3_speaker_hop] if hop else [])
             else:
                 lst = _vn3_at(t, False)
-            renpy.show("%s %s" % (t, e), at_list=lst, zorder=0)
+            renpy.show("%s %s" % (t, e), at_list=lst, zorder=_vn3_z(t))
 
     def vn3_hide(tag):
         """退场：移除槽位/表情记录，藏掉立绘（归一前别名 + 归一后 key 双 tag 都清），剩余角色自动重排。"""
@@ -363,11 +368,12 @@ init python:
         for t in list(store.vn3_stage_slots.keys()):
             ee = store.vn3_stage_expr.get(t, "neutral")
             vn3_hide_family(t)
-            renpy.show("%s %s" % (t, ee), at_list=_vn3_at(t, False), zorder=0)
+            renpy.show("%s %s" % (t, ee), at_list=_vn3_at(t, False), zorder=_vn3_z(t))
 
     def vn3_set_speaker(char_id):
         store.vn3_speaker = vn3_normalize_tag(char_id)
         renpy.restart_interaction()
+
 
 
 

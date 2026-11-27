@@ -224,8 +224,8 @@ screen say(who, what):
     $ _laneB_has_who = who is not None
     $ _laneB_is_protagonist = _laneB_has_who and (_laneB_tag == "linmo")
     $ _laneB_has_portrait = bool(_laneB_avatar)
-    # 主角不露头像卡：整卡不画，也不留占位块；姓名单独落在正文左上。
-    $ _laneB_show_card = _laneB_has_who and not _laneB_is_protagonist
+    # 所有说话人统一走卡位：主角用档案占位，配角用立绘胸像。
+    $ _laneB_show_card = _laneB_has_who
     $ _laneB_body_w = 1320 if _laneB_show_card else 1560
     $ _laneB_portrait = None
     if _laneB_has_portrait:
@@ -263,9 +263,9 @@ screen say(who, what):
                     add "gui/vn3_067/portrait_card_270.png" xysize (270, 270)
 
                     if _laneB_has_portrait:
-                        add AlphaMask(_laneB_portrait, "gui/vn3_067/portrait_mask_258.png") xpos 6 ypos 6 xysize (258, 258)
+                        add AlphaMask(_laneB_portrait, "gui/vn3_067/portrait_mask_232.png") xpos 19 ypos 19 xysize (232, 232)
                     else:
-                        add "gui/vn3_067/portrait_placeholder_258.png" xpos 6 ypos 6 xysize (258, 258)
+                        add "gui/vn3_067/portrait_placeholder_232.png" xpos 19 ypos 19 xysize (232, 232)
 
                     add "gui/vn3_067/portrait_overlay_270.png" xysize (270, 270)
 
@@ -284,24 +284,15 @@ screen say(who, what):
                             yalign 0.5
                             text_align 0.5
 
-            # 主角说话：不画头像卡，姓名落在正文左上，正文整幅铺开。
-            if _laneB_is_protagonist:
-                text who id "who":
-                    size 34
-                    color "#5B3A28"
-                    outlines [(2, "#F1E4CEE6", 0, 0), (1, "#5B3A28", 1, 1)]
-                    xpos 56
-                    ypos 12
-
-            # 正文：有头像时宽 1320 避让右卡；主角/旁白回到 1560 铺开。
+            # 正文：有头像时宽 1320 避让右卡；旁白回到 1560 铺开。
             text what id "what":
                 style "vn3_067_body"
                 size _laneB_body_size
                 color "#5A3A28"
                 xpos 56
-                ypos (58 if _laneB_is_protagonist else (26 if _laneB_show_card else 38))
+                ypos (26 if _laneB_show_card else 38)
                 xsize _laneB_body_w
-                line_spacing (6 if _laneB_is_protagonist else 8)
+                line_spacing 8
                 text_align 0.0
 
             # 工具栏：正文框左下，紧贴下缘，不压正文。
