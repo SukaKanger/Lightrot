@@ -59,16 +59,16 @@ init python:
     }
 
     # 胸像裁切表（1024×1024 全身立绘上的正方形头肩区域，源像素 crop=(x, y, w, h)）。
-    # 300 方窗贴着头顶下缘起裁，头上移、脸在卡内占比更大；x 以头部 80px 窄带中心对齐。
+    # 沿用 1.28.15 的原始裁切位置：y=0、320 方窗；只缩显示尺寸，不再改裁切框。
     VN3_BUST_CROP = {
-        "linmo":     (498, 72, 300, 300),
-        "ziyu":      (498, 72, 300, 300),
-        "chenlang":  (359, 57, 300, 300),
-        "fangyuan":  (383, 90, 300, 300),
-        "linyuan":   (328, 30, 300, 300),
-        "principal": (344, 0, 300, 300),
-        "songci":    (374, 45, 300, 300),
-        "zheng":     (342, 55, 300, 300),
+        "linmo":     (381, 0, 320, 320),
+        "ziyu":      (493, 0, 320, 320),
+        "chenlang":  (367, 0, 320, 320),
+        "fangyuan":  (364, 0, 320, 320),
+        "linyuan":   (352, 0, 320, 320),
+        "principal": (364, 0, 320, 320),
+        "songci":    (347, 0, 320, 320),
+        "zheng":     (344, 0, 320, 320),
     }
 
     def vn3_bust_crop(tag):
@@ -91,14 +91,13 @@ init python:
 
     def vn3_resolve_avatar(who):
         """头像与舞台同源：优先 vn3_speaker tag，回退名字映射；返回图片路径或 None。
-        旁白 / 无说话人（who 为 None）一律返回 None，走统一占位空槽。
-        主角是第一人称视角，永不返回头像（配合 HUD 整卡隐藏，不露占位块）。"""
+        旁白 / 无说话人（who 为 None）一律返回 None，走统一占位空槽。"""
         if who is None:
             return None
         tag = store.vn3_speaker
         if not tag:
             tag = VN3_NAME_TO_TAG.get(who)
-        if not tag or tag == "linmo":
+        if not tag:
             return None
         expr = store.vn3_stage_expr.get(tag, "neutral")
         return vn3_avatar_path(tag, expr)
@@ -360,7 +359,6 @@ screen confirm(message, yes_action, no_action):
                     text_hover_color VN3_GOLD_SOFT
                     action no_action
 
-    key "dismiss" action no_action
     key "K_RETURN" action yes_action
 
 
