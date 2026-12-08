@@ -92,12 +92,15 @@ screen main_menu():
     if not persistent.reduce_motion:
         add Solid("#C08A4A") at vn3_bg_tone_cycle
 
-    # —— 主标居中偏上：只保留大字流金 ——
-    add "vn3_title_logo" xalign 0.45 ypos 0 zoom 1.52 at vn3_title_breathe
+    # —— 主标：按锚点表居中偏上，宽 1080 / 高 383，顶 96；流光可关 ——
+    if persistent.vn3_logo_flow:
+        add "vn3_title_logo" xalign 0.5 ypos 96 zoom (1.24 if FV_VIEW_W > FV_BASE_W else 1.417) at vn3_title_breathe
+    else:
+        add "vn3_title_logo_static" xalign 0.5 ypos 96 zoom (1.24 if FV_VIEW_W > FV_BASE_W else 1.417)
 
     # —— 左侧菜单列：雾线式全透明，无底板、无边框，只有文字 ——
     vbox:
-        xpos 136
+        xpos int(136 + (FV_VIEW_W - FV_BASE_W) / 2.0)
         ypos 470
         spacing 6
         xsize 286
@@ -109,11 +112,17 @@ screen main_menu():
         use vn3_menu_row("CG 画廊", ShowMenu("gallery"), True, 0.16)
         use vn3_menu_row("设置", ShowMenu("preferences"), True, 0.19)
 
-    # 左下：关于 / 退出
+    # 左下：帮助 / 关于 / 退出
     hbox:
-        xpos 140
+        xpos int(140 + (FV_VIEW_W - FV_BASE_W) / 2.0)
         ypos 934
         spacing 44
+
+        textbutton "帮助":
+            style "vn3_quick_button"
+            text_style "vn3_quick_button_text"
+            text_size 22
+            action ShowMenu("help")
 
         textbutton "关于":
             style "vn3_quick_button"
@@ -131,7 +140,7 @@ screen main_menu():
     $ ch_n, cg_n, end_n = vn3_progress()
 
     vbox:
-        xpos (config.screen_width - 330 - 84)
+        xpos int((FV_VIEW_W - FV_BASE_W) / 2.0 + FV_BASE_W - 330 - 84)
         ypos 132
         xsize 330
         spacing 16

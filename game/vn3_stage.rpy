@@ -93,12 +93,12 @@ init python:
 
     VN3_SLOT = {"left": vn3_slot_left, "center": vn3_slot_center, "right": vn3_slot_right}
     # 显式层序：左槽在后、右槽在前，避免同 zorder 下按 show 调用顺序随机叠人。
-    VN3_SLOT_Z = {"left": 0, "center": 1, "right": 2}
+    VN3_SLOT_Z = {"left": 0, "center": 1, "right": 2, "farleft": 0, "farright": 3}
 
     def _vn3_z(tag):
         return VN3_SLOT_Z.get(store.vn3_stage_slots.get(tag, "center"), 1)
-    # 空位挑选顺序：左 → 中 → 右。
-    VN3_SLOT_ORDER = ["left", "center", "right"]
+    # 空位挑选顺序：左 → 中 → 右 → 最右 → 最左；多人同框先占新槽，避免回撞左槽。
+    VN3_SLOT_ORDER = ["left", "center", "right", "farright", "farleft"]
     # 主角 tag：任何局面下固定占最左槽位。
     VN3_PROTAG_TAGS = {"linmo", "vn3_linmo"}
     # 配角槽位优先级：三人同框时按此表依次填 中、右。
@@ -209,8 +209,13 @@ init python:
         else:
             if prot:
                 layout[prot[0]] = "left"
-            rest = others if prot else tags
-            for t, s in zip(rest, ["center", "right", "left"]):
+                # 主角已占左槽：配角依次填 中、右、最右，绝不再回写左槽撞主角。
+                rest = others
+                slot_seq = ["center", "right", "farright"]
+            else:
+                rest = tags
+                slot_seq = ["center", "right", "left", "farright"]
+            for t, s in zip(rest, slot_seq):
                 layout[t] = s
 
         slots.update(layout)
@@ -224,7 +229,9 @@ init python:
 
     # 槽位按「居中 1920 安全带」取比例：电脑端只认 1920，安卓 2400 也把三人锁在中间 1920 内，避免左右被裁。
     VN3_SLOT_BAND = 1920
-    VN3_SLOT_X = {"left": 0.26, "center": 0.50, "right": 0.74}
+    # 槽位横向锚点：常规三人左/中/右；farleft/farright 留给第四、第五人，
+    # 避免多人同框时新人落回已被占的左槽，与他人整块重叠遮挡。
+    VN3_SLOT_X = {"left": 0.26, "center": 0.50, "right": 0.74, "farleft": 0.12, "farright": 0.88}
 
     def _vn3_slot_center(slot_name):
         sw = renpy.config.screen_width
@@ -232,20 +239,37 @@ init python:
         x0 = (sw - band) / 2.0
         return x0 + band * VN3_SLOT_X.get(slot_name, 0.50)
 
-    def _vn3_at(tag, focus):
-        # 原生 1024×1024 直接上屏：不裁、不缩、不拉伸，宽高比永远 1:1。
-        # 脚部允许沉到屏幕外（由对话框/隐藏 UI 盖住），人物高度按原画自然尺寸呈现。
+    def _vn3_bbox_row(tag, expr):
+        """从实测数据表取 tag+表情的 bbox 行；缺表情回退 neutral/首行；无表返回 None。"""
+        row = VN3_SPRITE_BBOX.get(tag)
+        if not row:
+            return None
+        return row.get(expr) or next(iter(row.values()))
+
+    def _vn3_at(tag, focus, expr=None):
+        # 按实测 bbox 裁掉透明边，可见高归一到 VN3_SPRITE_TARGET_H(768)；
+        # 数据表读自离线测量结果，运行时不再现算包围盒。
         slot_name = store.vn3_stage_slots.get(tag, "center")
         xc = _vn3_slot_center(slot_name)
         sh = renpy.config.screen_height
-        native = 1024
-        base = Transform(xysize=(native, native))
+        r = _vn3_bbox_row(tag, expr)
+        if r is not None:
+            cx, cy, cw, ch = r["crop_xywh"]
+            z = float(r["zoom_to_768"])
+            base = Transform(crop=(cx, cy, cw, ch), zoom=z)
+            dw, dh = cw * z, ch * z
+        else:
+            base = Transform(zoom=0.8)
+            dw, dh = 1024 * 0.8, 1024 * 0.8
         # 槽位中心对齐；底部再下压 80px，脚掌自然落到画框外。
-        base.xpos = int(xc - native / 2.0)
-        base.ypos = int(sh - native + 80)
+        base.xpos = int(xc - dw / 2.0)
+        base.ypos = int(sh - dh + 80)
         base.xanchor = 0
         base.yanchor = 0
-        return [base, vn3_char_focus if focus else vn3_char_dim]
+        lst = [base, vn3_char_focus if focus else vn3_char_dim]
+        if vn3_get_flip(tag):
+            lst.append(vn3_flip_x)
+        return lst
 
     VN3_FACE_CUE = {
         "surprised": ["震惊", "惊讶", "吃惊", "愣", "一怔", "呆住", "瞪大", "瞪圆",
@@ -314,7 +338,7 @@ init python:
         for t in list(store.vn3_stage_slots.keys()):
             e = store.vn3_stage_expr.get(t, "neutral")
             vn3_hide_family(t)
-            renpy.show("%s %s" % (t, e), at_list=_vn3_at(t, t == store.vn3_speaker), zorder=_vn3_z(t))
+            renpy.show("%s %s" % (t, e), at_list=_vn3_at(t, t == store.vn3_speaker, e), zorder=_vn3_z(t))
 
     def vn3_focus(tag, expr=None):
         raw = tag
@@ -331,7 +355,7 @@ init python:
             for t in list(store.vn3_stage_slots.keys()):
                 e = store.vn3_stage_expr.get(t, "neutral")
                 vn3_hide_family(t)
-                renpy.show("%s %s" % (t, e), at_list=_vn3_at(t, False), zorder=_vn3_z(t))
+                renpy.show("%s %s" % (t, e), at_list=_vn3_at(t, False, e), zorder=_vn3_z(t))
             return
         if expr is None:
             expr = vn3_infer_face(_vn3_next_what())
@@ -350,9 +374,9 @@ init python:
             # 先清旧 entry（族系 tag + 在场遍历清扫）再按新槽位 / 表情重建，杜绝重复叠层与残影。
             vn3_hide_family(t)
             if t == tag:
-                lst = _vn3_at(t, True) + ([vn3_speaker_hop] if hop else [])
+                lst = _vn3_at(t, True, e) + ([vn3_speaker_hop] if hop else [])
             else:
-                lst = _vn3_at(t, False)
+                lst = _vn3_at(t, False, e)
             renpy.show("%s %s" % (t, e), at_list=lst, zorder=_vn3_z(t))
 
     def vn3_hide(tag):
@@ -368,7 +392,7 @@ init python:
         for t in list(store.vn3_stage_slots.keys()):
             ee = store.vn3_stage_expr.get(t, "neutral")
             vn3_hide_family(t)
-            renpy.show("%s %s" % (t, ee), at_list=_vn3_at(t, False), zorder=_vn3_z(t))
+            renpy.show("%s %s" % (t, ee), at_list=_vn3_at(t, False, ee), zorder=_vn3_z(t))
 
     def vn3_set_speaker(char_id):
         store.vn3_speaker = vn3_normalize_tag(char_id)

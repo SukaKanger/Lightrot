@@ -58,7 +58,8 @@ screen vn3_gallery_card(entry, index, delay=0.0):
         xsize 462
         ysize 360
         padding (0, 0)
-        action NullAction()
+        # 已解锁：点开全屏查看（静帧封面）；未解锁仍不可点开。
+        action (Show("vn3_gallery_viewer", cg_id=entry["id"]) if unlocked else NullAction())
         at vn3_row_in(delay)
 
         fixed:
@@ -132,3 +133,33 @@ screen gallery():
 
                 for i, entry in enumerate(VN3_GALLERY[lo:hi]):
                     use vn3_gallery_card(entry, lo + i, delay=vn3_stagger(i))
+
+
+# ---------- 全屏查看器：静帧封面居中，点击 / Esc 关闭；不改动 4 页布局 ----------
+
+screen vn3_gallery_viewer(cg_id):
+    zorder 150
+    modal True
+
+    add Solid("#0B0806F2") xysize (FV_VIEW_W, FV_VIEW_H)
+
+    fixed:
+        xalign 0.5
+        yalign 0.5
+        add Transform("images/cg_cover/%s.jpg" % cg_id,
+                      xysize=(FV_VIEW_W, FV_VIEW_H), fit="contain")
+
+    fixed:
+        xalign 0.5
+        ypos 36
+        text cg_id:
+            size 20
+            color VN3_DIM
+
+    key K_ESCAPE action Hide("vn3_gallery_viewer")
+
+    button:
+        background None
+        hover_background None
+        xysize (FV_VIEW_W, FV_VIEW_H)
+        action Hide("vn3_gallery_viewer")

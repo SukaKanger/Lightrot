@@ -49,11 +49,11 @@ screen preferences():
     $ cur_size = VN3_TEXT_SCALES[ts][1]
     $ ch_n, cg_n, end_n = vn3_progress()
 
-    use game_menu(_("设置"), scroll="viewport", menu_bg=True):
+    use game_menu(_("设置"), scroll="viewport", menu_bg=False):
 
         vbox:
             spacing 16
-            xsize 1470
+            xsize 1460
 
             hbox:
                 spacing 30
@@ -156,7 +156,28 @@ screen preferences():
                                 selected persistent.reduce_motion
                                 action Function(vn3_toggle_reduce_motion)
 
-                            text "开启后转场降到 0.12s 纯淡入，光影接近静止":
+                            text ("开启后转场降到 0.12s 纯淡入，光影接近静止"):
+                                style "vn3_paper_small"
+                                color "#5E4C37"
+
+                            textbutton ("对白面板：[vn3_hud_skin_label()]（点击切回旧米色阅读面板）"
+                                        if not vn3_hud_is_legacy() else
+                                        "对白面板：[vn3_hud_skin_label()]（点击切回新版暗金界面）"):
+                                style "vn3_set_btn"
+                                text_style "vn3_set_btn_text"
+                                action Function(vn3_toggle_hud_skin)
+
+                            text "新版为暗金磨砂玻璃；旧米色面板保留可切，不影响剧情与字号":
+                                style "vn3_paper_small"
+                                color "#5E4C37"
+
+                            textbutton ("主菜单流光：开（金纹缓慢游走）" if persistent.vn3_logo_flow else "主菜单流光：关（静态金纹）"):
+                                style "vn3_set_btn"
+                                text_style "vn3_set_btn_text"
+                                selected persistent.vn3_logo_flow
+                                action Function(vn3_toggle_logo_flow)
+
+                            text "关闭后标题金纹静止，降低低端机每帧滚动重绘":
                                 style "vn3_paper_small"
                                 color "#5E4C37"
 
@@ -267,4 +288,7 @@ screen preferences():
                                 size 21
                             text "章节 [VN3_CHAPTER_TOTAL] / CG [VN3_CG_TOTAL] 张 / 结局 [VN3_ENDING_TOTAL] 个　｜　自动 5 槽 / 手动 9×6":
                                 style "vn3_paper_small"
+
+            # 20:9 窄长屏兜底：底部留一档安全距，最后一项不贴边。
+            null height 36
 

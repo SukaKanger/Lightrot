@@ -90,13 +90,13 @@ style return_button:
     background Frame("images/ui/skin096/panel_glass.png", 14, 14, 14, 14)
     hover_background Frame("images/ui/skin096/panel_glass.png", 14, 14, 14, 14)
     selected_background Frame("images/ui/skin096/panel_glass.png", 14, 14, 14, 14)
-    xpos 96
-    xoffset (FV_VIEW_W - 1920) / 2.0
-    xsize 200
-    ysize 64
+    xalign 1.0
+    xoffset -40
+    xsize 170
+    ysize 56
+    ypos 26
     xpadding 14
     ypadding 8
-    yoffset -96
     activate_sound "audio/ui/back.wav"
     hover_sound "audio/ui/hover.wav"
 
@@ -121,6 +121,7 @@ screen vn3_nav():
 
         textbutton "章节选择" style "vn3_nav_button" text_style "vn3_nav_button_text" action ShowMenu("vn3_chapter_select")
         textbutton "CG 画廊" style "vn3_nav_button" text_style "vn3_nav_button_text" action ShowMenu("gallery")
+        textbutton "观察笔记" style "vn3_nav_button" text_style "vn3_nav_button_text" action ShowMenu("vn3_note")
         textbutton "设置" style "vn3_nav_button" text_style "vn3_nav_button_text" action ShowMenu("preferences")
         textbutton "帮助" style "vn3_nav_button" text_style "vn3_nav_button_text" action ShowMenu("help")
 
@@ -220,6 +221,12 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0, menu_bg=False):
     textbutton "返回":
         style "return_button"
         action Return()
+        xpos 1700
+        ypos 26
+        xanchor 0.0
+        yanchor 0.0
+        xsize 170
+        ysize 56
 
     # 页标题：纯文字落左上，不套皮肤切片档案卡（撕裂/毛边装饰不压标题区）
     fixed:

@@ -7,14 +7,9 @@
 
 init 10 python:
 
-    # 界面展示版本串（对外版本号 · 2026-11-28 收尾版 1.28.16-Beta）
-    config.version = "1.28.16-Beta"
-
-    # 构建用版本（Android versionName / 发布目录名取这个）· 与外版同串，均带 -Beta
-    build.version = "1.28.16-Beta"
-    build.name = "LIGHTROT"
-    build.executable_name = "LIGHTROT"
-    build.directory_name = "LIGHTROT-1.28.16-Beta"
+    # 版本与构建标识单一真值见 game/core/05_version.rpy：
+    # config.version / build.version / build.name / build.executable_name /
+    # build.directory_name 均在该文件由常量拼合，本文件不再硬编码第二份。
 
     # 出包排除：旧件归档 / 测试截图 / 根存档 / 网盘上传临时配置
     # （options.rpy 已排除 design/docs/qa/tools/build/release/drafts/

@@ -31,6 +31,11 @@ label before_main_menu:
 
 label splashscreen:
 
+    python:
+        import os as _zz_os
+        if _zz_os.environ.get("CLONE_QA") == "1":
+            renpy.jump("zz_qa_boot")
+
     $ preferences.self_voicing = False
     if not persistent.vn3_window_migrated_v4:
         $ preferences.fullscreen = False

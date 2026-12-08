@@ -27,9 +27,9 @@ image vn3_slice_section = Frame("images/ui/skin096/panel_glass.png", 16, 16, 16,
 image vn3_slice_paper = Frame("images/ui/skin096/card_glass.png", 16, 16, 16, 16)
 
 # 096 深色磨砂玻璃卡：存档槽 / 章节行 / 未解锁卡
-image vn3_card_dark = Frame("images/ui/skin096/card_glass_dark.png", 16, 16, 16, 16)
-image vn3_card_dark_hover = Frame("images/ui/skin096/card_glass_dark_hover.png", 16, 16, 16, 16)
-image vn3_card_dark_select = Frame("images/ui/skin096/card_glass_dark_select.png", 16, 16, 16, 16)
+image vn3_card_dark = Frame("images/ui/skin096/card_glass_dark_opaque.png", 16, 16, 16, 16)
+image vn3_card_dark_hover = Frame("images/ui/skin096/card_glass_dark_hover_opaque.png", 16, 16, 16, 16)
+image vn3_card_dark_select = Frame("images/ui/skin096/card_glass_dark_select_opaque.png", 16, 16, 16, 16)
 
 
 # ---------- 品牌卡 / 氛围层保留变换 ----------

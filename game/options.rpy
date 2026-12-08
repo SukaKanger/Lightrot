@@ -38,8 +38,11 @@ define gui.about = _p("""
 ## A short name for the game used for executables and directories in the
 ## built distribution. This must be ASCII-only, and must not contain
 ## spaces, colons, or semicolons.
+## 单一真值见 game/core/05_version.rpy（build.name = "LIGHTROT"），本文件不再重复定义。
+## 注意：玩家存档目录由下方 config.save_directory = "GuangshiVN3-1" 独立指定，
+## 与 build.name 无关，本次统一短名不改动存档路径。
 
-define build.name = "Guangshi"
+# define build.name = "LIGHTROT"
 
 
 ## Sounds and music ############################################################
@@ -221,6 +224,13 @@ init python:
     build.classify('_backup_*/**', None)
     build.classify('_broken_*/**', None)
     build.classify('_fluff_install_backup_*/**', None)
+
+    ## 2026-12-06 泄漏收口：宣传物料 / 其它平台产物 / 根目录内部台账不随包外流。
+    build.classify('promo/**', None)
+    build.classify('dist/**', None)
+    build.classify('android.json', None)
+    build.classify('KNOWN_ISSUES.md', None)
+    build.classify('VN3_交接文档_20261203.md', None)
 
     ## 发布阻断：工程根目录测试存档残留（saves/、tracesave、persistent）不入包。
     build.classify('saves/**', None)

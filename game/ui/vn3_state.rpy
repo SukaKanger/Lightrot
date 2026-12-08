@@ -56,6 +56,8 @@ default persistent.notice_menu_closed = False
 default persistent.vn3_pending_given = "默"
 default persistent.vn3_last_given = "默"
 default persistent.reduce_motion = False
+# 对白 HUD 皮肤：new=096 暗金界面（默认）；legacy=067 米色阅读面板（保留可切，未删除）
+default persistent.vn3_hud_skin = "new"
 
 
 init python:
@@ -159,6 +161,18 @@ init python:
 
     def vn3_reduce():
         return bool(persistent.reduce_motion)
+
+    # ---------- 对白 HUD 皮肤开关（新版默认 / 旧米色面板可切回） ----------
+
+    def vn3_hud_is_legacy():
+        return getattr(persistent, "vn3_hud_skin", "new") == "legacy"
+
+    def vn3_toggle_hud_skin():
+        persistent.vn3_hud_skin = "legacy" if vn3_hud_is_legacy() else "new"
+        renpy.restart_interaction()
+
+    def vn3_hud_skin_label():
+        return "旧米色面板" if vn3_hud_is_legacy() else "新版暗金"
 
     # ---------- 错峰工具 ----------
 

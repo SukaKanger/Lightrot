@@ -82,24 +82,32 @@ FluffVN：https://github.com/SukaKanger/FluffVN （待开）
 """
 
 
+# 主按钮：与母版弹窗同一套玻璃语汇——常态玻璃底 / 悬停沙金玻璃 / 按下金压，奶油字描深边。
 style notice_action_button is button:
     xsize 260
     ysize 48
-    background Solid("#231A12")
-    hover_background Solid("#3A2B1B")
-    padding (0, 0)
+    background Frame("images/ui/skin096/btn_glass_idle.png", 12, 10, 12, 10)
+    hover_background Frame("images/ui/skin096/btn_glass_hover.png", 12, 10, 12, 10)
+    selected_background Frame("images/ui/skin096/btn_glass_pressed.png", 12, 10, 12, 10)
+    insensitive_background None
+    xpadding 18
+    ypadding 6
 
 style notice_action_button_text is button_text:
+    font gui.text_font
     size 18
+    color VN3_PAPER_HI
+    hover_color VN3_GOLD_SOFT
+    outlines [(1, "#0B0806CC", 0, 1)]
     xalign 0.5
     yalign 0.5
 
-screen first_run_notice(mode="first"):
+screen first_run_notice(mode="first", scroll=0):
     modal True
     zorder 100
 
     default notice_dont_show = True
-    default notice_y_adj = Adjustment(0, 0, 0, 20)
+    default notice_y_adj = Adjustment(scroll, 0, 0, 20)
 
     # 背景就是主界面夜校空镜，不再用纯黑底；上面再压一层暗罩保证正文可读。
     add Transform("images/bg/night_classroom_096.png",
@@ -122,6 +130,10 @@ screen first_run_notice(mode="first"):
             text "首次启动　读到底，再推门" size 15 color VN3_DIM
             add Solid(VN3_GOLD) xsize 96 ysize 2
             null height 6
+
+            # 探针/复现用：布局完成后把视口滚到指定初值（默认 scroll=0，正常首启不受影响）。
+            if scroll > 0:
+                timer 0.25 action notice_y_adj.change(scroll)
 
             viewport:
                 yadjustment notice_y_adj
@@ -230,7 +242,7 @@ screen first_run_notice(mode="first"):
                     else:
                         button:
                             style "notice_action_button"
-                            action Quit(confirm=False)
+                            action Quit(confirm=True)
                             text "我不同意，退出游戏" style "notice_action_button_text" color "#C0605A"
                         button:
                             style "notice_action_button"

@@ -10,7 +10,7 @@
   "contact": "",
   "mode": "expert",
   "versions": {
-    "external": "1.28.6-Beta",
+    "external": "2.28.6",
     "internal": 20260006,
     "internal_rule": "YYYYNNNN"
   },

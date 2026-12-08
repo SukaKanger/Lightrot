@@ -8,6 +8,18 @@
 
 init offset = 1
 
+# 加载进度（0–100）：由启动序列阶段回填；加载屏读同一变量画真实读条。
+default vn3_load_pct = 0
+
+# 加载屏循环光点：错峰呼吸；减少动画档下不挂该变换，静止常亮。
+transform vn3_dot_pulse(delay=0.0):
+    alpha 0.25
+    pause delay
+    block:
+        ease 0.5 alpha 1.0
+        ease 0.5 alpha 0.25
+        repeat
+
 
 # ---------- S1：制作方白卡 ----------
 
@@ -48,9 +60,18 @@ screen fv_splash():
 
 screen vn3_loading():
 
+    $ _lm = vn3_reduce()
+
     add Transform("images/bg/night_classroom_096.png", xysize=(FV_VIEW_W, FV_VIEW_H), fit="cover")
     add Solid("#07090ADD")
     add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W, FV_VIEW_H), fit="fill") alpha 0.5
+
+    # 阶段里程碑回填真实进度（白卡/引擎卡已过 → 资源装载 → 进主菜单前）；
+    # 减少动画档下不挂定时器，进度仍由启动序列在完成时置 100。
+    if not _lm:
+        timer 0.30 action SetVariable("vn3_load_pct", 25)
+        timer 0.80 action SetVariable("vn3_load_pct", 55)
+        timer 1.30 action SetVariable("vn3_load_pct", 85)
 
     vbox:
         xalign 0.5
@@ -62,15 +83,34 @@ screen vn3_loading():
             color VN3_GOLD_SOFT
             kerning 5
             xalign 0.5
+            if not _lm:
+                at vn3_breathe(lo=0.72, hi=1.0, dur=1.6)
 
         add Transform("images/ui/hairline.png", xysize=(300, 1)) alpha 0.6 xalign 0.5
 
-        bar value AnimatedValue(0, 1, 1.2) style "vn3_bar" xsize 560
-
-        text "正在载入资源…":
-            size 17
-            color VN3_DIM
+        hbox:
+            spacing 16
             xalign 0.5
+            yalign 0.5
+
+            bar value VariableValue("vn3_load_pct", min=0, max=100) style "vn3_bar" xsize 520
+
+            text "[int(vn3_load_pct)]%":
+                size 18
+                color VN3_DIM
+                xalign 0.0
+                yalign 0.5
+
+        hbox:
+            spacing 6
+            xalign 0.5
+            # 循环光点：非死图；减少动画档下静止常亮。
+            for _i in range(3):
+                text "·":
+                    size 26
+                    color VN3_GOLD_SOFT
+                    if not _lm:
+                        at vn3_dot_pulse(_i * 0.22)
 
     text "[config.version]":
         size 14

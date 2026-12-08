@@ -8,7 +8,7 @@
 init offset = 1
 
 style vn3_card_button is button:
-    xsize 470
+    xsize 474
     ysize 380
     # 096「双切·沙金」高级玻璃卡：与画廊同一套卡面（左右斜切角 + 细沙金边）。
     idle_background "vn3_card_dark"
@@ -175,24 +175,31 @@ screen vn3_slot_grid(is_load=False, is_auto=False):
 
 
 screen save():
+    # 与其余菜单屏一致挂 tag menu：ShowMenu 切屏时按 tag 替换旧屏，
+    # 否则存档屏不被清场，叠到设置/画廊等屏下面形成文字与页码重影。
+    tag menu
+
     use game_menu(_("存档"), scroll="viewport"):
 
         vbox:
             spacing 16
             xalign 0.5
-            xsize 1430
+            xsize 1460
 
             use vn3_slot_page_bar(False)
             use vn3_slot_grid(is_load=False, is_auto=False)
 
 
 screen load():
+    # 同 save：挂 tag menu，跨屏跳转时旧读档屏被彻底替换，不残留卡片/页码。
+    tag menu
+
     use game_menu(_("读取"), scroll="viewport"):
 
         vbox:
             spacing 12
             xalign 0.5
-            xsize 1430
+            xsize 1460
 
             hbox:
                 spacing 6
