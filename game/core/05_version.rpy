@@ -18,8 +18,8 @@ init -6 python:
     VN3_VERSION_MAJOR     = 2      # 大版本，只有推翻重做才动
     VN3_VERSION_YEAR      = 2026   # 内部版本年份
     VN3_VERSION_CHAPTERS  = 28     # 已完成章节数（ch01–ch28）；每完成一章 +1
-    VN3_VERSION_PATCH     = 6      # 补丁号：修 bug / 小改 +1（外显第三位）
-    VN3_VERSION_BUILD     = 6      # 内部号末四位：与补丁号同步，永远等于 PATCH
+    VN3_VERSION_PATCH     = 13      # 补丁号：修 bug / 小改 +1（外显第三位）
+    VN3_VERSION_BUILD     = 13      # 内部号末四位：与补丁号同步，永远等于 PATCH
     VN3_VERSION_STAGE     = "GA"   # Dev 开发 / Demo 试玩 / Beta 公测 / GA 转正
 
     # ---- 拼合（不要手改）----
@@ -59,4 +59,5 @@ define FV_ENGINE_NAME = "FluffVN"
 define FV_ENGINE_VERSION = "V1.0.0 Beta"
 define FV_ENGINE_INTERNAL = "20260014"
 define FV_ENGINE_TAGLINE = "深度定制视觉小说引擎"
+
 

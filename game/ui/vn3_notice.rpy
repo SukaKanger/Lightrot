@@ -110,9 +110,9 @@ screen first_run_notice(mode="first", scroll=0):
     default notice_y_adj = Adjustment(scroll, 0, 0, 20)
 
     # 背景就是主界面夜校空镜，不再用纯黑底；上面再压一层暗罩保证正文可读。
-    add Transform("images/bg/night_classroom_096.png",
-                  xysize=(config.screen_width, config.screen_height), fit="cover")
-    add Solid("#0E0A08CC")
+    add Transform("images/bg/classroom_night.png",
+                  xysize=(FV_VIEW_W, FV_VIEW_H), fit="cover")
+    add Solid("#0E0A08CC", xysize=(FV_VIEW_W, FV_VIEW_H))
 
     frame:
         xalign 0.5

@@ -10,11 +10,11 @@ init offset = 1
 # 主菜单三场景空镜轮播：夜校教室 → 白天教室 → 夜间走廊，
 # 每张停 10 秒，3 秒溶解切换，循环播放。全部为空镜，不出现任何 CG/人物，不剧透。
 image vn3_menu_bg_loop:
-    "images/bg/night_classroom_096.png"
+    "images/bg/menu_bg_1.png"
     pause 10.0
-    "images/bg/night_classroom_lit.png"
+    "images/bg/menu_bg_2.png"
     pause 10.0
-    "images/bg/night_classroom_warm.png"
+    "images/bg/menu_bg_3.png"
     pause 10.0
     repeat
 
@@ -51,7 +51,7 @@ screen vn3_menu_row(mtxt, mact, mok=True, delay=0.0, tstyle="vn3_menu_button_tex
         sensitive mok
         style "vn3_menu_button"
         text_style tstyle
-        at vn3_slide_left(delay), vn3_nudge(12), vn3_press
+        at vn3_slide_left_visible(delay), vn3_nudge(12), vn3_press
 
 
 screen main_menu():
@@ -66,14 +66,14 @@ screen main_menu():
 
     # 三场景空镜轮播（10 秒一换，溶解过渡）；减少动画时退回静态夜校。
     if persistent.reduce_motion:
-        add Transform("images/bg/night_classroom_096.png", xysize=(FV_VIEW_W, FV_VIEW_H), fit="cover")
+        add Transform("images/bg/menu_bg_1.png", xysize=(FV_VIEW_W + 8, FV_VIEW_H + 8), fit="cover") xoffset -4 yoffset -4
     else:
-        add Transform("vn3_menu_bg_loop", xysize=(FV_VIEW_W, FV_VIEW_H), fit="cover")
+        add Transform("vn3_menu_bg_loop", xysize=(FV_VIEW_W + 8, FV_VIEW_H + 8), fit="cover") xoffset -4 yoffset -4
         # 切镜瞬间压黑，遮住硬切；与 10 秒周期同步。
         add Solid("#000000") at vn3_menu_scene_dip
 
     if day:
-        add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W, FV_VIEW_H), fit="fill") alpha 0.30
+        add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W + 96, FV_VIEW_H + 96), fit="fill") xoffset -48 yoffset -48 alpha 0.30
         add Solid("#2B1B1233", xysize=(FV_VIEW_W, FV_VIEW_H))
 
         add Transform("images/ui/scrim_left.png", xysize=(int(FV_VIEW_W * 0.52), FV_VIEW_H), fit="fill") alpha 0.62
@@ -82,11 +82,17 @@ screen main_menu():
             add Transform("images/ui/light_warm.png", alpha=0.46, blend="add") xpos 0.075 ypos 0.665 zoom 0.34 at vn3_static_lamp
         else:
             add Transform("images/ui/light_warm.png", alpha=0.46, blend="add") xpos 0.075 ypos 0.665 zoom 0.34 at vn3_lamp_flicker
-        add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W, FV_VIEW_H), fit="fill")
+        add Solid("#0B080633", xysize=(FV_VIEW_W, FV_VIEW_H))
+        add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W + 96, FV_VIEW_H + 96), fit="fill") xoffset -48 yoffset -48
         if not persistent.reduce_motion:
             add Solid("#000000") at vn3_blackout
 
         add Transform("images/ui/scrim_left.png", xysize=(int(FV_VIEW_W * 0.44), FV_VIEW_H), fit="fill") alpha 0.50
+
+    # 左右边缘兜底：20:9 多出的画布不再露原色条，也不留硬接缝。
+    add Transform("images/ui/scrim_right.png", xysize=(int(FV_VIEW_W * 0.58), FV_VIEW_H + 8), fit="fill", alpha=0.62) xpos (FV_VIEW_W - int(FV_VIEW_W * 0.58)) yoffset -4
+    add Transform("images/ui/edge_blend_left.png", xysize=(200, FV_VIEW_H + 8), fit="fill", alpha=0.90) xoffset 0 yoffset -4
+    add Transform("images/ui/edge_blend_right.png", xysize=(220, FV_VIEW_H + 8), fit="fill", alpha=1.0) xpos (FV_VIEW_W - 220) yoffset -4
 
     # 底色冷暖呼吸：每隔一段时间缓慢升温再退回，不闪不跳。
     if not persistent.reduce_motion:
@@ -100,7 +106,7 @@ screen main_menu():
 
     # —— 左侧菜单列：雾线式全透明，无底板、无边框，只有文字 ——
     vbox:
-        xpos int(136 + (FV_VIEW_W - FV_BASE_W) / 2.0)
+        xpos 136
         ypos 470
         spacing 6
         xsize 286
@@ -114,7 +120,7 @@ screen main_menu():
 
     # 左下：帮助 / 关于 / 退出
     hbox:
-        xpos int(140 + (FV_VIEW_W - FV_BASE_W) / 2.0)
+        xpos 140
         ypos 934
         spacing 44
 
@@ -140,7 +146,7 @@ screen main_menu():
     $ ch_n, cg_n, end_n = vn3_progress()
 
     vbox:
-        xpos int((FV_VIEW_W - FV_BASE_W) / 2.0 + FV_BASE_W - 330 - 84)
+        xpos int(FV_VIEW_W - 330 - 84)
         ypos 132
         xsize 330
         spacing 16
@@ -149,7 +155,7 @@ screen main_menu():
             size 17
             color VN3_GOLD
             kerning 8
-            outlines [(1, "#0B0806B3", 0, 1)]
+            outlines [(3, "#0B0806E6", 0, 2)]
 
         add Solid("#C9A46C") xysize (330, 1) alpha 0.72
 
@@ -160,7 +166,7 @@ screen main_menu():
                 size 18
                 color "#F0E6D6"
                 yalign 0.5
-                outlines [(1, "#0B0806B3", 0, 1)]
+                outlines [(3, "#0B0806E6", 0, 2)]
             hbox:
                 xalign 1.0
                 yalign 0.5
@@ -168,7 +174,7 @@ screen main_menu():
                 text "[ch_n]":
                     size 31
                     color VN3_GOLD_SOFT
-                    outlines [(1, "#0B0806B3", 0, 1)]
+                    outlines [(3, "#0B0806E6", 0, 2)]
                 text "/ [VN3_CHAPTER_TOTAL]":
                     size 14
                     color "#B7A184"
@@ -184,7 +190,7 @@ screen main_menu():
                 size 18
                 color "#F0E6D6"
                 yalign 0.5
-                outlines [(1, "#0B0806B3", 0, 1)]
+                outlines [(3, "#0B0806E6", 0, 2)]
             hbox:
                 xalign 1.0
                 yalign 0.5
@@ -192,7 +198,7 @@ screen main_menu():
                 text "[cg_n]":
                     size 31
                     color VN3_GOLD_SOFT
-                    outlines [(1, "#0B0806B3", 0, 1)]
+                    outlines [(3, "#0B0806E6", 0, 2)]
                 text "/ [VN3_CG_TOTAL]":
                     size 14
                     color "#B7A184"
@@ -208,7 +214,7 @@ screen main_menu():
                 size 18
                 color "#F0E6D6"
                 yalign 0.5
-                outlines [(1, "#0B0806B3", 0, 1)]
+                outlines [(3, "#0B0806E6", 0, 2)]
             hbox:
                 xalign 1.0
                 yalign 0.5
@@ -216,7 +222,7 @@ screen main_menu():
                 text "[end_n]":
                     size 31
                     color VN3_GOLD_SOFT
-                    outlines [(1, "#0B0806B3", 0, 1)]
+                    outlines [(3, "#0B0806E6", 0, 2)]
                 text "/ [VN3_ENDING_TOTAL]":
                     size 14
                     color "#B7A184"

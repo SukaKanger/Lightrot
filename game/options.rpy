@@ -304,12 +304,14 @@ init python:
     build.classify('game/zz_*.rpy', None)
     build.classify('game/zz_*.rpyc', None)
 
-    ## 脚本归入 scripts.rpa；素材（图 / 音 / 语音）仍散放。
-    build.archive('scripts', 'all')
-    build.classify('game/**.rpy', 'scripts')
-    build.classify('game/**.rpyc', 'scripts')
-    build.classify('game/**.rpym', 'scripts')
-    build.classify('game/**.rpymc', 'scripts')
+    ## 脚本散放，不打 scripts.rpa。
+    ## Android 的 APK 资源扫描只把 .rpa 当普通文件，不会索引其中内容；
+    ## 打包成 scripts.rpa 会导致启动时找不到 label 'start'。2.28.7 修复。
+    # build.archive('scripts', 'all')
+    build.classify('game/**.rpy', 'all')
+    build.classify('game/**.rpyc', 'all')
+    build.classify('game/**.rpym', 'all')
+    build.classify('game/**.rpymc', 'all')
 
     ## Files matching documentation patterns are duplicated in a mac app
     ## build, so they appear in both the app and the zip file.

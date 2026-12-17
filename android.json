@@ -8,7 +8,7 @@
     "include_sqlite": false,
     "layout": null,
     "name": "\u5149\u8680\u4e4b\u5904",
-    "numeric_version": 1796744566,
+    "numeric_version": 1796744573,
     "orientation": "sensorLandscape",
     "package": "com.sukakanger.lightrot",
     "permissions": [
@@ -19,5 +19,5 @@
     "update_always": true,
     "update_icons": true,
     "update_keystores": false,
-    "version": "2.28.6"
+    "version": "2.28.13"
 }

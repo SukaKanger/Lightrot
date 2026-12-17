@@ -7,20 +7,23 @@
 
 init offset = 1
 
-image vn3_set_frame = Frame("images/ui/skin096/card_glass.png", 16, 16, 16, 16)
+image vn3_set_frame = Frame("images/ui/skin096/card_glass_paper.png", 16, 16, 16, 16)
 image vn3_set_divider = Frame("gui/decor/divider_h.png", 40, 0, 40, 0)
 
 style vn3_paper_text is vn3_text:
+    font "fonts/NotoSerifCJKsc-Regular.otf"
+    size 22
     color "#1E1710"
 
 style vn3_paper_small is vn3_text:
-    size 17
+    font "fonts/NotoSerifCJKsc-Regular.otf"
+    size 18
     color "#382A1C"
 
 style vn3_set_btn is vn3_btn:
-    background None
+    background Frame("images/ui/skin096/btn_glass_idle.png", 12, 12, 12, 12)
     hover_background Frame("images/ui/skin096/btn_glass_hover.png", 12, 12, 12, 12)
-    selected_background None
+    selected_background Frame("images/ui/skin096/btn_glass_pressed.png", 12, 12, 12, 12)
     insensitive_background None
     xpadding 14
     ypadding 6
@@ -39,8 +42,14 @@ style vn3_set_bar is vn3_bar:
     ysize 16
     left_bar Frame("gui/slider/hover_bar.png", 6, 0)
     right_bar Frame("gui/slider/idle_bar.png", 6, 0)
+    selected_left_bar Frame("gui/slider/pressed_bar.png", 6, 0)
+    selected_right_bar Frame("gui/slider/pressed_bar.png", 6, 0)
+    insensitive_left_bar Frame("gui/slider/insensitive_bar.png", 6, 0)
+    insensitive_right_bar Frame("gui/slider/insensitive_bar.png", 6, 0)
     thumb Transform("gui/slider/idle_thumb.png", zoom=0.55)
     hover_thumb Transform("gui/slider/hover_thumb.png", zoom=0.55)
+    selected_thumb Transform("gui/slider/pressed_thumb.png", zoom=0.55)
+    insensitive_thumb Transform("gui/slider/insensitive_thumb.png", zoom=0.55)
     thumb_offset 7
 
 

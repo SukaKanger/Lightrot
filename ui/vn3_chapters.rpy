@@ -10,7 +10,11 @@ init offset = 1
 init python:
 
     VN3_CHAPTERS = [
-        {"id": "ch%02d" % i, "title": "第 %02d 章" % i}
+        {
+            "id": "ch%02d" % i,
+            "title": "第 %02d 章" % i,
+            "label": ("ch_dispatch" if i >= 27 else ("ch%d" % i)),
+        }
         for i in range(1, VN3_CHAPTER_TOTAL + 1)
     ]
 
@@ -25,7 +29,11 @@ screen vn3_chapter_row(entry, index, delay=0.0):
         ysize 72
         left_padding 18
         action If(unlocked,
-                  Notify("该章节内容制作中"),
+                  Confirm(
+                      ("终章由第 27 章的分歧进入，将回到分歧点。\n当前未保存的进度会丢失。"
+                       if index >= 27 else
+                       "从第 %02d 章重新开始。\n当前未保存的进度会丢失。" % index),
+                      [Start(entry["label"])]),
                   Notify("章节尚未解锁，通关后开放"))
         at vn3_row_in(delay)
 

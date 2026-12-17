@@ -16,7 +16,7 @@ screen vn3_section(title, delay=0.0, w=None, side="fade", h=None):
         xsize (w if w else VN3_SET_COL_W)
         if h:
             ysize h
-        padding (24, 20, 24, 10)
+        padding (24, 14, 24, 8)
         if side == "left":
             at vn3_slide_left(delay)
         elif side == "right":
@@ -29,7 +29,8 @@ screen vn3_section(title, delay=0.0, w=None, side="fade", h=None):
 
             text title:
                 style "vn3_text"
-                size 21
+                font "fonts/NotoSerifCJKsc-Regular.otf"
+                size 24
                 color "#6B4A22"
                 kerning 2.0
                 yoffset 2
@@ -48,18 +49,18 @@ screen preferences():
     $ cur_size = VN3_TEXT_SCALES[ts][1]
     $ ch_n, cg_n, end_n = vn3_progress()
 
-    use game_menu(_("设置"), scroll="viewport"):
+    use game_menu(_("设置"), scroll="viewport", menu_bg=False):
 
         vbox:
-            spacing 7
-            xsize 1470
+            spacing 16
+            xsize 1460
 
             hbox:
                 spacing 30
 
                 # ---------- 左列：显示 / 文字 / 背景与其他 ----------
                 vbox:
-                    spacing 4
+                    spacing 10
 
                     use vn3_section("显示", 0.00, side="fade"):
                         vbox:
@@ -155,7 +156,28 @@ screen preferences():
                                 selected persistent.reduce_motion
                                 action Function(vn3_toggle_reduce_motion)
 
-                            text "开启后转场降到 0.12s 纯淡入，光影接近静止":
+                            text ("开启后转场降到 0.12s 纯淡入，光影接近静止"):
+                                style "vn3_paper_small"
+                                color "#5E4C37"
+
+                            textbutton ("对白面板：[vn3_hud_skin_label()]（点击切回旧米色阅读面板）"
+                                        if not vn3_hud_is_legacy() else
+                                        "对白面板：[vn3_hud_skin_label()]（点击切回新版暗金界面）"):
+                                style "vn3_set_btn"
+                                text_style "vn3_set_btn_text"
+                                action Function(vn3_toggle_hud_skin)
+
+                            text "新版为暗金磨砂玻璃；旧米色面板保留可切，不影响剧情与字号":
+                                style "vn3_paper_small"
+                                color "#5E4C37"
+
+                            textbutton ("主菜单流光：开（金纹缓慢游走）" if persistent.vn3_logo_flow else "主菜单流光：关（静态金纹）"):
+                                style "vn3_set_btn"
+                                text_style "vn3_set_btn_text"
+                                selected persistent.vn3_logo_flow
+                                action Function(vn3_toggle_logo_flow)
+
+                            text "关闭后标题金纹静止，降低低端机每帧滚动重绘":
                                 style "vn3_paper_small"
                                 color "#5E4C37"
 
@@ -180,7 +202,7 @@ screen preferences():
 
                 # ---------- 右列：音量 / 快进 / 界面反馈 ----------
                 vbox:
-                    spacing 4
+                    spacing 10
 
                     use vn3_section("音量", 0.03, side="fade"):
                         vbox:
@@ -259,59 +281,14 @@ screen preferences():
                             text "菜单行 hover：深色玻璃条压亮并右推 12px":
                                 style "vn3_paper_small"
 
-    # ---------- 通栏底栏：固定屏底，不进 viewport，避免被底边裁切 ----------
-    frame:
-        background "vn3_slice_paper"
-        xpos 300
-        yalign 1.0
-        yoffset -12
-        xsize 1470
-        padding (28, 18, 28, 6)
-        at vn3_rise_in(0.18)
+                            null height 8
 
-        hbox:
-            spacing 0
-            xfill True
+                            text "存档与版本":
+                                style "vn3_paper_text"
+                                size 21
+                            text "章节 [VN3_CHAPTER_TOTAL] / CG [VN3_CG_TOTAL] 张 / 结局 [VN3_ENDING_TOTAL] 个　｜　自动 5 槽 / 手动 9×6":
+                                style "vn3_paper_small"
 
-            vbox:
-                xsize 460
-                spacing 2
-                text "存档与版本":
-                    style "vn3_paper_text"
-                    size 18
-                    color "#6B4A22"
-                text "章节 [VN3_CHAPTER_TOTAL] / CG [VN3_CG_TOTAL] 张 / 结局 [VN3_ENDING_TOTAL] 个":
-                    style "vn3_paper_small"
-                    size 15
-                text "自动存档 5 槽　手动存档 9 页 × 6 槽":
-                    style "vn3_paper_small"
-                    size 15
-
-            vbox:
-                xsize 460
-                spacing 2
-                text "快捷键":
-                    style "vn3_paper_text"
-                    size 18
-                    color "#6B4A22"
-                text "右键 / Esc 菜单　Ctrl 快进　F11 全屏　空格 推进":
-                    style "vn3_paper_small"
-                    size 15
-
-            vbox:
-                xsize 420
-                spacing 2
-                text "版本":
-                    style "vn3_paper_text"
-                    size 18
-                    color "#6B4A22"
-                text "[config.version]　　FluffVN [FV_ENGINE_VERSION]":
-                    style "vn3_paper_small"
-                    size 15
-
-
-
-
-
-
+            # 20:9 窄长屏兜底：底部留一档安全距，最后一项不贴边。
+            null height 36
 

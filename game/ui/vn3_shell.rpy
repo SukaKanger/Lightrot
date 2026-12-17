@@ -147,23 +147,26 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0, menu_bg=False):
 
     if main_menu:
         $ _menu_day = vn3_is_day() and vn3_day_bg_ok()
-        add Transform("images/bg/day_classroom_096.png" if _menu_day else "images/bg/night_classroom_096.png",
+        add Transform("images/bg/classroom_day.png" if _menu_day else "images/bg/classroom_night.png",
                      xysize=(FV_VIEW_W, FV_VIEW_H), fit="cover")
         add Solid("#1A161066")
         if not _menu_day:
-            add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W, FV_VIEW_H), fit="fill") alpha 0.55
+            add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W + 96, FV_VIEW_H + 96), fit="fill") xoffset -48 yoffset -48 alpha 0.55
     else:
         # 从游戏内打开：默认透出当前场景；设置页强制沿用主菜单夜校底，
         # 不再是一块纯黑，和主菜单视觉连续。
         if menu_bg:
-            add Transform("images/bg/night_classroom_096.png",
+            add Transform("images/bg/classroom_night.png",
                          xysize=(FV_VIEW_W, FV_VIEW_H), fit="cover")
             add Solid("#0B080666")
         else:
             add Solid("#0B0806A6")
 
     add Transform("images/ui/scrim_left.png", xysize=(int(FV_VIEW_W * 0.50), FV_VIEW_H), fit="fill") alpha 0.56
-    add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W, FV_VIEW_H), fit="fill") alpha 0.32
+    add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W + 96, FV_VIEW_H + 96), fit="fill") xoffset -48 yoffset -48 alpha 0.32
+    add Transform("images/ui/scrim_right.png", xysize=(int(FV_VIEW_W * 0.58), FV_VIEW_H), fit="fill", alpha=0.55) xpos (FV_VIEW_W - int(FV_VIEW_W * 0.58))
+    add Transform("images/ui/edge_blend_left.png", xysize=(200, FV_VIEW_H), fit="fill", alpha=0.70)
+    add Transform("images/ui/edge_blend_right.png", xysize=(220, FV_VIEW_H), fit="fill", alpha=0.85) xpos (FV_VIEW_W - 220)
 
     frame:
         style "game_menu_outer_frame"

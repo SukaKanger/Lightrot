@@ -10,7 +10,7 @@
 #  · 坠黑短而稀，恢复平滑，不抢画面。
 # ============================================================
 
-image vn3_night = "images/bg/night_classroom.jpg"
+image vn3_night = "images/bg/night_classroom.png"
 
 # 极慢的推镜：36s 一个来回，linear 全程匀速缓动，repeat 永不静止。
 transform vn3_night_zoom:

@@ -420,7 +420,7 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
 
     if main_menu:
         # 主菜单里打开设置/画廊/章节时，沿用夜校空镜做虚化底，不再掉黑屏。
-        add Transform("images/bg/night_classroom_096.png",
+        add Transform("images/bg/classroom_night.png",
                      xysize=(config.screen_width, config.screen_height),
                      fit="cover", blur=16)
         add Solid("#0B0806B8")

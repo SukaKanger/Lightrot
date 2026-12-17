@@ -8,11 +8,13 @@
 init offset = 1
 
 style vn3_card_button is button:
-    xsize 470
+    xsize 474
     ysize 380
+    # 096「双切·沙金」高级玻璃卡：与画廊同一套卡面（左右斜切角 + 细沙金边）。
     idle_background "vn3_card_dark"
     hover_background "vn3_card_dark_hover"
-    selected_background "vn3_card_dark_select"
+    selected_background "vn3_card_dark"
+    insensitive_background "vn3_card_dark"
 
 style vn3_card_title is text:
     size 22
@@ -65,19 +67,23 @@ style vn3_page_label_text is vn3_text:
 define VN3_SAVE_PER_PAGE = 6
 define VN3_SAVE_PAGE_COUNT = 9
 
+# 读档页只显示一组槽位：手动 6 槽/页，自动 5 槽单独一页。
+# 旧版把自动 5 槽和手动 6 槽上下同时铺开，读档页会一次出现 11 张卡。
+default vn3_load_tab = "manual"
+
 
 screen vn3_save_slot(slot, is_load=False, delay=0.0):
-    $ exist = FileLoadable(slot)
-    $ fn = FileTime(slot, format="%Y-%m-%d  %H:%M")
-    $ meta = FileJson(slot) if exist else None
+    $ exist = FileLoadable(slot, slot=True)
+    $ fn = FileTime(slot, format="%Y-%m-%d  %H:%M", slot=True)
+    $ meta = FileJson(slot, slot=True) if exist else None
     $ ch_title = (meta.get("vn3_chapter", "") if meta else "") or "——"
     $ ch_no = (meta.get("vn3_chapter_no", 0) if meta else 0) or 0
 
     button:
-        action (FileLoad(slot) if is_load else
-                Confirm([Play("sound", "audio/ui/save.wav"),
-                         FileSave(slot, newest=True)],
-                        confirm="确认覆盖这个存档位？"))
+        action (FileLoad(slot, slot=True, confirm=False) if is_load else
+                Confirm("确认覆盖这个存档位？",
+                        [Play("sound", "audio/ui/save.wav"),
+                         FileSave(slot, slot=True)]))
         sensitive True
         style "vn3_card_button"
         padding (26, 22, 22, 18)
@@ -87,13 +93,18 @@ screen vn3_save_slot(slot, is_load=False, delay=0.0):
             spacing 8
 
             if exist:
-                if FileScreenshot(slot):
-                    add Transform(FileScreenshot(slot), xysize=(418, 234), fit="cover")
-                else:
-                    add Solid("#221E1A") xysize (418, 234)
-                    text "无缩略图" xalign 0.5 yalign 0.5 color VN3_FAINT
+                fixed:
+                    xysize (426, 240)
+                    if FileScreenshot(slot, slot=True):
+                        add Transform(FileScreenshot(slot, slot=True), xysize=(426, 240), fit="cover")
+                    else:
+                        add Solid("#221E1A") xysize (426, 240)
+                        text "无缩略图" xalign 0.5 yalign 0.5 color VN3_FAINT
+                    # 与画廊首帧缩略图同一条沙金描边，存档/读档不再裸图直贴。
+                    add "images/ui/thumb_border_426x240.png"
 
-                $ card_title = ("第 %02d 章　%s" % (ch_no, ch_title)) if ch_no else ch_title
+                $ card_title = (("第 %02d 章　%s" % (ch_no, ch_title)) if ch_title
+                                else ("第 %02d 章" % ch_no)) if ch_no else (ch_title or "未命名章节")
                 text card_title:
                     style "vn3_card_title"
 
@@ -104,7 +115,10 @@ screen vn3_save_slot(slot, is_load=False, delay=0.0):
                     style "vn3_card_meta"
 
             else:
-                add Solid("#221E1A") xysize (418, 234)
+                fixed:
+                    xysize (426, 240)
+                    add Solid("#221E1A") xysize (426, 240)
+                    add "images/ui/thumb_border_426x240.png"
                 text ("空存档位" if not is_load else "空存档位（无可读取）"):
                     xalign 0.5
                     yalign 0.5
@@ -161,29 +175,52 @@ screen vn3_slot_grid(is_load=False, is_auto=False):
 
 
 screen save():
+    # 与其余菜单屏一致挂 tag menu：ShowMenu 切屏时按 tag 替换旧屏，
+    # 否则存档屏不被清场，叠到设置/画廊等屏下面形成文字与页码重影。
+    tag menu
+
     use game_menu(_("存档"), scroll="viewport"):
 
         vbox:
             spacing 16
             xalign 0.5
-            xsize 1430
+            xsize 1460
 
             use vn3_slot_page_bar(False)
             use vn3_slot_grid(is_load=False, is_auto=False)
 
 
 screen load():
+    # 同 save：挂 tag menu，跨屏跳转时旧读档屏被彻底替换，不残留卡片/页码。
+    tag menu
+
     use game_menu(_("读取"), scroll="viewport"):
 
         vbox:
-            spacing 16
+            spacing 12
             xalign 0.5
-            xsize 1430
+            xsize 1460
 
-            use vn3_slot_page_bar(True)
-            use vn3_slot_grid(is_load=True, is_auto=True)
+            hbox:
+                spacing 6
+                xalign 0.5
 
-            null height 10
+                textbutton "手动存档":
+                    style "vn3_page_bar_button"
+                    text_style "vn3_page_bar_button_text"
+                    selected vn3_load_tab == "manual"
+                    action SetVariable("vn3_load_tab", "manual")
 
-            use vn3_slot_page_bar(False)
-            use vn3_slot_grid(is_load=True, is_auto=False)
+                textbutton "自动存档":
+                    style "vn3_page_bar_button"
+                    text_style "vn3_page_bar_button_text"
+                    selected vn3_load_tab == "auto"
+                    action SetVariable("vn3_load_tab", "auto")
+
+            if vn3_load_tab == "auto":
+                use vn3_slot_page_bar(True)
+                use vn3_slot_grid(is_load=True, is_auto=True)
+            else:
+                use vn3_slot_page_bar(False)
+                use vn3_slot_grid(is_load=True, is_auto=False)
+

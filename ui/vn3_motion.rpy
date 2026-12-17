@@ -38,6 +38,14 @@ transform vn3_slide_left(delay=0.0, dx=-100, dur=0.40):
     parallel:
         easeout dur xoffset 0
 
+# 同一条滑入，但起点 alpha 保持 1.0。
+# 主菜单冷启动时，alpha 0 起手的 ATL 在部分机型/窗口焦点下不会推进，
+# 菜单行会永久停在透明态；改用常显版本，只保留位移，不再有“空白左栏”。
+transform vn3_slide_left_visible(delay=0.0, dx=-100, dur=0.40):
+    xoffset dx
+    pause delay
+    easeout dur xoffset 0
+
 # 右组统计区从右外划入
 transform vn3_slide_right(delay=0.0, dx=100, dur=0.40):
     alpha 0.0

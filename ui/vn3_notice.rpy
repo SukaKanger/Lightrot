@@ -82,14 +82,37 @@ FluffVN：https://github.com/SukaKanger/FluffVN （待开）
 """
 
 
-screen first_run_notice(mode="first"):
+# 主按钮：与母版弹窗同一套玻璃语汇——常态玻璃底 / 悬停沙金玻璃 / 按下金压，奶油字描深边。
+style notice_action_button is button:
+    xsize 260
+    ysize 48
+    background Frame("images/ui/skin096/btn_glass_idle.png", 12, 10, 12, 10)
+    hover_background Frame("images/ui/skin096/btn_glass_hover.png", 12, 10, 12, 10)
+    selected_background Frame("images/ui/skin096/btn_glass_pressed.png", 12, 10, 12, 10)
+    insensitive_background None
+    xpadding 18
+    ypadding 6
+
+style notice_action_button_text is button_text:
+    font gui.text_font
+    size 18
+    color VN3_PAPER_HI
+    hover_color VN3_GOLD_SOFT
+    outlines [(1, "#0B0806CC", 0, 1)]
+    xalign 0.5
+    yalign 0.5
+
+screen first_run_notice(mode="first", scroll=0):
     modal True
     zorder 100
 
     default notice_dont_show = True
-    default notice_y_adj = Adjustment(0, 0, 0, 20)
+    default notice_y_adj = Adjustment(scroll, 0, 0, 20)
 
-    add Solid("#0E0A08CC")
+    # 背景就是主界面夜校空镜，不再用纯黑底；上面再压一层暗罩保证正文可读。
+    add Transform("images/bg/classroom_night.png",
+                  xysize=(FV_VIEW_W, FV_VIEW_H), fit="cover")
+    add Solid("#0E0A08CC", xysize=(FV_VIEW_W, FV_VIEW_H))
 
     frame:
         xalign 0.5
@@ -107,6 +130,10 @@ screen first_run_notice(mode="first"):
             text "首次启动　读到底，再推门" size 15 color VN3_DIM
             add Solid(VN3_GOLD) xsize 96 ysize 2
             null height 6
+
+            # 探针/复现用：布局完成后把视口滚到指定初值（默认 scroll=0，正常首启不受影响）。
+            if scroll > 0:
+                timer 0.25 action notice_y_adj.change(scroll)
 
             viewport:
                 yadjustment notice_y_adj
@@ -145,104 +172,86 @@ screen first_run_notice(mode="first"):
             add Solid("#5A3E2E") xsize 1130 ysize 1
             null height 24
 
-            hbox:
-                spacing 16
-                yalign 0.5
+            fixed:
+                xsize 1130
+                ysize 48
 
-                button:
-                    action ToggleVariable("notice_dont_show")
-                    background None
-                    padding (0, 0)
+                hbox:
+                    xalign 0.0
+                    yalign 0.5
+                    spacing 18
 
-                    hbox:
-                        spacing 9
-                        frame:
-                            xysize (20, 20)
-                            yalign 0.5
-                            background (Solid(VN3_GOLD) if notice_dont_show else Solid("#3E3A32"))
-                            if not notice_dont_show:
-                                frame:
-                                    xysize (14, 14)
-                                    xalign 0.5
-                                    yalign 0.5
-                                    background Solid("#121411")
-                        text "下次不再弹出" size 18 color VN3_INK yalign 0.5
-
-                null width 18
-
-                button:
-                    action Function(vn3_toggle_reduce_motion)
-                    selected persistent.reduce_motion
-                    background None
-                    padding (0, 0)
-
-                    hbox:
-                        spacing 9
-                        frame:
-                            xysize (20, 20)
-                            yalign 0.5
-                            background (Solid(VN3_GOLD) if persistent.reduce_motion else Solid("#3E3A32"))
-                            if not persistent.reduce_motion:
-                                frame:
-                                    xysize (14, 14)
-                                    xalign 0.5
-                                    yalign 0.5
-                                    background Solid("#121411")
-                        text "减少动画" size 18 color VN3_INK yalign 0.5
-
-                null width 18
-
-                $ notice_at_bottom = (notice_y_adj.range > 0 and
-                                      notice_y_adj.value >= notice_y_adj.range - notice_y_adj.page - 2)
-
-                if mode == "review":
-                    textbutton "关闭":
+                    button:
+                        action ToggleVariable("notice_dont_show")
                         background None
-                        hover_background None
-                        action Hide("first_run_notice")
-                        text_size 20
-                        text_color VN3_PAPER
-                        text_hover_color VN3_GOLD
-                elif mode == "menu":
-                    textbutton "我已知晓，进入主菜单":
-                        background None
-                        hover_background None
-                        action [Function(finish_notice, notice_dont_show), Hide("first_run_notice")]
-                        sensitive notice_at_bottom
-                        text_size 20
-                        text_color VN3_PAPER
-                        text_hover_color VN3_GOLD_SOFT
-                        text_insensitive_color "#7C6A58"
+                        padding (0, 0)
 
-                    textbutton "退出游戏":
-                        background None
-                        hover_background None
-                        action Quit(confirm=False)
-                        text_size 17
-                        text_color "#C0605A"
-                        text_hover_color "#E08A82"
-                else:
-                    textbutton "我已知晓，开始游戏":
-                        background None
-                        hover_background None
-                        action [Function(finish_notice, notice_dont_show), Return()]
-                        sensitive notice_at_bottom
-                        text_size 20
-                        text_color VN3_PAPER
-                        text_hover_color VN3_GOLD_SOFT
-                        text_insensitive_color "#7C6A58"
+                        hbox:
+                            spacing 9
+                            frame:
+                                xysize (20, 20)
+                                yalign 0.5
+                                background (Solid(VN3_GOLD) if notice_dont_show else Solid("#3E3A32"))
+                                if not notice_dont_show:
+                                    frame:
+                                        xysize (14, 14)
+                                        xalign 0.5
+                                        yalign 0.5
+                                        background Solid("#121411")
+                            text "下次不再弹出" size 18 color VN3_INK yalign 0.5
 
-                    textbutton "我不同意，退出游戏":
+                    button:
+                        action Function(vn3_toggle_reduce_motion)
+                        selected persistent.reduce_motion
                         background None
-                        hover_background None
-                        action Quit(confirm=False)
-                        text_size 17
-                        text_color "#C0605A"
-                        text_hover_color "#E08A82"
+                        padding (0, 0)
 
-    # 模态须知：Esc / 右键 / 回车不关闭，只能走确认或关闭
+                        hbox:
+                            spacing 9
+                            frame:
+                                xysize (20, 20)
+                                yalign 0.5
+                                background (Solid(VN3_GOLD) if persistent.reduce_motion else Solid("#3E3A32"))
+                                if not persistent.reduce_motion:
+                                    frame:
+                                        xysize (14, 14)
+                                        xalign 0.5
+                                        yalign 0.5
+                                        background Solid("#121411")
+                            text "减少动画" size 18 color VN3_INK yalign 0.5
+
+                hbox:
+                    xalign 1.0
+                    yalign 0.5
+                    spacing 12
+
+                    if mode == "review":
+                        button:
+                            style "notice_action_button"
+                            action Hide("first_run_notice")
+                            text "关闭" style "notice_action_button_text" color VN3_PAPER
+                    elif mode == "menu":
+                        button:
+                            style "notice_action_button"
+                            action Hide("first_run_notice")
+                            text "关闭" style "notice_action_button_text" color VN3_PAPER
+                        button:
+                            style "notice_action_button"
+                            action [Function(finish_notice, notice_dont_show), Hide("first_run_notice")]
+                            text "我已知晓，进入主菜单" style "notice_action_button_text" color VN3_GOLD_SOFT
+                    else:
+                        button:
+                            style "notice_action_button"
+                            action Quit(confirm=True)
+                            text "我不同意，退出游戏" style "notice_action_button_text" color "#C0605A"
+                        button:
+                            style "notice_action_button"
+                            action [Function(finish_notice, notice_dont_show), Return()]
+                            text "我已知晓，开始游戏" style "notice_action_button_text" color VN3_GOLD_SOFT
+
+    # 模态须知：Esc / 右键不关闭，只能走确认或关闭；不要用 dismiss 拦鼠标，
+    # 否则鼠标左键会被当成“跳过对话”，正文区和底部按钮都点不动。
     key "game_menu" action NullAction()
-    key "dismiss" action NullAction()
     key "K_ESCAPE" action NullAction()
 
 

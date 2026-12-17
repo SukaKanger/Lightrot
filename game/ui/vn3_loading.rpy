@@ -62,9 +62,10 @@ screen vn3_loading():
 
     $ _lm = vn3_reduce()
 
-    add Transform("images/bg/night_classroom_096.png", xysize=(FV_VIEW_W, FV_VIEW_H), fit="cover")
+    add Transform("images/bg/classroom_night.png", xysize=(FV_VIEW_W, FV_VIEW_H), fit="cover")
     add Solid("#07090ADD")
-    add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W, FV_VIEW_H), fit="fill") alpha 0.5
+    add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W + 96, FV_VIEW_H + 96), fit="fill") xoffset -48 yoffset -48 alpha 0.5
+    add Transform("images/ui/scrim_right.png", xysize=(int(FV_VIEW_W * 0.58), FV_VIEW_H), fit="fill", alpha=0.55) xpos (FV_VIEW_W - int(FV_VIEW_W * 0.58))
 
     # 阶段里程碑回填真实进度（白卡/引擎卡已过 → 资源装载 → 进主菜单前）；
     # 减少动画档下不挂定时器，进度仍由启动序列在完成时置 100。

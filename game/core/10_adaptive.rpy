@@ -38,6 +38,31 @@ init -100 python:
             mode = "auto"
         return mode if mode in ("auto", "16:9", "20:9") else "auto"
 
+    def fv_probe_physical():
+        """取物理屏像素尺寸 (宽, 高)；取不到返回 (0, 0)。
+
+        renpy.get_physical_size() 依赖 renpy.display.draw，而 init 阶段 draw
+        还没建（Interface.start() 要等首次 interact）→ 调用必抛异常。
+        init 阶段改用 SDL 显示信息（pygame_sdl2.display）读屏幕像素尺寸，
+        让 auto 档能在建窗口前就按物理屏比例定好画布。
+        """
+        try:
+            pw, ph = renpy.get_physical_size()
+            if pw and ph:
+                return int(pw), int(ph)
+        except Exception:
+            pass
+        try:
+            import pygame_sdl2 as _pg
+            _pg.display.init()
+            info = _pg.display.Info()
+            cw, ch = int(info.current_w or 0), int(info.current_h or 0)
+            if cw > 0 and ch > 0:
+                return cw, ch
+        except Exception:
+            pass
+        return 0, 0
+
     def fv_pick_view_size():
         """按设备/设置挑虚拟画布。
 
@@ -58,10 +83,7 @@ init -100 python:
 
         # mode == "auto"
 
-        try:
-            pw, ph = renpy.get_physical_size()
-        except Exception:
-            pw, ph = 0, 0
+        pw, ph = fv_probe_physical()
 
         if not pw or not ph:
             return FV_WIDE_W, FV_BASE_H
@@ -85,6 +107,51 @@ init -100 python:
         config.screen_height = FV_VIEW_H
 
 
+    def fv_sync_display_size():
+        """显示启动（draw 已建、首次 interact 之前）按真实物理尺寸校正画布。
+
+        init 阶段拿不到物理尺寸（renpy.display.draw 还是 None），SDL 的
+        Info() 在安卓给的是尚未全屏的临时窗口（真机实测 2298×984：扣掉了
+        左侧 90px 挖孔列和系统栏），比例 2.335 被 21:9 夹成 2520×1080，
+        和全屏窗口 2388×1080 对不上，画面上下各留 29px 黑边。
+        Interface.start() 末尾 draw 已经建好，renpy.get_physical_size()
+        直接给出全屏窗口真实像素；这里仅在 auto 档且与 init 画布不一致时，
+        改 config 画布并用 interface.set_mode() 按新虚拟尺寸重建渲染器
+        （与引擎切换渲染器同一路径），再重启交互让各屏按新尺寸重排。
+        """
+        if not fv_is_android():
+            return
+        if fv_aspect_pref() != "auto":
+            return
+        try:
+            pw, ph = renpy.get_physical_size()
+        except Exception:
+            return
+        if not pw or not ph:
+            return
+
+        global FV_VIEW_W, FV_VIEW_H, FV_VIEW_RATIO
+        ratio = float(max(pw, ph)) / float(min(pw, ph))
+        ratio = max(FV_MIN_RATIO, min(FV_MAX_RATIO, ratio))
+        vw = int(round(FV_BASE_H * ratio / 2.0) * 2)
+        vh = FV_BASE_H
+        if vw == FV_VIEW_W and vh == FV_VIEW_H:
+            return
+
+        FV_VIEW_W, FV_VIEW_H = vw, vh
+        FV_VIEW_RATIO = float(vw) / float(vh)
+        config.screen_width = vw
+        config.screen_height = vh
+        try:
+            renpy.display.interface.set_mode()
+        except Exception:
+            pass
+        try:
+            renpy.restart_interaction()
+        except Exception:
+            pass
+
+
 init 1 python:
 
     FV_VIEW_W, FV_VIEW_H = fv_pick_view_size()
@@ -94,8 +161,10 @@ init 1 python:
     config.screen_width = FV_VIEW_W
     config.screen_height = FV_VIEW_H
 
-    # 启动后二次探测，兜底 init 阶段取不到物理尺寸的情况。
-    config.display_start_callbacks.append(fv_reprobe_view)
+    # 不再在显示启动后只改 config.screen_width 而不重建渲染器（2.28.8 右侧
+    # 露出 24 虚拟像素原色条的根因）。改为 fv_sync_display_size：物理尺寸
+    # 与 init 画布不一致时，config、FV_VIEW_* 与 draw 虚拟尺寸一起按新值重建。
+    config.display_start_callbacks.append(fv_sync_display_size)
 
 
 ## 背景铺满：等比放大到覆盖整个虚拟画布，多出来的部分裁掉。

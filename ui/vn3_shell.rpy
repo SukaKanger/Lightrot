@@ -90,12 +90,13 @@ style return_button:
     background Frame("images/ui/skin096/panel_glass.png", 14, 14, 14, 14)
     hover_background Frame("images/ui/skin096/panel_glass.png", 14, 14, 14, 14)
     selected_background Frame("images/ui/skin096/panel_glass.png", 14, 14, 14, 14)
-    xpos 96
-    xsize 200
-    ysize 64
+    xalign 1.0
+    xoffset -40
+    xsize 170
+    ysize 56
+    ypos 26
     xpadding 14
     ypadding 8
-    yoffset -96
     activate_sound "audio/ui/back.wav"
     hover_sound "audio/ui/hover.wav"
 
@@ -103,6 +104,7 @@ style return_button:
 screen vn3_nav():
     vbox:
         xpos 56
+        xoffset (FV_VIEW_W - 1920) / 2.0
         ypos 236
         spacing 5
 
@@ -119,6 +121,7 @@ screen vn3_nav():
 
         textbutton "章节选择" style "vn3_nav_button" text_style "vn3_nav_button_text" action ShowMenu("vn3_chapter_select")
         textbutton "CG 画廊" style "vn3_nav_button" text_style "vn3_nav_button_text" action ShowMenu("gallery")
+        textbutton "观察笔记" style "vn3_nav_button" text_style "vn3_nav_button_text" action ShowMenu("vn3_note")
         textbutton "设置" style "vn3_nav_button" text_style "vn3_nav_button_text" action ShowMenu("preferences")
         textbutton "帮助" style "vn3_nav_button" text_style "vn3_nav_button_text" action ShowMenu("help")
 
@@ -131,7 +134,7 @@ screen vn3_nav():
             textbutton "退出" style "vn3_nav_button_quiet" text_style "vn3_nav_button_text" action Quit(confirm=not main_menu)
 
 
-screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
+screen game_menu(title, scroll=None, yinitial=0.0, spacing=0, menu_bg=False):
 
     style_prefix "game_menu"
 
@@ -144,20 +147,31 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
 
     if main_menu:
         $ _menu_day = vn3_is_day() and vn3_day_bg_ok()
-        add Transform("images/bg/day_classroom_096.jpg" if _menu_day else "images/bg/night_classroom_096.jpg",
+        add Transform("images/bg/classroom_day.png" if _menu_day else "images/bg/classroom_night.png",
                      xysize=(FV_VIEW_W, FV_VIEW_H), fit="cover")
         add Solid("#1A161066")
         if not _menu_day:
-            add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W, FV_VIEW_H), fit="fill") alpha 0.55
+            add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W + 96, FV_VIEW_H + 96), fit="fill") xoffset -48 yoffset -48 alpha 0.55
     else:
-        # 从游戏内打开：不铺固定底图，磨砂玻璃直接透出当前场景
-        add Solid("#0B0806A6")
+        # 从游戏内打开：默认透出当前场景；设置页强制沿用主菜单夜校底，
+        # 不再是一块纯黑，和主菜单视觉连续。
+        if menu_bg:
+            add Transform("images/bg/classroom_night.png",
+                         xysize=(FV_VIEW_W, FV_VIEW_H), fit="cover")
+            add Solid("#0B080666")
+        else:
+            add Solid("#0B0806A6")
 
     add Transform("images/ui/scrim_left.png", xysize=(int(FV_VIEW_W * 0.50), FV_VIEW_H), fit="fill") alpha 0.56
-    add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W, FV_VIEW_H), fit="fill") alpha 0.32
+    add Transform("images/ui/vignette.png", xysize=(FV_VIEW_W + 96, FV_VIEW_H + 96), fit="fill") xoffset -48 yoffset -48 alpha 0.32
+    add Transform("images/ui/scrim_right.png", xysize=(int(FV_VIEW_W * 0.58), FV_VIEW_H), fit="fill", alpha=0.55) xpos (FV_VIEW_W - int(FV_VIEW_W * 0.58))
+    add Transform("images/ui/edge_blend_left.png", xysize=(200, FV_VIEW_H), fit="fill", alpha=0.70)
+    add Transform("images/ui/edge_blend_right.png", xysize=(220, FV_VIEW_H), fit="fill", alpha=0.85) xpos (FV_VIEW_W - 220)
 
     frame:
         style "game_menu_outer_frame"
+        xsize min(FV_VIEW_W, 1920)
+        xalign 0.5
 
         hbox:
             yfill True
@@ -210,10 +224,17 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
     textbutton "返回":
         style "return_button"
         action Return()
+        xpos 1700
+        ypos 26
+        xanchor 0.0
+        yanchor 0.0
+        xsize 170
+        ysize 56
 
     # 页标题：纯文字落左上，不套皮肤切片档案卡（撕裂/毛边装饰不压标题区）
     fixed:
         xpos 46
+        xoffset (FV_VIEW_W - 1920) / 2.0
         ypos 28
         text title:
             size 34

@@ -30,14 +30,16 @@ screen history():
                 vbox:
                     spacing 16
 
-                    if not renpy.history(load=True):
+                    if not _history_list:
                         text "还没有可回看的文本记录。":
                             size 22
                             color VN3_DIM
                             xalign 0.5
                             yalign 0.5
                     else:
-                        for d in renpy.history(load=True):
+                        for d in _history_list:
+
+                            $ _h_what = renpy.filter_text_tags(d.what, allow=gui.history_allow_tags)
 
                             if d.who:
                                 hbox:
@@ -46,7 +48,7 @@ screen history():
                                         size 20
                                         color VN3_GOLD
                                         yalign 0.5
-                                    text d.what:
+                                    text _h_what:
                                         size 21
                                         color VN3_INK
                                         line_spacing 5
@@ -54,7 +56,7 @@ screen history():
                                 hbox:
                                     spacing 12
                                     null width 34
-                                    text d.what:
+                                    text _h_what:
                                         size 21
                                         color "#B9B2A0"
                                         line_spacing 5
